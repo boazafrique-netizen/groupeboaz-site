@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Une richesse que nous ne mesurons pas encore – Camarade BOAZ</title>
+<meta property="og:image" content="https://groupeboaz.com/assets/images/couverture-richesse-burkina.jpg">
+<link rel="icon" type="image/png" href="/assets/logos/favicon.png">
+<meta name="description" content="Avec la parabole de la femme qui ne réclame que 1 000 F, Camarade BOAZ appelle la jeunesse burkinabè à voir loin et à industrialiser le pays.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600&family=Noto+Sans+SC:wght@400;600&display=swap">
+<style>
+:root{--ink:#000;--panel:#0E1013;--line:#24272C;--text:#F2F0EB;--muted:#B5B2AA;--gold:#E0B23A;--green:#5FD06A}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.7}
+:lang(zh) body, [lang=zh]{font-family:"Noto Sans SC",Inter,sans-serif}
+a{color:var(--gold)}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+.wide{max-width:1160px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wide{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{font-family:"Space Grotesk",sans-serif;font-weight:700;letter-spacing:.32em;font-size:18px;text-decoration:none;color:var(--text)}
+.langs{display:flex;gap:6px}
+.langs button{min-height:40px;min-width:52px;padding:0 12px;border-radius:4px;border:1px solid var(--line);background:transparent;color:var(--muted);font:600 13px Inter,sans-serif;letter-spacing:.08em;cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#000}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:0}
+h1,h2,h3{font-family:"Space Grotesk","Noto Sans SC",sans-serif;line-height:1.1;margin:0}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero svg.art{position:absolute;inset:0;width:100%;height:100%}
+.hero .inner{position:relative;padding:120px 24px 96px;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(38px,6.4vw,78px);font-weight:700;text-transform:uppercase;letter-spacing:.02em;max-width:900px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.dek{font-size:clamp(17px,2vw,21px);font-weight:300;color:#DAD6CD;max-width:680px;margin:0}
+.byline{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.lead{font-size:20px;font-weight:300;color:#E6E2D9}
+article section{padding:56px 0 8px}
+article h2{font-size:clamp(26px,3.4vw,36px);margin:10px 0 18px;text-transform:uppercase;letter-spacing:.02em}
+article p{margin:0 0 18px;font-size:17.5px;color:#D8D5CE}
+.num{font-family:"Space Grotesk",sans-serif;font-weight:700;color:var(--gold);font-size:13px;letter-spacing:.3em}
+blockquote{margin:28px 0;padding:6px 0 6px 22px;border-left:3px solid var(--gold);font-size:20px;font-weight:300;color:#fff}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.manifesto{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:56px 0 0;padding:72px 0}
+.manifesto .label{text-align:center;color:var(--muted);font-size:15px;letter-spacing:.2em;text-transform:uppercase;margin:0 0 28px}
+.words{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.words div{background:var(--panel);padding:36px 24px;text-align:center}
+.words b{display:block;font-family:"Space Grotesk","Noto Sans SC",sans-serif;font-size:clamp(26px,3vw,34px);letter-spacing:.06em;text-transform:uppercase;color:#fff}
+.words small{display:block;margin-top:8px;color:var(--muted);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.words div:nth-child(2) b{color:var(--gold)}
+.fig{margin:32px 0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--panel)}
+.fig svg{display:block;width:100%;height:auto}
+.fig figcaption{padding:12px 16px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px;margin:24px 0}
+.card{border:1px solid var(--line);border-radius:6px;padding:24px;background:var(--panel)}
+.card h3{font-size:20px;text-transform:uppercase;letter-spacing:.04em;margin:10px 0 8px}
+.card p{font-size:15.5px;margin:0}
+.ico{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold)}
+/* videos */
+.videos{padding:88px 0;border-top:1px solid var(--line);margin-top:56px}
+.videos h2{font-size:clamp(28px,4vw,44px);text-transform:uppercase;text-align:center;margin:10px 0 12px}
+.videos .intro{text-align:center;color:var(--muted);max-width:620px;margin:0 auto 40px}
+.stage{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:end}
+@media (max-width:900px){.stage{grid-template-columns:repeat(2,minmax(0,1fr))}.stage .yt{grid-column:1/-1}}
+.slot{display:flex;flex-direction:column;gap:12px}
+.screen{position:relative;background:#111;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center}
+.yt .screen{aspect-ratio:16/9}
+.v .screen{aspect-ratio:9/16;border-radius:22px;border:6px solid #1c1f24}
+.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ph{padding:16px;color:var(--muted);font-size:13px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.play{width:64px;height:64px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;color:#000}
+.tag{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.tag b{color:var(--text);letter-spacing:.14em}
+.tag a{font-size:12px;letter-spacing:.1em}
+.end{text-align:center;padding:88px 0 64px}
+.end h2{font-size:clamp(30px,5vw,56px);text-transform:uppercase}
+.end h2 span{color:var(--gold)}
+.btns{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-width:220px;min-height:48px;border-radius:4px;font:600 14px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.btn.w{background:#fff;color:#000;border:0}
+.btn.o{border:2px solid #fff;color:#fff;background:transparent}
+.note{font-size:13px;color:var(--muted);margin-top:14px;min-height:20px}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;font-size:12px;letter-spacing:.1em;color:#8C8C8C}
+[data-l]{display:none}
+html[data-lang=fr] [data-l=fr],html[data-lang=en] [data-l=en],html[data-lang=zh] [data-l=zh]{display:revert}
+</style>
+</head>
+<body>
+<style>
+.mille{margin:40px 0;border:1px solid var(--line);border-radius:6px;background:var(--panel);padding:40px 24px;text-align:center}
+.mille .big{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:clamp(56px,12vw,120px);line-height:1;color:var(--gold);letter-spacing:.02em}
+.mille .vs{margin-top:14px;font-size:14px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.limits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.limits div{background:var(--panel);padding:32px 24px;text-align:center}
+.limits s{display:block;color:#7d7a73;font-size:15px;letter-spacing:.12em;text-transform:uppercase;text-decoration-color:var(--gold);text-decoration-thickness:2px}
+.limits b{display:block;margin-top:10px;font-family:"Space Grotesk","Noto Sans SC",sans-serif;font-size:clamp(24px,3vw,32px);text-transform:uppercase;letter-spacing:.05em;color:#fff}
+.limits div:nth-child(2) b{color:var(--gold)}
+.steps{list-style:none;margin:28px 0;padding:0;border-left:2px solid var(--line)}
+.steps li{position:relative;padding:0 0 26px 28px}
+.steps li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
+.steps b{display:block;font-family:"Space Grotesk","Noto Sans SC",sans-serif;color:var(--gold);letter-spacing:.14em;font-size:13px;text-transform:uppercase}
+.steps span{color:#D8D5CE;font-size:16.5px}
+.go{position:absolute;inset:0;justify-content:center;text-decoration:none;background:radial-gradient(circle at 50% 38%,rgba(224,178,58,.22),transparent 60%),#0b0c0e}
+.go:hover .play{transform:scale(1.08)}.play{transition:transform .2s}
+.go .vt{font-family:"Space Grotesk","Noto Sans SC",sans-serif;font-weight:600;font-size:15px;line-height:1.25;color:#fff;text-transform:uppercase;letter-spacing:.04em;max-width:90%}
+.go .cta{margin-top:6px;padding:10px 14px;border:1px solid var(--gold);border-radius:4px;color:var(--gold);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.limits [data-l]{display:none}
+html[data-lang=fr] .limits [data-l=fr],html[data-lang=en] .limits [data-l=en],html[data-lang=zh] .limits [data-l=zh]{display:block}
+</style>
+<header class="top"><div class="wide">
+  <a class="logo" href="/" style="display:flex;align-items:center;gap:10px"><img src="/assets/logos/logo-ifocus.png" alt="Logo i-Focus SARL" style="width:36px;height:36px;object-fit:contain"><img src="/assets/logos/logo-boaz-international.png" alt="Logo Groupe BOAZ International" style="width:34px;height:34px;object-fit:contain">BOAZ</a>
+  <div class="langs" role="group" aria-label="Langue / Language / 语言">
+    <button type="button" data-set="fr" aria-pressed="true">FR</button>
+    <button type="button" data-set="en" aria-pressed="false">EN</button>
+    <button type="button" data-set="zh" aria-pressed="false">中文</button>
+  </div>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <svg class="art" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs><radialGradient id="sun" cx="78%" cy="58%" r="42%"><stop offset="0" stop-color="#E0B23A" stop-opacity=".4"/><stop offset="1" stop-color="#E0B23A" stop-opacity="0"/></radialGradient></defs>
+    <rect width="1440" height="720" fill="#050506"/><rect width="1440" height="720" fill="url(#sun)"/>
+    <g stroke="#E0B23A" fill="none" opacity=".5"><circle cx="1120" cy="420" r="120" stroke-width="1.5"/><circle cx="1120" cy="420" r="200" stroke-width=".8" opacity=".6"/><circle cx="1120" cy="420" r="290" stroke-width=".6" opacity=".35"/></g>
+    <!-- framed testament -->
+    <g transform="translate(1040 300)">
+      <rect x="0" y="0" width="160" height="210" fill="#0E1013" stroke="#E0B23A" stroke-width="3"/>
+      <rect x="12" y="12" width="136" height="186" fill="none" stroke="#E0B23A" stroke-width="1" opacity=".5"/>
+      <g stroke="#B5B2AA" stroke-width="3" opacity=".7"><line x1="30" y1="50" x2="130" y2="50"/><line x1="30" y1="72" x2="120" y2="72"/><line x1="30" y1="94" x2="130" y2="94"/><line x1="30" y1="116" x2="105" y2="116"/><line x1="30" y1="138" x2="125" y2="138"/></g>
+      <path d="M85 170 q10 -14 20 0 t20 0" stroke="#E0B23A" stroke-width="2.5" fill="none"/>
+      <line x1="80" y1="-40" x2="80" y2="0" stroke="#5a5d63" stroke-width="2"/><circle cx="80" cy="-42" r="4" fill="#5a5d63"/>
+    </g>
+    <g fill="#E0B23A" opacity=".85"><circle cx="980" cy="560" r="5"/><circle cx="1260" cy="230" r="4"/><circle cx="1330" cy="540" r="6"/><circle cx="900" cy="300" r="3"/></g>
+    <path d="M0 690 C 360 630 720 690 1440 590" stroke="#5FD06A" stroke-width="2" fill="none" opacity=".5"/>
+  </svg>
+  <div class="wide inner">
+    <p class="kicker"><span data-l="fr">Portrait · Message à la jeunesse</span><span data-l="en">Profile · A message to young people</span><span data-l="zh">人物 · 致青年</span></p>
+    <h1 data-l="fr">Une richesse que nous <em>ne mesurons pas</em> encore</h1>
+    <h1 data-l="en">A wealth we have <em>not yet measured</em></h1>
+    <h1 data-l="zh">我们尚未<em>衡量</em>的财富</h1>
+    <p class="dek" data-l="fr">Avec la parabole d'une femme qui hérite d'une fortune immense mais ne réclame que 1 000 francs, Camarade BOAZ appelle la jeunesse burkinabè à voir plus loin, à oser plus grand et à industrialiser le pays.</p>
+    <p class="dek" data-l="en">Through the parable of a woman who inherits a vast fortune yet asks for only 1,000 francs, Camarade BOAZ urges Burkina Faso's youth to look further, dare bigger and industrialise the country.</p>
+    <p class="dek" data-l="zh">BOAZ同志借一则寓言——一位继承了巨额遗产的妇女却只取了1000法郎——呼吁布基纳法索青年看得更远、敢想更大，推动国家工业化。</p>
+    <div class="byline"><span>Groupe BOAZ</span><span>Ouahigouya · Burkina Faso</span><span data-l="fr">Novembre 2026</span><span data-l="en">November 2026</span><span data-l="zh">2026年11月</span></div>
+  </div>
+</section>
+
+<article><div class="wrap">
+
+<!-- ================= FR ================= -->
+<div data-l="fr">
+  <section>
+    <p class="lead">L'or va-t-il vraiment enrichir le Burkina Faso ? C'est la question que pose Camarade BOAZ, entrepreneur de Ouahigouya et fondateur du Groupe BOAZ. Sa réponse tient en une conviction : la vraie richesse du pays est immense, mais tant que nous n'en mesurons pas l'ampleur, nos projets resteront petits.</p>
+  </section>
+  <section>
+    <span class="num">01</span>
+    <h2>Un retour qui peut tout changer</h2>
+    <p>Beaucoup de Burkinabè qui reviennent de Guinée sont originaires de la région du Yaadga. Et beaucoup de familles déplacées internes de la région sont prises en charge par des orpailleurs installés un peu partout dans la sous-région. Leur retour, explique Camarade BOAZ, constituera un véritable bouleversement économique.</p>
+    <p>Mais il refuse d'y voir un drame. Il y voit un appel, adressé aux autorités et aux leaders, à faire de la relance économique de la région une priorité : « On peut trouver des mécanismes, on peut trouver des solutions pour redresser notre économie de manière vraie et pratique. »</p>
+  </section>
+  <section>
+    <span class="num">02</span>
+    <h2>D'une porte fermée à une société créée</h2>
+    <ol class="steps">
+      <li><b>2022</b><span>Il présente un projet industriel à un opérateur économique, pensé pour créer des emplois dans la région. Ne le connaissant pas, celui-ci le prend pour quelqu'un venu demander la charité.</span></li>
+      <li><b>2025</b><span>Plutôt que d'abandonner, il crée sa propre société : Groupe BOAZ International Industrial Focus SARL, dite i-Focus SARL, dédiée à la construction de centrales électriques et à la fabrication de véhicules.</span></li>
+      <li><b>Forum « Investir au Burkina »</b><span>Grâce à un ami au Togo, des industriels chinois étudient son projet, le jugent bon et viennent à sa rencontre lors du premier forum Investir au Burkina.</span></li>
+    </ol>
+    <p>Son raisonnement est simple : beaucoup de propriétaires de sociétés de transport au Burkina Faso sont originaires du Yaadga. « Si vous partez acheter les véhicules ailleurs, pourquoi ne pas les produire chez vous ? » Le projet prévoit d'envoyer des jeunes se former dans des usines en Chine, pour revenir implanter des usines en Afrique et produire les véhicules ici.</p>
+    <blockquote>« Il faut que tu sois quelqu'un qui voit très loin dans le futur. Sinon tu ne peux pas connaître les avantages que nous avons. »<cite>Camarade BOAZ</cite></blockquote>
+  </section>
+  <section>
+    <span class="num">03</span>
+    <h2>La parabole de la servante</h2>
+    <p>Une servante travaillait pour un homme fortuné. Tombé malade, il lui remet un papier en lui demandant de ne jamais le perdre : ce papier peut changer sa vie. À sa mort, elle rentre chez elle, fait encadrer le document et l'accroche au mur en souvenir de son patron.</p>
+    <p>Un jour, alors qu'elle est malade, des voisins viennent lui rendre visite. L'un d'eux remarque le cadre et le fait examiner. C'est un testament. Les notaires la cherchaient depuis longtemps : maisons, actions, comptes bancaires garnis… Elle est multimilliardaire. Quand on lui demande combien elle veut retirer, elle répond :</p>
+  </section>
+</div>
+
+<!-- ================= EN ================= -->
+<div data-l="en">
+  <section>
+    <p class="lead">Will gold really make Burkina Faso rich? That is the question asked by Camarade BOAZ, an entrepreneur from Ouahigouya and founder of Groupe BOAZ. His answer rests on one conviction: the country's true wealth is immense, but as long as we fail to measure it, our projects will remain small.</p>
+  </section>
+  <section>
+    <span class="num">01</span>
+    <h2>A return that can change everything</h2>
+    <p>Many Burkinabè returning from Guinea come from the Yaadga region. And many internally displaced families in the region are supported by gold miners working across the sub-region. Their return, Camarade BOAZ explains, will be a genuine economic upheaval.</p>
+    <p>Yet he refuses to see it as a tragedy. He sees it as a call to authorities and leaders to make the region's economic recovery a priority: "We can find mechanisms, we can find solutions to put our economy back on its feet in a real, practical way."</p>
+  </section>
+  <section>
+    <span class="num">02</span>
+    <h2>From a closed door to a company of his own</h2>
+    <ol class="steps">
+      <li><b>2022</b><span>He presents an industrial project designed to create jobs in the region to a business owner. Not knowing him, the man takes him for someone asking for charity.</span></li>
+      <li><b>2025</b><span>Rather than give up, he founds his own company: Groupe BOAZ International Industrial Focus SARL, known as i-Focus SARL, dedicated to building power plants and manufacturing vehicles.</span></li>
+      <li><b>"Invest in Burkina" forum</b><span>Through a friend in Togo, Chinese industrialists study his project, find it sound and come to meet him at the first Invest in Burkina forum.</span></li>
+    </ol>
+    <p>His reasoning is simple: many owners of transport companies in Burkina Faso come from Yaadga. "If you go and buy vehicles elsewhere, why not produce them at home?" The project plans to send young people to train in factories in China, then return to set up factories in Africa and produce vehicles here.</p>
+    <blockquote>"You have to be someone who sees very far into the future. Otherwise you cannot recognise the advantages we have."<cite>Camarade BOAZ</cite></blockquote>
+  </section>
+  <section>
+    <span class="num">03</span>
+    <h2>The parable of the servant</h2>
+    <p>A servant worked for a wealthy man. When he fell ill, he handed her a paper and asked her never to lose it: it could change her life. After his death she went home, had the document framed and hung it on her wall in memory of her employer.</p>
+    <p>One day, when she fell ill, neighbours came to visit her. One of them noticed the frame and had it examined. It was a will. The notaries had been searching for her for years: houses, shares, well-stocked bank accounts… She was a multi-billionaire. When asked how much she wanted to withdraw, she replied:</p>
+  </section>
+</div>
+
+<!-- ================= ZH ================= -->
+<div data-l="zh">
+  <section>
+    <p class="lead">黄金真的会让布基纳法索富起来吗？这是瓦希古亚企业家、BOAZ集团创始人BOAZ同志提出的问题。他的回答源于一个信念：国家真正的财富无比巨大，但只要我们没有认识到它的规模，我们的项目就只会停留在小格局。</p>
+  </section>
+  <section>
+    <span class="num">01</span>
+    <h2>一次可能改变一切的回归</h2>
+    <p>许多从几内亚回国的布基纳法索人来自亚德加地区。该地区许多境内流离失所的家庭，正依靠分布在次区域各地的淘金者供养。BOAZ同志指出，他们的回归将给当地经济带来巨大冲击。</p>
+    <p>但他并不将此视为一场悲剧，而是视为向当局和领导者发出的呼吁：把地区经济复苏作为优先事项。“我们可以找到机制，可以找到办法，切实地振兴我们的经济。”</p>
+  </section>
+  <section>
+    <span class="num">02</span>
+    <h2>从吃闭门羹到创办自己的公司</h2>
+    <ol class="steps">
+      <li><b>2022年</b><span>他向一位商人介绍了一个旨在为当地创造就业的工业项目。对方并不认识他，竟以为他是来求施舍的。</span></li>
+      <li><b>2025年</b><span>他没有放弃，而是创办了自己的公司——Groupe BOAZ International Industrial Focus SARL（简称 i-Focus SARL），专注于建设发电站和制造车辆。</span></li>
+      <li><b>“投资布基纳”论坛</b><span>经一位在多哥的朋友引荐，中国工业企业家研究了他的项目，认为可行，并在首届“投资布基纳”论坛期间前来与他会面。</span></li>
+    </ol>
+    <p>他的思路很简单：布基纳法索许多运输公司的老板都来自亚德加。“既然你们去别处买车，为什么不在家乡生产呢？”该项目计划选派青年赴中国工厂培训，学成归来后在非洲建厂、在本地生产车辆。</p>
+    <blockquote>“你必须是一个能看到遥远未来的人，否则你无法认识到我们所拥有的优势。”<cite>BOAZ同志</cite></blockquote>
+  </section>
+  <section>
+    <span class="num">03</span>
+    <h2>女仆的寓言</h2>
+    <p>一位女仆为一位富人工作。富人病重时交给她一张纸，叮嘱她千万不要弄丢，因为它能改变她的一生。富人去世后，她回到家乡，把这张纸装进相框挂在墙上，以纪念她的主人。</p>
+    <p>有一天她病了，邻居们前来探望。其中一人注意到这个相框，便拿去请人鉴定。原来那是一份遗嘱。公证人寻找她已有多年：房产、股票、存款丰厚的银行账户……她是一位亿万富翁。当被问到想取多少钱时，她回答：</p>
+  </section>
+</div>
+
+<div class="mille">
+  <div class="big"><span data-l="fr">1 000 F</span><span data-l="en">1,000 F</span><span data-l="zh">1000法郎</span></div>
+  <div class="vs"><span data-l="fr">« …seulement ? Mais madame, vous êtes multimilliardaire ! »</span><span data-l="en">"…only? But madam, you are a multi-billionaire!"</span><span data-l="zh">“……就这些？夫人，您可是亿万富翁！”</span></div>
+</div>
+
+<!-- FR 2 -->
+<div data-l="fr">
+  <section>
+    <span class="num">04</span>
+    <h2>Le Burkina Faso est comme cette femme</h2>
+    <blockquote>« Présentement, le Burkina Faso est comme cette femme. Elle a hérité d'une grande richesse, d'une fortune immense, mais elle ne mesure pas l'ampleur de cette fortune. C'est pareil pour les Burkinabè aujourd'hui. »<cite>Camarade BOAZ</cite></blockquote>
+    <p>Pour Camarade BOAZ, le vrai problème n'est pas le manque de ressources, mais le manque de regard. Il note que, malgré les efforts du capitaine Ibrahim Traoré pour réveiller les consciences, beaucoup de Burkinabè n'arrivent toujours pas à percevoir la richesse du pays. Et c'est cette cécité qui produit des projets limités, des pensées limitées et des initiatives limitées.</p>
+  </section>
+</div>
+<div data-l="en">
+  <section>
+    <span class="num">04</span>
+    <h2>Burkina Faso is like that woman</h2>
+    <blockquote>"Right now, Burkina Faso is like that woman. She inherited great wealth, an immense fortune, but she does not grasp the scale of that fortune. It is the same for Burkinabè today."<cite>Camarade BOAZ</cite></blockquote>
+    <p>For Camarade BOAZ, the real problem is not a lack of resources but a lack of vision. He notes that despite Captain Ibrahim Traoré's efforts to awaken consciences, many Burkinabè still fail to perceive the country's wealth. And it is this blindness that produces limited projects, limited thinking and limited initiatives.</p>
+  </section>
+</div>
+<div data-l="zh">
+  <section>
+    <span class="num">04</span>
+    <h2>布基纳法索就像这位妇女</h2>
+    <blockquote>“眼下的布基纳法索就像这位妇女。她继承了巨大的财富、一笔庞大的遗产，却没有意识到这笔财富有多大。今天的布基纳法索人也是如此。”<cite>BOAZ同志</cite></blockquote>
+    <p>在BOAZ同志看来，真正的问题不在于缺乏资源，而在于缺乏眼光。他指出，尽管易卜拉欣·特拉奥雷上尉努力唤醒民众意识，许多布基纳法索人仍未能看清国家的财富。正是这种“看不见”，造成了有限的项目、有限的思维和有限的行动。</p>
+  </section>
+</div>
+</div>
+
+<!-- LIMITS BAND -->
+<div class="manifesto"><div class="wide">
+  <p class="label"><span data-l="fr">Repousser les limites</span><span data-l="en">Pushing the limits</span><span data-l="zh">突破局限</span></p>
+  <div class="limits">
+    <div><s data-l="fr">Projets limités</s><s data-l="en">Limited projects</s><s data-l="zh">有限的项目</s><b data-l="fr">Bâtir grand</b><b data-l="en">Build big</b><b data-l="zh">大格局建设</b></div>
+    <div><s data-l="fr">Pensées limitées</s><s data-l="en">Limited thinking</s><s data-l="zh">有限的思维</s><b data-l="fr">Voir loin</b><b data-l="en">See far</b><b data-l="zh">放眼未来</b></div>
+    <div><s data-l="fr">Initiatives limitées</s><s data-l="en">Limited initiatives</s><s data-l="zh">有限的行动</s><b data-l="fr">Oser ici</b><b data-l="en">Dare here</b><b data-l="zh">立足本土</b></div>
+  </div>
+</div></div>
+
+<div class="wrap">
+<div data-l="fr">
+  <section>
+    <span class="num">05</span>
+    <h2>Le message à la jeunesse</h2>
+    <p>Le récit de Camarade BOAZ est d'abord un défi lancé aux jeunes : cesser de réclamer « 1 000 francs » quand on est héritier d'une fortune. Concrètement, cela veut dire innover là où l'on vit, transformer sur place ce que l'on achète ailleurs, se former pour bâtir des usines, et croire que l'industrialisation du pays est à notre portée.</p>
+    <p>Son propre parcours en est la preuve : un projet refusé en 2022 est devenu une société industrielle en 2025, avec des partenaires venus d'autres continents.</p>
+  </section>
+  <figure class="fig">
+    <svg viewBox="0 0 760 300" role="img" aria-label="Du potentiel à l'industrie : ressources, idées, entreprises, industrie">
+      <rect width="760" height="300" fill="#0E1013"/>
+      <text x="380" y="60" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="20" fill="#F2F0EB" letter-spacing="3">DE L'HÉRITAGE À L'INDUSTRIE</text>
+      <g font-family="Space Grotesk, sans-serif" font-size="13" letter-spacing="2" fill="#B5B2AA" text-anchor="middle"><text x="100" y="250">RICHESSE</text><text x="290" y="250">REGARD</text><text x="480" y="250">PROJETS</text><text x="660" y="250">INDUSTRIE</text></g>
+      <line x1="100" y1="150" x2="660" y2="150" stroke="#2A2D33" stroke-width="2"/>
+      <g fill="none" stroke="#E0B23A" stroke-width="2"><circle cx="100" cy="150" r="28"/><circle cx="290" cy="150" r="38"/><circle cx="480" cy="150" r="50"/><circle cx="660" cy="150" r="64"/></g>
+      <circle cx="660" cy="150" r="64" fill="#E0B23A" opacity=".14"/>
+      <path d="M90 158 l10-18 10 18z" fill="#5FD06A"/>
+      <ellipse cx="290" cy="150" rx="16" ry="10" fill="none" stroke="#fff" stroke-width="2"/><circle cx="290" cy="150" r="4" fill="#fff"/>
+      <rect x="462" y="136" width="36" height="28" fill="none" stroke="#fff" stroke-width="2"/><path d="M462 146h36" stroke="#fff" stroke-width="2"/>
+      <path d="M636 172v-30l14 10v-10l14 10v-14h12v34z" fill="none" stroke="#fff" stroke-width="2"/>
+    </svg>
+    <figcaption>Illustration : le chemin que défend Camarade BOAZ, de la richesse dormante à l'industrialisation.</figcaption>
+  </figure>
+  <section>
+    <span class="num">06</span>
+    <h2>« Ne perdez pas espoir »</h2>
+    <p>À ceux qui rentrent au pays, il adresse un message de courage :</p>
+    <blockquote>« Même chez vous, vous avez de la richesse que vous pouvez exploiter. Ne perdez pas espoir. »<cite>Camarade BOAZ</cite></blockquote>
+  </section>
+</div>
+<div data-l="en">
+  <section>
+    <span class="num">05</span>
+    <h2>The message to young people</h2>
+    <p>Camarade BOAZ's story is above all a challenge to young people: stop asking for "1,000 francs" when you are heir to a fortune. In practice, that means innovating where you live, transforming locally what is bought elsewhere, training to build factories, and believing that the country's industrialisation is within reach.</p>
+    <p>His own path is proof: a project turned down in 2022 became an industrial company in 2025, with partners from other continents.</p>
+  </section>
+  <figure class="fig">
+    <svg viewBox="0 0 760 300" role="img" aria-label="From inheritance to industry: wealth, vision, projects, industry">
+      <rect width="760" height="300" fill="#0E1013"/>
+      <text x="380" y="60" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="20" fill="#F2F0EB" letter-spacing="3">FROM INHERITANCE TO INDUSTRY</text>
+      <g font-family="Space Grotesk, sans-serif" font-size="13" letter-spacing="2" fill="#B5B2AA" text-anchor="middle"><text x="100" y="250">WEALTH</text><text x="290" y="250">VISION</text><text x="480" y="250">PROJECTS</text><text x="660" y="250">INDUSTRY</text></g>
+      <line x1="100" y1="150" x2="660" y2="150" stroke="#2A2D33" stroke-width="2"/>
+      <g fill="none" stroke="#E0B23A" stroke-width="2"><circle cx="100" cy="150" r="28"/><circle cx="290" cy="150" r="38"/><circle cx="480" cy="150" r="50"/><circle cx="660" cy="150" r="64"/></g>
+      <circle cx="660" cy="150" r="64" fill="#E0B23A" opacity=".14"/>
+      <path d="M90 158 l10-18 10 18z" fill="#5FD06A"/>
+      <ellipse cx="290" cy="150" rx="16" ry="10" fill="none" stroke="#fff" stroke-width="2"/><circle cx="290" cy="150" r="4" fill="#fff"/>
+      <rect x="462" y="136" width="36" height="28" fill="none" stroke="#fff" stroke-width="2"/><path d="M462 146h36" stroke="#fff" stroke-width="2"/>
+      <path d="M636 172v-30l14 10v-10l14 10v-14h12v34z" fill="none" stroke="#fff" stroke-width="2"/>
+    </svg>
+    <figcaption>Illustration: the path Camarade BOAZ champions, from dormant wealth to industrialisation.</figcaption>
+  </figure>
+  <section>
+    <span class="num">06</span>
+    <h2>"Do not lose hope"</h2>
+    <p>To those returning home, he sends a message of courage:</p>
+    <blockquote>"Even at home, you have wealth you can put to use. Do not lose hope."<cite>Camarade BOAZ</cite></blockquote>
+  </section>
+</div>
+<div data-l="zh">
+  <section>
+    <span class="num">05</span>
+    <h2>致青年的话</h2>
+    <p>BOAZ同志讲的这个故事，首先是对青年的挑战：既然是一笔财富的继承人，就不要只伸手要“1000法郎”。具体而言，就是在家乡创新，把在别处购买的东西变为本地生产，学习建设工厂的本领，并坚信国家的工业化触手可及。</p>
+    <p>他自己的经历就是最好的证明：一个在2022年被拒绝的项目，到2025年已成为一家拥有跨洲合作伙伴的工业企业。</p>
+  </section>
+  <figure class="fig">
+    <svg viewBox="0 0 760 300" role="img" aria-label="从遗产到工业：财富、眼光、项目、工业">
+      <rect width="760" height="300" fill="#0E1013"/>
+      <text x="380" y="60" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-size="22" fill="#F2F0EB" letter-spacing="4">从遗产到工业</text>
+      <g font-family="Noto Sans SC, sans-serif" font-size="15" letter-spacing="2" fill="#B5B2AA" text-anchor="middle"><text x="100" y="250">财富</text><text x="290" y="250">眼光</text><text x="480" y="250">项目</text><text x="660" y="250">工业</text></g>
+      <line x1="100" y1="150" x2="660" y2="150" stroke="#2A2D33" stroke-width="2"/>
+      <g fill="none" stroke="#E0B23A" stroke-width="2"><circle cx="100" cy="150" r="28"/><circle cx="290" cy="150" r="38"/><circle cx="480" cy="150" r="50"/><circle cx="660" cy="150" r="64"/></g>
+      <circle cx="660" cy="150" r="64" fill="#E0B23A" opacity=".14"/>
+      <path d="M90 158 l10-18 10 18z" fill="#5FD06A"/>
+      <ellipse cx="290" cy="150" rx="16" ry="10" fill="none" stroke="#fff" stroke-width="2"/><circle cx="290" cy="150" r="4" fill="#fff"/>
+      <rect x="462" y="136" width="36" height="28" fill="none" stroke="#fff" stroke-width="2"/><path d="M462 146h36" stroke="#fff" stroke-width="2"/>
+      <path d="M636 172v-30l14 10v-10l14 10v-14h12v34z" fill="none" stroke="#fff" stroke-width="2"/>
+    </svg>
+    <figcaption>插图：BOAZ同志倡导的发展路径——从沉睡的财富走向工业化。</figcaption>
+  </figure>
+  <section>
+    <span class="num">06</span>
+    <h2>“不要失去希望”</h2>
+    <p>对于正在回国的同胞，他送上鼓励：</p>
+    <blockquote>“即使在家乡，你们也拥有可以开发的财富。不要失去希望。”<cite>BOAZ同志</cite></blockquote>
+  </section>
+</div>
+</div>
+</article>
+
+<!-- VIDEOS -->
+<section class="videos" id="videos"><div class="wide">
+  <p class="kicker" style="text-align:center"><span data-l="fr">Regarder · Écouter · Partager</span><span data-l="en">Watch · Listen · Share</span><span data-l="zh">观看 · 聆听 · 分享</span></p>
+  <h2 data-l="fr">Le message en vidéo</h2><h2 data-l="en">The message on video</h2><h2 data-l="zh">视频讲话</h2>
+  <p class="intro" data-l="fr">La version intégrale sur YouTube, les formats courts sur TikTok et Facebook. Choisissez votre écran.</p>
+  <p class="intro" data-l="en">The full version on YouTube, short formats on TikTok and Facebook. Choose your screen.</p>
+  <p class="intro" data-l="zh">YouTube观看完整版，TikTok与Facebook观看短视频版。选择您的屏幕。</p>
+  <div class="stage">
+    <div class="slot yt">
+      <div class="screen" id="slot-youtube"><!-- EMBED YOUTUBE : <iframe src="https://www.youtube.com/embed/ID_VIDEO" title="YouTube" allowfullscreen></iframe> -->
+        <div class="ph"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span>[Vidéo YouTube · 16:9]</span></div>
+      </div>
+      <div class="tag"><b>YouTube</b><span data-l="fr">Version intégrale</span><span data-l="en">Full version</span><span data-l="zh">完整版</span></div>
+    </div>
+    <div class="slot v">
+      <div class="screen" id="slot-tiktok"><!-- EMBED TIKTOK : <iframe src="https://www.tiktok.com/embed/v2/ID_VIDEO" title="TikTok" allowfullscreen></iframe> -->
+        <a class="ph go" href="https://vm.tiktok.com/ZN85GwnPL/" target="_blank" rel="noopener"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="vt"><span data-l="fr">Une richesse que nous ne mesurons pas encore</span><span data-l="en">A wealth we have not yet measured</span><span data-l="zh">我们尚未衡量的财富</span></span><span class="cta"><span data-l="fr">Regarder sur TikTok</span><span data-l="en">Watch on TikTok</span><span data-l="zh">在TikTok观看</span></span></a>
+      </div>
+      <div class="tag"><b>TikTok</b><span data-l="fr">Format court</span><span data-l="en">Short</span><span data-l="zh">短视频</span></div>
+    </div>
+    <div class="slot v">
+      <div class="screen" id="slot-facebook"><!-- EMBED FACEBOOK : <iframe src="https://www.facebook.com/plugins/video.php?href=URL_VIDEO_ENCODEE" title="Facebook" allowfullscreen></iframe> -->
+        <a class="ph go" href="https://www.facebook.com/share/v/1CeHe2xw8s/" target="_blank" rel="noopener"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="vt"><span data-l="fr">Une richesse que nous ne mesurons pas encore</span><span data-l="en">A wealth we have not yet measured</span><span data-l="zh">我们尚未衡量的财富</span></span><span class="cta"><span data-l="fr">Regarder sur Facebook</span><span data-l="en">Watch on Facebook</span><span data-l="zh">在Facebook观看</span></span></a>
+      </div>
+      <div class="tag"><b>Facebook</b><span data-l="fr">Communauté</span><span data-l="en">Community</span><span data-l="zh">社区</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="end"><div class="wide">
+  <h2 data-l="fr">Venez, on va s'en sortir <span>ensemble !</span></h2>
+  <h2 data-l="en">Come, we will make it <span>together!</span></h2>
+  <h2 data-l="zh">来吧，我们<span>携手</span>同行！</h2>
+  <div class="btns">
+    <button type="button" class="btn w" id="share"><span data-l="fr">Copier le lien</span><span data-l="en">Copy link</span><span data-l="zh">复制链接</span></button>
+    <a class="btn o" href="/#contact"><span data-l="fr">Contacter le Groupe BOAZ</span><span data-l="en">Contact Groupe BOAZ</span><span data-l="zh">联系BOAZ集团</span></a>
+  </div>
+  <p class="note" id="note" aria-live="polite"></p>
+</div></section>
+</main>
+
+<footer>Groupe BOAZ · groupeboaz.com · © 2026</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btns=document.querySelectorAll('[data-set]');
+  function set(l){root.setAttribute('data-lang',l);root.setAttribute('lang',l==='zh'?'zh-CN':l);
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});
+    try{localStorage.setItem('boaz-lang',l)}catch(e){}}
+  btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set)})});
+  var saved='fr';try{saved=localStorage.getItem('boaz-lang')||'fr'}catch(e){}
+  set(saved);
+  document.getElementById('share').addEventListener('click',function(){
+    var n=document.getElementById('note'),u=location.href.split('#')[0];
+    var msg={fr:'Lien copié.',en:'Link copied.',zh:'链接已复制。'}[root.getAttribute('data-lang')];
+    if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){n.textContent=msg},function(){n.textContent=u})}else{n.textContent=u}
+  });
+})();
+</script>
+</body>
+</html>
