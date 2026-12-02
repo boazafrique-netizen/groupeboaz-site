@@ -17,6 +17,7 @@
 body{margin:0;background:#000}
 a{color:#FFFFFF}a:hover{color:#D9D9D9}
 </style>
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
 </head>
 <body>
 <div style="font-family: Inter, system-ui, sans-serif; color: #FFFFFF; background: #000000; width: 100%">
@@ -75,6 +76,17 @@ a{color:#FFFFFF}a:hover{color:#D9D9D9}
     <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 16px">
       <a href="#contact" style="display: inline-flex; align-items: center; justify-content: center; min-width: 240px; min-height: 48px; border-radius: 4px; background: #FFFFFF; color: #000000; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none">Investir</a>
       <a href="#vision" style="display: inline-flex; align-items: center; justify-content: center; min-width: 240px; min-height: 48px; border-radius: 4px; border: 2px solid #FFFFFF; color: #FFFFFF; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none">En savoir plus</a>
+    </div>
+  </section>
+
+  <!-- 2b. Centrale en 3D -->
+  <section id="centrale-3d" style="background: #050607; border-top: 1px solid #1c1f24; padding: 96px 24px; box-sizing: border-box">
+    <div style="max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center">
+      <p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.32em; text-transform: uppercase; color: #E0B23A">i-Focus SARL · Énergie</p>
+      <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 4.6vw, 52px); letter-spacing: 0.04em; text-transform: uppercase">La centrale en 3D</h2>
+      <p style="margin: 0; max-width: 560px; font-size: 16px; font-weight: 300; line-height: 1.6; color: #D9D9D9">Touchez et faites glisser pour faire tourner la centrale. Pincez pour zoomer.</p>
+      <model-viewer src="assets/3d/centrale-ifocus.glb" poster="assets/3d/centrale-ifocus-apercu.jpg" alt="Maquette 3D d'une centrale électrique aux couleurs d'i-Focus SARL" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="18deg" camera-orbit="-25deg 70deg 72m" camera-target="0m 7m 0m" min-camera-orbit="auto 10deg auto" max-camera-orbit="auto 88deg 160m" field-of-view="35deg" shadow-intensity="1.2" exposure="0.85" environment-image="neutral" interaction-prompt="auto" touch-action="pan-y" loading="lazy" style="width: 100%; height: min(70vh, 560px); background: radial-gradient(circle at 50% 40%, #1a1d22, #050607 70%); border: 1px solid #262626; border-radius: 6px"></model-viewer>
+      <p style="margin: 0; font-size: 12px; letter-spacing: 0.08em; color: #8C8C8C">Illustration – projet de centrale i-Focus SARL</p>
     </div>
   </section>
 
