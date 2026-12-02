@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FASO INDUSTRIE – Le secret des usines · Tous les épisodes</title>
+<meta name="description" content="FASO INDUSTRIE, l'émission d'i-Focus SARL présentée par le Camarade BOAZ, révèle le secret des usines, série après série. Première série : de la matière première au poste radio. Tous les épisodes en vidéo.">
+<meta property="og:title" content="FASO INDUSTRIE – Le secret des usines">
+<meta property="og:description" content="Comprendre comment on fabrique, pour apprendre à fabriquer chez nous. Toutes les séries et tous les épisodes.">
+<meta property="og:image" content="https://groupeboaz.com/assets/images/couverture-faso-industrie.jpg">
+<link rel="icon" type="image/png" href="/assets/logos/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap">
+<style>
+:root{--ink:#000;--panel:#0E1013;--line:#24272C;--text:#F2F0EB;--muted:#B5B2AA;--gold:#E0B23A;--green:#5FD06A}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.7}
+:lang(zh) body, [lang=zh]{font-family:"Noto Sans SC",Inter,sans-serif}
+a{color:var(--gold)}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+.wide{max-width:1160px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wide{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{font-family:"Space Grotesk",sans-serif;font-weight:700;letter-spacing:.32em;font-size:18px;text-decoration:none;color:var(--text)}
+.langs{display:flex;gap:6px}
+.langs button{min-height:40px;min-width:52px;padding:0 12px;border-radius:4px;border:1px solid var(--line);background:transparent;color:var(--muted);font:600 13px Inter,sans-serif;letter-spacing:.08em;cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#000}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:0}
+h1,h2,h3{font-family:"Space Grotesk","Noto Sans SC",sans-serif;line-height:1.1;margin:0}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero svg.art{position:absolute;inset:0;width:100%;height:100%}
+.hero .inner{position:relative;padding:120px 24px 96px;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(38px,6.4vw,78px);font-weight:700;text-transform:uppercase;letter-spacing:.02em;max-width:900px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.dek{font-size:clamp(17px,2vw,21px);font-weight:300;color:#DAD6CD;max-width:680px;margin:0}
+.byline{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.lead{font-size:20px;font-weight:300;color:#E6E2D9}
+article section{padding:56px 0 8px}
+article h2{font-size:clamp(26px,3.4vw,36px);margin:10px 0 18px;text-transform:uppercase;letter-spacing:.02em}
+article p{margin:0 0 18px;font-size:17.5px;color:#D8D5CE}
+.num{font-family:"Space Grotesk",sans-serif;font-weight:700;color:var(--gold);font-size:13px;letter-spacing:.3em}
+blockquote{margin:28px 0;padding:6px 0 6px 22px;border-left:3px solid var(--gold);font-size:20px;font-weight:300;color:#fff}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.manifesto{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:56px 0 0;padding:72px 0}
+.manifesto .label{text-align:center;color:var(--muted);font-size:15px;letter-spacing:.2em;text-transform:uppercase;margin:0 0 28px}
+.words{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.words div{background:var(--panel);padding:36px 24px;text-align:center}
+.words b{display:block;font-family:"Space Grotesk","Noto Sans SC",sans-serif;font-size:clamp(26px,3vw,34px);letter-spacing:.06em;text-transform:uppercase;color:#fff}
+.words small{display:block;margin-top:8px;color:var(--muted);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.words div:nth-child(2) b{color:var(--gold)}
+.fig{margin:32px 0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--panel)}
+.fig svg{display:block;width:100%;height:auto}
+.fig figcaption{padding:12px 16px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px;margin:24px 0}
+.card{border:1px solid var(--line);border-radius:6px;padding:24px;background:var(--panel)}
+.card h3{font-size:20px;text-transform:uppercase;letter-spacing:.04em;margin:10px 0 8px}
+.card p{font-size:15.5px;margin:0}
+.ico{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold)}
+/* videos */
+.videos{padding:88px 0;border-top:1px solid var(--line);margin-top:56px}
+.videos h2{font-size:clamp(28px,4vw,44px);text-transform:uppercase;text-align:center;margin:10px 0 12px}
+.videos .intro{text-align:center;color:var(--muted);max-width:620px;margin:0 auto 40px}
+.stage{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:end}
+@media (max-width:900px){.stage{grid-template-columns:repeat(2,minmax(0,1fr))}.stage .yt{grid-column:1/-1}}
+.slot{display:flex;flex-direction:column;gap:12px}
+.screen{position:relative;background:#111;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center}
+.yt .screen{aspect-ratio:16/9}
+.v .screen{aspect-ratio:9/16;border-radius:22px;border:6px solid #1c1f24}
+.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ph{padding:16px;color:var(--muted);font-size:13px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.play{width:64px;height:64px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;color:#000}
+.tag{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.tag b{color:var(--text);letter-spacing:.14em}
+.tag a{font-size:12px;letter-spacing:.1em}
+.end{text-align:center;padding:88px 0 64px}
+.end h2{font-size:clamp(30px,5vw,56px);text-transform:uppercase}
+.end h2 span{color:var(--gold)}
+.btns{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-width:220px;min-height:48px;border-radius:4px;font:600 14px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.btn.w{background:#fff;color:#000;border:0}
+.btn.o{border:2px solid #fff;color:#fff;background:transparent}
+.note{font-size:13px;color:var(--muted);margin-top:14px;min-height:20px}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;font-size:12px;letter-spacing:.1em;color:#8C8C8C}
+[data-l]{display:none}
+html[data-lang=fr] [data-l=fr],html[data-lang=en] [data-l=en],html[data-lang=zh] [data-l=zh]{display:revert}
+
+.big2{margin:40px 0;border:1px solid var(--line);border-radius:6px;background:var(--panel);padding:40px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:28px;align-items:center}
+.big2 .n{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:clamp(72px,14vw,140px);line-height:1;color:var(--gold)}
+.big2 p{margin:0;font-size:16px}
+.terr{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;max-width:300px}
+.terr i{aspect-ratio:1;border:1.5px solid #3a3d43;border-radius:2px}
+.terr i.g{background:var(--gold);border-color:var(--gold)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:28px 0}
+.stats div{background:var(--panel);padding:26px 20px}
+.stats b{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(30px,4vw,40px);color:#fff;line-height:1.1}
+.stats div:nth-child(odd) b{color:var(--gold)}
+.stats span{display:block;margin-top:8px;font-size:14px;color:var(--muted);line-height:1.5}
+.steps{list-style:none;margin:28px 0;padding:0;border-left:2px solid var(--line)}
+.steps li{position:relative;padding:0 0 26px 28px}
+.steps li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
+.steps b{display:block;font-family:"Space Grotesk",sans-serif;color:var(--gold);letter-spacing:.14em;font-size:13px;text-transform:uppercase}
+.steps span{color:#D8D5CE;font-size:16.5px}
+.src{font-size:13.5px;color:var(--muted)}.src li{margin-bottom:6px}
+.ytbox{position:relative;aspect-ratio:16/9;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#111;max-width:900px;margin:0 auto}
+.ytbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+.pl{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:900px){.pl{grid-template-columns:1fr}}
+.player{position:relative;aspect-ratio:16/9;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#0b0c0e}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.wait{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:20px;background:radial-gradient(circle at 50% 40%,rgba(224,178,58,.2),transparent 60%)}
+.wait b{font-family:"Space Grotesk",sans-serif;font-size:clamp(20px,3vw,30px);text-transform:uppercase}
+.wait span{color:var(--muted);font-size:14px}
+.now{margin:14px 0 0;font-size:15px;color:var(--muted)}.now b{color:var(--text)}
+.eps{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:10px;overflow:auto;max-height:560px;background:var(--panel)}
+.eps li{border-bottom:1px solid var(--line)}
+.eps li.sh{padding:16px 16px 12px;background:#0a0b0d;position:sticky;top:0;z-index:1}
+.eps li.sh b{display:block;font:700 13px "Space Grotesk",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.eps li.sh small{display:block;margin-top:4px;color:var(--muted);font-size:13px;line-height:1.45}
+.eps button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:72px 1fr;gap:12px;width:100%;padding:14px 16px;cursor:pointer;min-height:56px}
+.eps button:hover,.eps button[aria-current=true]{background:#17191d}
+.eps button[aria-current=true] .no{color:#000;background:var(--gold)}
+.eps .no{align-self:start;font:700 12px "Space Grotesk",sans-serif;letter-spacing:.08em;color:var(--gold);border:1px solid var(--gold);border-radius:4px;padding:4px 6px;text-align:center}
+.eps .tt{font-weight:600;color:var(--text);font-size:15px;line-height:1.35}
+.eps .st{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-top:4px}
+.eps .on .st{color:var(--green)}.eps .off .st{color:#7d7a73}.eps .off .tt{color:#8f8c85}
+</style>
+</head>
+<body>
+<header class="top"><div class="wide">
+  <a class="logo" href="/" style="display:flex;align-items:center;gap:10px"><img src="/assets/logos/logo-ifocus.png" alt="Logo i-Focus SARL" style="width:36px;height:36px;object-fit:contain"><img src="/assets/logos/logo-boaz-international.png" alt="Logo Groupe BOAZ International" style="width:34px;height:34px;object-fit:contain">BOAZ</a>
+  <a href="/articles/" style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none">← Actualités</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <svg class="art" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs><radialGradient id="sun" cx="78%" cy="55%" r="42%"><stop offset="0" stop-color="#E0B23A" stop-opacity=".35"/><stop offset="1" stop-color="#E0B23A" stop-opacity="0"/></radialGradient></defs>
+    <rect width="1440" height="720" fill="#050506"/><rect width="1440" height="720" fill="url(#sun)"/>
+    <g stroke="#E0B23A" fill="none" stroke-width="3" opacity=".6">
+      <rect x="930" y="300" width="400" height="240" rx="22"/><line x1="1000" y1="300" x2="1130" y2="190"/><circle cx="1050" cy="420" r="80"/><circle cx="1050" cy="420" r="40" stroke-width="1.5"/>
+      <rect x="1160" y="350" width="140" height="52" rx="6"/><circle cx="1220" cy="470" r="30"/>
+    </g>
+    <path d="M0 690 C 360 630 720 690 1440 590" stroke="#5FD06A" stroke-width="2" fill="none" opacity=".5"/>
+  </svg>
+  <div class="wide inner">
+    <p class="kicker">Une émission i-Focus SARL · présentée par le Camarade BOAZ</p>
+    <h1>FASO INDUSTRIE <em>Le secret des usines</em></h1>
+    <p class="dek">Une émission pour comprendre comment on fabrique les objets de notre quotidien, et ce que le Burkina peut fabriquer lui-même. Elle avance par séries. La première démonte un poste radio, pièce par pièce, jusqu'à la mine.</p>
+    <div class="byline"><span>Par Camarade BOAZ</span><span>Ouagadougou · Zone 1</span><a href="#episodes" style="color:var(--gold)">Voir les épisodes ↓</a></div>
+  </div>
+</section>
+
+<article class="wrap">
+<section>
+  <p class="lead">Le 23 janvier 2026, le Burkina Faso a inauguré deux data centers et rapatrié ses données. C'est une vraie victoire. Mais ouvrons un serveur : le disque dur, le processeur, la mémoire, les câbles… rien de tout cela n'est fabriqué chez nous.</p>
+  <p>Nos données sont rentrées à la maison. La maison, elle, reste importée. D'où la question qui a lancé FASO INDUSTRIE : comment construire une vraie souveraineté technologique sans apprendre, pas à pas, à fabriquer ?</p>
+  <blockquote>« Nous ne voulons plus seulement apprendre à utiliser les technologies. Nous voulons apprendre à les comprendre, à les concevoir et progressivement à les fabriquer. »<cite>— Camarade BOAZ</cite></blockquote>
+</section>
+
+<section>
+  <p class="num">01</p>
+  <h2>Une émission, plusieurs séries</h2>
+  <p>FASO INDUSTRIE n'est pas une vidéo isolée : c'est une émission. Chaque série prend un sujet et le suit de bout en bout, de la matière première jusqu'au produit fini. Une série se termine, une autre commence, sur un autre secteur : électronique, machines, énergie, matériaux… Tous les épisodes, de toutes les séries, sont rassemblés sur cette page.</p>
+  <p>Avant la série radio, l'émission a déjà expliqué le fonctionnement d'une presse à pavés et celui d'un panneau solaire.</p>
+</section>
+
+<section>
+  <p class="num">02</p>
+  <h2>Série 1 : pourquoi un poste radio ?</h2>
+  <p>Tout le monde connaît le poste radio de la cour familiale. Il est simple à première vue, mais il réunit les briques de toute l'électronique moderne : résistances, condensateurs, bobines, transistors, haut-parleur… Les mêmes familles de pièces se retrouvent dans un téléphone, un ordinateur ou un serveur de data center.</p>
+  <p>Comprendre comment on fabrique chacune de ces pièces, c'est comprendre le chemin qu'un pays doit parcourir pour passer de consommateur à producteur. 15 numéros, une pièce par numéro. À la fin de la série, nous rallumerons ce poste ensemble.</p>
+</section>
+
+<section>
+  <p class="num">03</p>
+  <h2>Un même chemin à chaque numéro</h2>
+  <ul class="steps">
+    <li><b>La pièce du jour</b><span>À quoi elle sert, dans la radio, dans le téléphone, dans la vie de tous les jours.</span></li>
+    <li><b>Les secrets d'expert</b><span>Comment elle fonctionne, comment la lire et la choisir comme un technicien.</span></li>
+    <li><b>De la mine à l'usine</b><span>D'où vient la matière première, comment elle est transformée, les machines et les contrôles qualité.</span></li>
+    <li><b>Et chez nous ?</b><span>Ce que le Burkina peut déjà faire aujourd'hui, dit honnêtement, et ce qu'il faudrait pour aller plus loin.</span></li>
+    <li><b>Le défi du jour</b><span>Une question à résoudre en commentaire. La réponse est donnée au numéro suivant.</span></li>
+  </ul>
+</section>
+
+<section>
+  <p class="num">04</p>
+  <h2>Pour qui ?</h2>
+  <div class="cards">
+    <div class="card"><h3>Élèves & étudiants</h3><p>Comprendre l'électronique et l'industrie avec des images simples et des exemples de chez nous.</p></div>
+    <div class="card"><h3>Techniciens & artisans</h3><p>Réparateurs, bobineurs, électriciens : vos métiers sont la base de l'industrie de demain.</p></div>
+    <div class="card"><h3>Entrepreneurs & décideurs</h3><p>Repérer les pièces que le Burkina pourrait fabriquer en premier, et les filières à construire.</p></div>
+  </div>
+</section>
+</article>
+
+<section class="videos" id="episodes"><div class="wide">
+  <p class="kicker" style="text-align:center">La playlist</p>
+  <h2>Tous les épisodes</h2>
+  <p class="intro">Chaque épisode apparaît ici dès sa publication sur YouTube, rangé dans sa série. Choisissez un épisode dans la liste.</p>
+  <div class="pl">
+    <div>
+      <div class="player" id="player"></div>
+      <p class="now" id="now"></p>
+    </div>
+    <ul class="eps" id="eps" aria-label="Liste des épisodes"></ul>
+  </div>
+  <p style="text-align:center;margin-top:22px"><a href="https://wa.me/22678448822" target="_blank" rel="noopener">Être prévenu du prochain numéro sur WhatsApp ↗</a></p>
+</div></section>
+
+<section class="end"><div class="wide">
+  <h2>Venez, on va s'en sortir <span>ensemble !</span></h2>
+  <div class="btns">
+    <a class="btn w" href="#episodes">Regarder les épisodes</a>
+    <a class="btn o" href="/#contact">Soutenir ou sponsoriser l'émission</a>
+  </div>
+</div></section>
+</main>
+<footer>FASO INDUSTRIE · une émission i-Focus SARL · groupeboaz.com · © 2026</footer>
+
+<script src="episodes.js"></script>
+<script>
+(function(){
+  var P=document.getElementById('player'),N=document.getElementById('now'),L=document.getElementById('eps');
+  var src=function(id){return 'https://www.youtube-nocookie.com/embed/'+id+'?rel=0'};
+  function frame(url,title){P.innerHTML='<iframe src="'+url+'" title="'+title.replace(/"/g,'')+'" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'}
+  function wait(){P.innerHTML='<div class="wait"><b>Premier épisode bientôt en ligne</b><span>Abonnez-vous à la chaîne pour être prévenu.</span></div>'}
+  var btns=[],all=[];
+  function play(i,auto){var e=all[i];if(!e.yt)return;
+    frame(src(e.yt)+(auto?'&autoplay=1':''),'FASO INDUSTRIE '+e.n+' '+e.t);
+    N.innerHTML='<b>'+e.s+' — '+e.n+' · '+e.t+'</b><br>'+e.d+' <a href="https://youtu.be/'+e.yt+'" target="_blank" rel="noopener">YouTube ↗</a>';
+    btns.forEach(function(b,k){b.setAttribute('aria-current',k===i?'true':'false')});}
+  SERIES.forEach(function(s){
+    var h=document.createElement('li');h.className='sh';h.innerHTML='<b>'+s.titre+'</b><small>'+s.resume+'</small>';L.appendChild(h);
+    s.episodes.forEach(function(e){
+      var i=all.length;e.s=s.titre.split(' · ')[0];all.push(e);
+      var li=document.createElement('li'),b=document.createElement('button');b.type='button';li.className=e.yt?'on':'off';
+      b.innerHTML='<span class="no">'+e.n+'</span><span><span class="tt">'+(e.t||'Pièce à découvrir')+'</span><span class="st">'+(e.yt?'▶ Regarder':'Bientôt sur YouTube')+'</span></span>';
+      if(e.yt)b.addEventListener('click',function(){play(i,true);if(innerWidth<900)P.scrollIntoView({behavior:'smooth',block:'center'})});else b.setAttribute('aria-disabled','true');
+      li.appendChild(b);L.appendChild(li);btns.push(b);});
+  });
+  var last=-1;all.forEach(function(e,i){if(e.yt)last=i});
+  if(last>=0)play(last,false); else wait();
+})();
+</script>
+</body>
+</html>
