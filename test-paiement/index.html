@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Test paiement Mobile Money – BeShop</title>
+<style>
+body{margin:0;background:#000;color:#F2F0EB;font-family:Inter,system-ui,sans-serif;padding:24px 18px;line-height:1.5}
+h1{font-size:22px;margin:0 0 6px}
+p{color:#C9C5BC;font-size:14px;margin:0 0 18px}
+label{display:block;font-size:13px;color:#A8A49B;margin-bottom:6px}
+input{width:100%;box-sizing:border-box;height:48px;border-radius:10px;border:1px solid #2A2D33;background:#0E1013;color:#F2F0EB;font-size:18px;padding:0 12px;margin-bottom:18px}
+.card{border:1px solid #E0B23A;border-radius:12px;padding:14px;margin-bottom:14px;background:#16130A}
+.op{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#E0B23A}
+.code{font-size:20px;font-weight:700;margin:6px 0 12px;word-break:break-all}
+.row{display:flex;gap:8px}
+a.btn,button{flex:1;min-height:48px;border-radius:10px;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer}
+a.btn{background:#E0B23A;color:#000}
+button{background:transparent;border:1px solid #E0B23A;color:#E0B23A;flex:0 0 96px}
+small{display:block;color:#8C8C8C;font-size:12px;margin-top:18px}
+</style>
+</head>
+<body>
+<h1>Test du paiement Mobile Money</h1>
+<p>Page de test BeShop. Indiquez un montant, puis touchez « Composer le code ».</p>
+<label for="m">Montant (FCFA)</label>
+<input id="m" type="number" inputmode="numeric" value="100" min="1">
+
+<div class="card">
+  <div class="op">Orange Money</div>
+  <div class="code" id="c-om"></div>
+  <div class="row"><a class="btn" id="a-om" href="#">Composer le code</a><button type="button" data-copy="c-om">Copier</button></div>
+</div>
+<div class="card">
+  <div class="op">Moov Money</div>
+  <div class="code" id="c-mv"></div>
+  <div class="row"><a class="btn" id="a-mv" href="#">Composer le code</a><button type="button" data-copy="c-mv">Copier</button></div>
+</div>
+<small>Sur iPhone, si le clavier d'appel ne s'ouvre pas, touchez « Copier » puis collez le code dans l'application Téléphone.</small>
+
+<script>
+var P={om:'*144*10*05181844*',mv:'*555*10*70734317*'};
+function upd(){
+  var m=Math.max(1,Math.round(Number(document.getElementById('m').value)||0));
+  ['om','mv'].forEach(function(k){
+    var code=P[k]+m+'#';
+    document.getElementById('c-'+k).textContent=code;
+    document.getElementById('a-'+k).href='tel:'+code.replace(/\*/g,'%2A').replace(/#/g,'%23');
+  });
+}
+document.getElementById('m').addEventListener('input',upd);
+document.querySelectorAll('[data-copy]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=document.getElementById(b.dataset.copy).textContent;
+    var done=function(){b.textContent='Copié';setTimeout(function(){b.textContent='Copier'},1500)};
+    if(navigator.clipboard){navigator.clipboard.writeText(t).then(done,function(){prompt('Copiez le code :',t)})}else{prompt('Copiez le code :',t)}
+  });
+});
+upd();
+</script>
+</body>
+</html>
