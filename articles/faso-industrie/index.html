@@ -132,7 +132,7 @@ html[data-lang=fr] [data-l=fr],html[data-lang=en] [data-l=en],html[data-lang=zh]
 .chans a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;border-radius:6px;font-weight:600;font-size:15px;text-decoration:none;color:#000}
 .chans a[hidden]{display:none}.c-wa{background:#25D366}.c-tg{background:#2AABEE}.c-yt{background:#FF0033;color:#fff!important}
 .mail{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.mail input[type=email]{flex:1 1 220px;min-height:52px;border-radius:6px;border:1px solid var(--line);background:#000;color:var(--text);padding:0 14px;font:16px Inter,sans-serif}
+.mail input[type=email],.mail input[type=tel]{flex:1 1 220px;min-height:52px;border-radius:6px;border:1px solid var(--line);background:#000;color:var(--text);padding:0 14px;font:16px Inter,sans-serif}
 .mail button{min-height:52px;padding:0 22px;border-radius:6px;border:0;background:var(--gold);color:#000;font:600 15px Inter,sans-serif;cursor:pointer}
 .mail small{flex-basis:100%;color:var(--muted);font-size:12.5px}
 </style>
@@ -222,16 +222,38 @@ html[data-lang=fr] [data-l=fr],html[data-lang=en] [data-l=en],html[data-lang=zh]
     <h3>Prévenez-moi à chaque nouvelle vidéo</h3>
     <p>Choisissez où recevoir l'alerte. C'est gratuit, et vous pouvez vous désinscrire à tout moment.</p>
     <div class="chans">
-      <a class="c-wa" id="l-wa" href="https://wa.me/22678448822?text=Bonjour%2C%20je%20veux%20%C3%AAtre%20pr%C3%A9venu(e)%20%C3%A0%20chaque%20nouvel%20%C3%A9pisode%20de%20FASO%20INDUSTRIE." target="_blank" rel="noopener">WhatsApp</a>
+      <a class="c-wa" id="l-wa" href="#" target="_blank" rel="noopener" hidden>Chaîne WhatsApp</a>
       <a class="c-tg" id="l-tg" href="#" target="_blank" rel="noopener" hidden>Telegram</a>
       <a class="c-yt" id="l-yt" href="#" target="_blank" rel="noopener" hidden>S'abonner sur YouTube 🔔</a>
     </div>
     <form class="mail" name="alertes-faso-industrie" method="POST" data-netlify="true" netlify-honeypot="site-web" action="/articles/faso-industrie/merci/">
       <input type="hidden" name="form-name" value="alertes-faso-industrie">
+      <input type="hidden" name="canal" value="WhatsApp">
+      <p hidden><label>Ne pas remplir <input name="site-web"></label></p>
+      <input type="tel" name="whatsapp" required inputmode="tel" placeholder="Votre n° WhatsApp (+226…)" aria-label="Votre numéro WhatsApp" autocomplete="tel" pattern="[+0-9 ]{8,20}">
+      <button type="submit" style="background:#25D366">Recevoir sur WhatsApp</button>
+    </form>
+    <form class="mail" name="alertes-faso-industrie" method="POST" data-netlify="true" netlify-honeypot="site-web" action="/articles/faso-industrie/merci/">
+      <input type="hidden" name="form-name" value="alertes-faso-industrie">
+      <input type="hidden" name="canal" value="E-mail">
       <p hidden><label>Ne pas remplir <input name="site-web"></label></p>
       <input type="email" name="email" required placeholder="Votre adresse e-mail" aria-label="Votre adresse e-mail" autocomplete="email">
       <button type="submit">Recevoir par e-mail</button>
-      <small>Votre adresse sert uniquement à vous prévenir des nouveaux épisodes de FASO INDUSTRIE.</small>
+      <small>Vos coordonnées servent uniquement à vous prévenir des nouveaux épisodes de FASO INDUSTRIE.</small>
+    </form>
+  </div>
+  <div class="notif" id="demande" style="margin-top:24px">
+    <p class="kicker" style="text-align:center">À vous la parole</p>
+    <h3>Demandez une vidéo</h3>
+    <p>Une machine, une usine, un produit que vous voulez comprendre ? Proposez le sujet du prochain épisode.</p>
+    <form class="mail" name="demande-video" method="POST" data-netlify="true" netlify-honeypot="site-web" action="/articles/faso-industrie/merci/?demande">
+      <input type="hidden" name="form-name" value="demande-video">
+      <p hidden><label>Ne pas remplir <input name="site-web"></label></p>
+      <input type="text" name="sujet" required placeholder="Sujet (ex. fabriquer le ciment)" aria-label="Sujet de la vidéo" style="flex-basis:100%;min-height:52px;border-radius:6px;border:1px solid var(--line);background:#000;color:var(--text);padding:0 14px;font:16px Inter,sans-serif">
+      <textarea name="details" rows="3" placeholder="Pourquoi ce sujet ? (facultatif)" aria-label="Détails" style="flex-basis:100%;border-radius:6px;border:1px solid var(--line);background:#000;color:var(--text);padding:12px 14px;font:16px Inter,sans-serif"></textarea>
+      <input type="text" name="nom" placeholder="Votre nom (facultatif)" aria-label="Votre nom" autocomplete="name" style="flex:1 1 200px;min-height:52px;border-radius:6px;border:1px solid var(--line);background:#000;color:var(--text);padding:0 14px;font:16px Inter,sans-serif">
+      <input type="tel" name="whatsapp" placeholder="Votre WhatsApp (facultatif)" aria-label="Votre numéro WhatsApp" inputmode="tel" style="flex:1 1 200px;min-height:52px;border-radius:6px;border:1px solid var(--line);background:#000;color:var(--text);padding:0 14px;font:16px Inter,sans-serif">
+      <button type="submit" style="flex-basis:100%">Envoyer ma demande</button>
     </form>
   </div>
 </div></section>
@@ -254,7 +276,7 @@ html[data-lang=fr] [data-l=fr],html[data-lang=en] [data-l=en],html[data-lang=zh]
   function frame(url,title){P.innerHTML='<iframe src="'+url+'" title="'+title.replace(/"/g,'')+'" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'}
   function wait(){P.innerHTML='<div class="wait"><b>Premier épisode bientôt en ligne</b><span>Abonnez-vous à la chaîne pour être prévenu.</span></div>'}
   var A=window.ABONNEMENT||{};
-  if(A.whatsappChaine){var w=document.getElementById('l-wa');w.href=A.whatsappChaine;w.textContent='Chaîne WhatsApp';}
+  if(A.whatsappChaine){var w=document.getElementById('l-wa');w.href=A.whatsappChaine;w.hidden=false;}
   if(A.telegram){var t=document.getElementById('l-tg');t.href=A.telegram;t.hidden=false;}
   if(A.youtube){var y=document.getElementById('l-yt');y.href=A.youtube;y.hidden=false;}
   var btns=[],all=[];
