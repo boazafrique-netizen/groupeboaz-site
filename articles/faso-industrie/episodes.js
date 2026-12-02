@@ -7,7 +7,7 @@ var SERIES = [
     titre: "Série 1 · De la matière première au poste radio",
     resume: "15 numéros, une pièce par numéro : nous démontons un poste radio et remontons chaque composant jusqu'à la mine.",
     episodes: [
-      {n:"Spécial 01", t:"Qui fabrique nos machines ?", d:"Le Burkina a rapatrié ses données dans ses data centers. Mais qui fabrique les machines ? L'introduction de la série.", yt:""},
+      {n:"Spécial 01", t:"Qui fabrique nos machines ?", d:"Le Burkina a rapatrié ses données dans ses data centers. Mais qui fabrique les machines ? L'introduction de la série.", yt:"fcvvrqfSjDQ"},
       {n:"N° 01", t:"La résistance", d:"Une pièce minuscule qui n'a rien de simple.", yt:""},
       {n:"N° 02", t:"Le condensateur céramique", d:"Des centaines de couches cuites à plus de 1 000 °C, et lire « 104 » comme un technicien.", yt:""},
       {n:"N° 03", t:"Le condensateur électrolytique", d:"Le réservoir d'énergie du poste radio.", yt:""},
