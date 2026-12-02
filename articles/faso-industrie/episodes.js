@@ -2,6 +2,12 @@
    Publier un épisode : coller l'identifiant YouTube dans "yt".
    Exemple : https://youtu.be/AbC123xyz  ->  yt: "AbC123xyz"
    Nouvelle série : copier un bloc { titre:..., episodes:[...] } et le remplir. */
+/* Liens d'abonnement : remplir quand ils existent (laisser "" sinon, le bouton reste caché). */
+var ABONNEMENT = {
+  youtube: "",          /* ex. https://www.youtube.com/@ifocus?sub_confirmation=1 */
+  telegram: "",         /* ex. https://t.me/fasoindustrie */
+  whatsappChaine: ""    /* ex. https://whatsapp.com/channel/XXXX */
+};
 var SERIES = [
   {
     titre: "Série 1 · De la matière première au poste radio",

@@ -124,6 +124,17 @@ html[data-lang=fr] [data-l=fr],html[data-lang=en] [data-l=en],html[data-lang=zh]
 .eps .tt{font-weight:600;color:var(--text);font-size:15px;line-height:1.35}
 .eps .st{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-top:4px}
 .eps .on .st{color:var(--green)}.eps .off .st{color:#7d7a73}.eps .off .tt{color:#8f8c85}
+
+.notif{margin:48px auto 0;max-width:900px;border:1px solid var(--gold);border-radius:10px;background:var(--panel);padding:32px 24px}
+.notif h3{font-size:clamp(22px,3vw,28px);text-transform:uppercase;text-align:center;margin:8px 0 6px}
+.notif>p{text-align:center;color:var(--muted);margin:0 0 22px}
+.chans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px}
+.chans a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;border-radius:6px;font-weight:600;font-size:15px;text-decoration:none;color:#000}
+.chans a[hidden]{display:none}.c-wa{background:#25D366}.c-tg{background:#2AABEE}.c-yt{background:#FF0033;color:#fff!important}
+.mail{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.mail input[type=email]{flex:1 1 220px;min-height:52px;border-radius:6px;border:1px solid var(--line);background:#000;color:var(--text);padding:0 14px;font:16px Inter,sans-serif}
+.mail button{min-height:52px;padding:0 22px;border-radius:6px;border:0;background:var(--gold);color:#000;font:600 15px Inter,sans-serif;cursor:pointer}
+.mail small{flex-basis:100%;color:var(--muted);font-size:12.5px}
 </style>
 </head>
 <body>
@@ -147,7 +158,7 @@ html[data-lang=fr] [data-l=fr],html[data-lang=en] [data-l=en],html[data-lang=zh]
     <p class="kicker">Une émission i-Focus SARL · présentée par le Camarade BOAZ</p>
     <h1>FASO INDUSTRIE <em>Le secret des usines</em></h1>
     <p class="dek">Une émission pour comprendre comment on fabrique les objets de notre quotidien, et ce que le Burkina peut fabriquer lui-même. Elle avance par séries. La première démonte un poste radio, pièce par pièce, jusqu'à la mine.</p>
-    <div class="byline"><span>Par Camarade BOAZ</span><span>Ouagadougou · Zone 1</span><a href="#episodes" style="color:var(--gold)">Voir les épisodes ↓</a></div>
+    <div class="byline"><span>Par Camarade BOAZ</span><span>Ouagadougou · Zone 1</span><a href="#episodes" style="color:var(--gold)">Voir les épisodes ↓</a><a href="#notif" style="color:var(--gold)">Être prévenu ↓</a></div>
   </div>
 </section>
 
@@ -206,7 +217,23 @@ html[data-lang=fr] [data-l=fr],html[data-lang=en] [data-l=en],html[data-lang=zh]
     </div>
     <ul class="eps" id="eps" aria-label="Liste des épisodes"></ul>
   </div>
-  <p style="text-align:center;margin-top:22px"><a href="https://wa.me/22678448822" target="_blank" rel="noopener">Être prévenu du prochain numéro sur WhatsApp ↗</a></p>
+  <div class="notif" id="notif">
+    <p class="kicker" style="text-align:center">Ne ratez aucun épisode</p>
+    <h3>Prévenez-moi à chaque nouvelle vidéo</h3>
+    <p>Choisissez où recevoir l'alerte. C'est gratuit, et vous pouvez vous désinscrire à tout moment.</p>
+    <div class="chans">
+      <a class="c-wa" id="l-wa" href="https://wa.me/22678448822?text=Bonjour%2C%20je%20veux%20%C3%AAtre%20pr%C3%A9venu(e)%20%C3%A0%20chaque%20nouvel%20%C3%A9pisode%20de%20FASO%20INDUSTRIE." target="_blank" rel="noopener">WhatsApp</a>
+      <a class="c-tg" id="l-tg" href="#" target="_blank" rel="noopener" hidden>Telegram</a>
+      <a class="c-yt" id="l-yt" href="#" target="_blank" rel="noopener" hidden>S'abonner sur YouTube 🔔</a>
+    </div>
+    <form class="mail" name="alertes-faso-industrie" method="POST" data-netlify="true" netlify-honeypot="site-web" action="/articles/faso-industrie/merci/">
+      <input type="hidden" name="form-name" value="alertes-faso-industrie">
+      <p hidden><label>Ne pas remplir <input name="site-web"></label></p>
+      <input type="email" name="email" required placeholder="Votre adresse e-mail" aria-label="Votre adresse e-mail" autocomplete="email">
+      <button type="submit">Recevoir par e-mail</button>
+      <small>Votre adresse sert uniquement à vous prévenir des nouveaux épisodes de FASO INDUSTRIE.</small>
+    </form>
+  </div>
 </div></section>
 
 <section class="end"><div class="wide">
@@ -226,6 +253,10 @@ html[data-lang=fr] [data-l=fr],html[data-lang=en] [data-l=en],html[data-lang=zh]
   var src=function(id){return 'https://www.youtube-nocookie.com/embed/'+id+'?rel=0'};
   function frame(url,title){P.innerHTML='<iframe src="'+url+'" title="'+title.replace(/"/g,'')+'" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'}
   function wait(){P.innerHTML='<div class="wait"><b>Premier épisode bientôt en ligne</b><span>Abonnez-vous à la chaîne pour être prévenu.</span></div>'}
+  var A=window.ABONNEMENT||{};
+  if(A.whatsappChaine){var w=document.getElementById('l-wa');w.href=A.whatsappChaine;w.textContent='Chaîne WhatsApp';}
+  if(A.telegram){var t=document.getElementById('l-tg');t.href=A.telegram;t.hidden=false;}
+  if(A.youtube){var y=document.getElementById('l-yt');y.href=A.youtube;y.hidden=false;}
   var btns=[],all=[];
   function play(i,auto){var e=all[i];if(!e.yt)return;
     frame(src(e.yt)+(auto?'&autoplay=1':''),'FASO INDUSTRIE '+e.n+' '+e.t);
