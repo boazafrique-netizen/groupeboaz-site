@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La vraie compétition reste à venir – Camarade BOAZ</title>
+<meta name="description" content="Le Burkina Faso n'a urbanisé qu'environ 2 % de son territoire. Pour Camarade BOAZ, les grandes réalisations actuelles ne sont que des matchs d'entraînement : la vraie compétition, et les vraies opportunités pour les partenaires, restent à venir.">
+<meta property="og:title" content="La vraie compétition reste à venir – Camarade BOAZ">
+<meta property="og:description" content="2 % du territoire urbanisé, 98 % à construire. Pourquoi le moment de s'engager au Burkina Faso, c'est maintenant.">
+<meta property="og:image" content="https://groupeboaz.com/assets/images/couverture-vraie-competition.jpg">
+<link rel="icon" type="image/png" href="/assets/logos/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap">
+<style>
+:root{--ink:#000;--panel:#0E1013;--line:#24272C;--text:#F2F0EB;--muted:#B5B2AA;--gold:#E0B23A;--green:#5FD06A}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.7}
+:lang(zh) body, [lang=zh]{font-family:"Noto Sans SC",Inter,sans-serif}
+a{color:var(--gold)}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+.wide{max-width:1160px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wide{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{font-family:"Space Grotesk",sans-serif;font-weight:700;letter-spacing:.32em;font-size:18px;text-decoration:none;color:var(--text)}
+.langs{display:flex;gap:6px}
+.langs button{min-height:40px;min-width:52px;padding:0 12px;border-radius:4px;border:1px solid var(--line);background:transparent;color:var(--muted);font:600 13px Inter,sans-serif;letter-spacing:.08em;cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#000}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:0}
+h1,h2,h3{font-family:"Space Grotesk","Noto Sans SC",sans-serif;line-height:1.1;margin:0}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero svg.art{position:absolute;inset:0;width:100%;height:100%}
+.hero .inner{position:relative;padding:120px 24px 96px;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(38px,6.4vw,78px);font-weight:700;text-transform:uppercase;letter-spacing:.02em;max-width:900px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.dek{font-size:clamp(17px,2vw,21px);font-weight:300;color:#DAD6CD;max-width:680px;margin:0}
+.byline{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.lead{font-size:20px;font-weight:300;color:#E6E2D9}
+article section{padding:56px 0 8px}
+article h2{font-size:clamp(26px,3.4vw,36px);margin:10px 0 18px;text-transform:uppercase;letter-spacing:.02em}
+article p{margin:0 0 18px;font-size:17.5px;color:#D8D5CE}
+.num{font-family:"Space Grotesk",sans-serif;font-weight:700;color:var(--gold);font-size:13px;letter-spacing:.3em}
+blockquote{margin:28px 0;padding:6px 0 6px 22px;border-left:3px solid var(--gold);font-size:20px;font-weight:300;color:#fff}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.manifesto{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:56px 0 0;padding:72px 0}
+.manifesto .label{text-align:center;color:var(--muted);font-size:15px;letter-spacing:.2em;text-transform:uppercase;margin:0 0 28px}
+.words{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.words div{background:var(--panel);padding:36px 24px;text-align:center}
+.words b{display:block;font-family:"Space Grotesk","Noto Sans SC",sans-serif;font-size:clamp(26px,3vw,34px);letter-spacing:.06em;text-transform:uppercase;color:#fff}
+.words small{display:block;margin-top:8px;color:var(--muted);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.words div:nth-child(2) b{color:var(--gold)}
+.fig{margin:32px 0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--panel)}
+.fig svg{display:block;width:100%;height:auto}
+.fig figcaption{padding:12px 16px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px;margin:24px 0}
+.card{border:1px solid var(--line);border-radius:6px;padding:24px;background:var(--panel)}
+.card h3{font-size:20px;text-transform:uppercase;letter-spacing:.04em;margin:10px 0 8px}
+.card p{font-size:15.5px;margin:0}
+.ico{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold)}
+/* videos */
+.videos{padding:88px 0;border-top:1px solid var(--line);margin-top:56px}
+.videos h2{font-size:clamp(28px,4vw,44px);text-transform:uppercase;text-align:center;margin:10px 0 12px}
+.videos .intro{text-align:center;color:var(--muted);max-width:620px;margin:0 auto 40px}
+.stage{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:end}
+@media (max-width:900px){.stage{grid-template-columns:repeat(2,minmax(0,1fr))}.stage .yt{grid-column:1/-1}}
+.slot{display:flex;flex-direction:column;gap:12px}
+.screen{position:relative;background:#111;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center}
+.yt .screen{aspect-ratio:16/9}
+.v .screen{aspect-ratio:9/16;border-radius:22px;border:6px solid #1c1f24}
+.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ph{padding:16px;color:var(--muted);font-size:13px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.play{width:64px;height:64px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;color:#000}
+.tag{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.tag b{color:var(--text);letter-spacing:.14em}
+.tag a{font-size:12px;letter-spacing:.1em}
+.end{text-align:center;padding:88px 0 64px}
+.end h2{font-size:clamp(30px,5vw,56px);text-transform:uppercase}
+.end h2 span{color:var(--gold)}
+.btns{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-width:220px;min-height:48px;border-radius:4px;font:600 14px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.btn.w{background:#fff;color:#000;border:0}
+.btn.o{border:2px solid #fff;color:#fff;background:transparent}
+.note{font-size:13px;color:var(--muted);margin-top:14px;min-height:20px}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;font-size:12px;letter-spacing:.1em;color:#8C8C8C}
+[data-l]{display:none}
+html[data-lang=fr] [data-l=fr],html[data-lang=en] [data-l=en],html[data-lang=zh] [data-l=zh]{display:revert}
+
+.big2{margin:40px 0;border:1px solid var(--line);border-radius:6px;background:var(--panel);padding:40px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:28px;align-items:center}
+.big2 .n{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:clamp(72px,14vw,140px);line-height:1;color:var(--gold)}
+.big2 p{margin:0;font-size:16px}
+.terr{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;max-width:300px}
+.terr i{aspect-ratio:1;border:1.5px solid #3a3d43;border-radius:2px}
+.terr i.g{background:var(--gold);border-color:var(--gold)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:28px 0}
+.stats div{background:var(--panel);padding:26px 20px}
+.stats b{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(30px,4vw,40px);color:#fff;line-height:1.1}
+.stats div:nth-child(odd) b{color:var(--gold)}
+.stats span{display:block;margin-top:8px;font-size:14px;color:var(--muted);line-height:1.5}
+.steps{list-style:none;margin:28px 0;padding:0;border-left:2px solid var(--line)}
+.steps li{position:relative;padding:0 0 26px 28px}
+.steps li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
+.steps b{display:block;font-family:"Space Grotesk",sans-serif;color:var(--gold);letter-spacing:.14em;font-size:13px;text-transform:uppercase}
+.steps span{color:#D8D5CE;font-size:16.5px}
+.src{font-size:13.5px;color:var(--muted)}.src li{margin-bottom:6px}
+.ytbox{position:relative;aspect-ratio:16/9;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#111;max-width:900px;margin:0 auto}
+.ytbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+</style>
+</head>
+<body>
+<header class="top"><div class="wide">
+  <a class="logo" href="/" style="display:flex;align-items:center;gap:10px"><img src="/assets/logos/logo-ifocus.png" alt="Logo i-Focus SARL" style="width:36px;height:36px;object-fit:contain"><img src="/assets/logos/logo-boaz-international.png" alt="Logo Groupe BOAZ International" style="width:34px;height:34px;object-fit:contain">BOAZ</a>
+  <a href="/articles/" style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none">← Actualités</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <svg class="art" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs><radialGradient id="sun" cx="78%" cy="55%" r="42%"><stop offset="0" stop-color="#E0B23A" stop-opacity=".35"/><stop offset="1" stop-color="#E0B23A" stop-opacity="0"/></radialGradient></defs>
+    <rect width="1440" height="720" fill="#050506"/><rect width="1440" height="720" fill="url(#sun)"/>
+    <g stroke="#E0B23A" fill="none" opacity=".45" stroke-width="1.5">
+      <rect x="900" y="200" width="440" height="300" rx="4"/><line x1="1120" y1="200" x2="1120" y2="500"/><circle cx="1120" cy="350" r="55"/>
+      <rect x="900" y="285" width="60" height="130"/><rect x="1280" y="285" width="60" height="130"/>
+    </g>
+    <g fill="#E0B23A" opacity=".8"><circle cx="1010" cy="330" r="6"/><circle cx="1060" cy="400" r="6"/><circle cx="1180" cy="300" r="6"/><circle cx="1230" cy="380" r="6"/></g>
+    <path d="M0 690 C 360 630 720 690 1440 590" stroke="#5FD06A" stroke-width="2" fill="none" opacity=".5"/>
+  </svg>
+  <div class="wide inner">
+    <p class="kicker">Analyse · Camarade BOAZ</p>
+    <h1>La vraie compétition <em>reste à venir</em></h1>
+    <p class="dek">Le monde entier applaudit les grandes réalisations du Burkina Faso. Mais avec environ 2 % du territoire urbanisé, nous ne jouons encore que des matchs d'entraînement. Pour un partenaire, c'est la meilleure nouvelle possible : le vrai match n'a pas commencé.</p>
+    <div class="byline"><span>Par Camarade BOAZ</span><span>PDG d'i-Focus SARL · Groupe BOAZ</span><span>Décembre 2026</span></div>
+  </div>
+</section>
+
+<article class="wrap">
+<section>
+  <p class="lead">Quand on regarde ce qui se construit aujourd'hui au Burkina Faso, on a raison d'être fier. Les Autorités actuelles ont lancé de grands chantiers, et le monde entier en parle. Je salue ce travail. Mais je veux dire une chose à ceux qui veulent bâtir avec nous : ce n'est qu'un début.</p>
+  <blockquote>« Avec les grandes réalisations des Autorités actuelles, malgré l'acclamation du monde entier, je trouve que nous ne sommes que sur le terrain d'entraînement. Ce ne sont que des matchs d'entraînement. La vraie compétition reste à venir. »<cite>— Camarade BOAZ</cite></blockquote>
+  <p>Ce n'est pas du pessimisme. C'est une lecture de la carte. Et cette carte dit une chose très simple : presque tout reste à faire.</p>
+</section>
+
+<section>
+  <p class="num">01</p>
+  <h2>Le chiffre qui change tout</h2>
+  <div class="big2">
+    <div><div class="n">2 %</div><p>du territoire national est aujourd'hui une zone urbanisée.</p></div>
+    <div><div class="terr" role="img" aria-label="Carré de 100 cases dont 2 en or : 2 % du territoire urbanisé"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="g"></i><i class="g"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+  </div>
+  <p>Selon les données sur le degré d'urbanisation des terres, la part du territoire burkinabè classée comme urbanisée était d'environ <strong>1,97 % en 2023</strong>, contre 1,33 % en 2015. Sur un pays d'environ 274 000 km², cela représente à peine <strong>5 400 km²</strong>.</p>
+  <p>Autrement dit : sur 100 parcelles du Burkina, deux seulement portent une ville. Les 98 autres attendent des routes, de l'électricité, des logements, des usines, des marchés. Tout ce que nous applaudissons aujourd'hui tient dans ces deux cases.</p>
+</section>
+
+<section>
+  <p class="num">02</p>
+  <h2>Les autres chiffres disent la même chose</h2>
+  <div class="stats">
+    <div><b>34 %</b><span>des Burkinabè avaient accès à l'électricité en 2024. En milieu rural, à peine 1 sur 10.</span></div>
+    <div><b>6,6 %</b><span>du réseau routier est bitumé : environ 4 050 km sur plus de 61 000 km.</span></div>
+    <div><b>33 % → 52 %</b><span>de population urbaine aujourd'hui, et plus de la moitié attendue d'ici 2050.</span></div>
+    <div><b>≈ 24,6 M</b><span>d'habitants, une population jeune qui grandit et qui va devoir être logée, transportée, éclairée.</span></div>
+  </div>
+  <p>L'objectif national est de porter l'accès à l'électricité à 70 % d'ici 2030. Il faut donc, en quelques années, faire plus que tout ce qui a été fait jusqu'ici. Les autorités ont aussi affiché l'ambition de bitumer plusieurs milliers de kilomètres de routes par an. Ce sont des chantiers d'une génération.</p>
+  <p>Et l'économie suit : selon la Banque mondiale, la croissance a atteint environ 4,9 % en 2024, contre 3 % en 2023. Le terrain est en train de se préparer.</p>
+</section>
+
+<section>
+  <p class="num">03</p>
+  <h2>Pourquoi c'est le bon moment pour un partenaire</h2>
+  <p>Dans le football, les grands clubs ne recrutent pas les joueurs le jour de la finale. Ils les repèrent pendant l'entraînement. L'investissement, c'est pareil.</p>
+  <div class="cards">
+    <div class="card"><h3>Une demande certaine</h3><p>Il ne s'agit pas d'inventer un besoin. Les villes vont s'étendre, la population va doubler sa part urbaine. L'énergie, les transports et la construction seront demandés, quoi qu'il arrive.</p></div>
+    <div class="card"><h3>L'avantage du premier</h3><p>Celui qui s'installe pendant l'entraînement connaît le terrain, les équipes et les règles quand la compétition commence. Ceux qui arrivent tard paient plus cher pour moins.</p></div>
+    <div class="card"><h3>Une volonté politique</h3><p>Les Autorités ont montré qu'elles veulent construire et transformer sur place. Un partenaire sérieux trouve un cap clair et une population mobilisée.</p></div>
+  </div>
+</section>
+
+<section>
+  <p class="num">04</p>
+  <h2>Où le Groupe BOAZ veut jouer</h2>
+  <p>Le Groupe BOAZ ne regarde pas ces chiffres de loin. Nous nous positionnons exactement là où les 98 % vont se construire.</p>
+  <div class="cards">
+    <div class="card"><h3>Énergie</h3><p>Avec i-Focus SARL : centrales et solutions énergétiques pour les villes moyennes et les zones rurales, là où 9 personnes sur 10 attendent encore le courant.</p></div>
+    <div class="card"><h3>Mobilité</h3><p>Transport urbain et interurbain : relier les villes entre elles et à leurs campagnes, sur un réseau qui va s'étendre chaque année.</p></div>
+    <div class="card"><h3>Industrie & services</h3><p>Avec Groupe BOAZ International à Ouahigouya : imprimerie, cachets, informatique et fournitures. Une activité déjà en marche, ancrée dans la région du Yaadga.</p></div>
+  </div>
+  <p>Notre force, c'est le terrain : nous sommes à Ouagadougou et à Ouahigouya, nous parlons aux communautés, aux jeunes, aux artisans. Un partenaire qui vient avec nous ne débarque pas dans l'inconnu.</p>
+</section>
+
+<section>
+  <p class="num">05</p>
+  <h2>Comment collaborer</h2>
+  <ul class="steps">
+    <li><b>1 · Échanger</b><span>Un premier appel ou une rencontre pour comprendre vos objectifs et vos capacités.</span></li>
+    <li><b>2 · Voir le terrain</b><span>Visite et étude sur place : besoins réels, sites, partenaires locaux.</span></li>
+    <li><b>3 · Projet pilote</b><span>Démarrer petit, mesurer, prouver. Un résultat concret avant les grands engagements.</span></li>
+    <li><b>4 · Passer à l'échelle</b><span>Quand la vraie compétition commence, nous sommes déjà en place, ensemble.</span></li>
+  </ul>
+  <blockquote>« Ceux qui s'entraînent avec nous aujourd'hui seront sur le terrain le jour du vrai match. »<cite>— Camarade BOAZ</cite></blockquote>
+</section>
+</article>
+
+<section class="videos"><div class="wide">
+  <p class="kicker" style="text-align:center">La vidéo</p>
+  <h2>Regardez le message</h2>
+  <p class="intro">Camarade BOAZ explique pourquoi les grandes réalisations d'aujourd'hui ne sont que l'entraînement.</p>
+  <div class="ytbox"><iframe src="https://www.youtube-nocookie.com/embed/P-94qtm5htA" title="La vraie compétition reste à venir – Camarade BOAZ (YouTube)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <p style="text-align:center;margin-top:14px"><a href="https://youtu.be/P-94qtm5htA" target="_blank" rel="noopener">Ouvrir sur YouTube ↗</a></p>
+</div></section>
+
+<section class="wrap" style="padding-top:24px">
+  <p class="num">Sources</p>
+  <ul class="src">
+    <li>Part du territoire urbanisé (1,33 % en 2015, 1,97 % en 2023) : GeoFactbook, degré d'urbanisation des terres.</li>
+    <li>Population urbaine 33 % (2024) : Encyclopædia Universalis ; projection 52 % en 2050 : ONU-Habitat.</li>
+    <li>Accès à l'électricité 34,2 % (2024), urbain 87,8 %, rural 10,2 %, objectif 70 % en 2030 : Pacte national de l'énergie, relayé par Afrik.com.</li>
+    <li>Réseau routier 61 367 km dont 4 053 km bitumés : L'Économiste du Faso, novembre 2025.</li>
+    <li>Croissance 4,9 % en 2024 : Banque mondiale. Population : Worldometers.</li>
+  </ul>
+</section>
+
+<section class="end"><div class="wide">
+  <h2>Venez, on va s'en sortir <span>ensemble !</span></h2>
+  <div class="btns">
+    <a class="btn w" href="https://wa.me/22678448822" target="_blank" rel="noopener">Devenir partenaire (WhatsApp)</a>
+    <a class="btn o" href="/#contact">Contacter le Groupe BOAZ</a>
+  </div>
+</div></section>
+</main>
+<footer>Groupe BOAZ · groupeboaz.com · © 2026</footer>
+</body>
+</html>
