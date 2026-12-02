@@ -21,6 +21,7 @@ var SERIES = [
   },
   {
     titre: "Machines & énergie · hors-série",
+    horsSerie: true,
     resume: "Le fonctionnement détaillé de machines industrielles et d'équipements, en 3D.",
     episodes: [
       {n:"Vidéo 01", t:"Le fonctionnement de la presse à pavés", d:"Une machine de chez nous expliquée pas à pas, en 3D.", yt:""},

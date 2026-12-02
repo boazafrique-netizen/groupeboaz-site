@@ -234,13 +234,13 @@ html[data-lang=fr] [data-l=fr],html[data-lang=en] [data-l=en],html[data-lang=zh]
   SERIES.forEach(function(s){
     var h=document.createElement('li');h.className='sh';h.innerHTML='<b>'+s.titre+'</b><small>'+s.resume+'</small>';L.appendChild(h);
     s.episodes.forEach(function(e){
-      var i=all.length;e.s=s.titre.split(' · ')[0];all.push(e);
+      var i=all.length;e.s=s.titre.split(' · ')[0];e.hs=!!s.horsSerie;all.push(e);
       var li=document.createElement('li'),b=document.createElement('button');b.type='button';li.className=e.yt?'on':'off';
       b.innerHTML='<span class="no">'+e.n+'</span><span><span class="tt">'+(e.t||'Pièce à découvrir')+'</span><span class="st">'+(e.yt?'▶ Regarder':'Bientôt sur YouTube')+'</span></span>';
       if(e.yt)b.addEventListener('click',function(){play(i,true);if(innerWidth<900)P.scrollIntoView({behavior:'smooth',block:'center'})});else b.setAttribute('aria-disabled','true');
       li.appendChild(b);L.appendChild(li);btns.push(b);});
   });
-  var last=-1;all.forEach(function(e,i){if(e.yt)last=i});
+  var last=-1,any=-1;all.forEach(function(e,i){if(e.yt){any=i;if(!e.hs)last=i}});if(last<0)last=any;
   if(last>=0)play(last,false); else wait();
 })();
 </script>
