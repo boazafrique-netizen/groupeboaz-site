@@ -10,7 +10,7 @@ var SERIES = [
       {n:"Spécial 01", t:"Qui fabrique nos machines ?", d:"Le Burkina a rapatrié ses données dans ses data centers. Mais qui fabrique les machines ? L'introduction de la série.", yt:"fcvvrqfSjDQ"},
       {n:"N° 01", t:"La résistance", d:"Une pièce minuscule qui n'a rien de simple.", yt:"rXOVw4EOd2Q"},
       {n:"N° 02", t:"Le condensateur céramique", d:"Des centaines de couches cuites à plus de 1 000 °C, et lire « 104 » comme un technicien.", yt:"Plx0NtlhzHA"},
-      {n:"N° 03", t:"Le condensateur électrolytique", d:"Le réservoir d'énergie du poste radio.", yt:""},
+      {n:"N° 03", t:"Le condensateur électrolytique", d:"Le réservoir d'énergie du poste radio.", yt:"5KO8QjAwrTY"},
       {n:"N° 04", t:"Le condensateur variable", d:"La pièce qui permet de choisir sa station.", yt:""},
       {n:"N° 05", t:"La bobine, le cuivre qui chante", d:"Comment une bobine stocke l'énergie, et le voyage du cuivre de la mine au fil émaillé.", yt:""},
       {n:"N° 06", t:"", d:"", yt:""}, {n:"N° 07", t:"", d:"", yt:""}, {n:"N° 08", t:"", d:"", yt:""},
