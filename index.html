@@ -25,6 +25,16 @@ a{color:#FFFFFF}a:hover{color:#D9D9D9}
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://groupeboaz.com/#groupe", "name": "Groupe BOAZ", "url": "https://groupeboaz.com/", "logo": "https://groupeboaz.com/assets/logos/logo-ifocus.png", "subOrganization": [{"@id": "https://groupeboaz.com/#ifocus"}, {"@id": "https://groupeboaz.com/#boaz-international"}], "founder": {"@id": "https://groupeboaz.com/#boaz"}}, {"@type": "Person", "@id": "https://groupeboaz.com/#boaz", "name": "Mamadou OUEDRAOGO", "alternateName": "Camarade BOAZ", "jobTitle": "PDG d'i-Focus SARL"}, {"@type": "Organization", "@id": "https://groupeboaz.com/#ifocus", "name": "i-Focus SARL", "alternateName": "Groupe BOAZ International Industrial Focus SARL", "url": "https://groupeboaz.com/", "logo": "https://groupeboaz.com/assets/logos/logo-ifocus.png", "description": "Énergie (centrales), mobilité urbaine et interurbaine, autres secteurs industriels.", "email": "infos@groupeboaz.com", "telephone": ["+22678448822", "+22670734317", "+22676366716"], "address": {"@type": "PostalAddress", "streetAddress": "Zone 1", "addressLocality": "Ouagadougou", "addressCountry": "BF"}, "founder": {"@id": "https://groupeboaz.com/#boaz"}, "parentOrganization": {"@id": "https://groupeboaz.com/#groupe"}}, {"@type": "LocalBusiness", "@id": "https://groupeboaz.com/#boaz-international", "name": "Groupe BOAZ International", "url": "https://groupeboaz.com/", "image": "https://groupeboaz.com/assets/logos/logo-boaz-international.png", "logo": "https://groupeboaz.com/assets/logos/logo-boaz-international.png", "description": "Imprimerie, confection de cachets (montures Trodat), informatique et fournitures diverses à Ouahigouya.", "telephone": ["+22670734317", "+22605181844", "+22678858843"], "address": {"@type": "PostalAddress", "streetAddress": "Secteur 1", "addressLocality": "Ouahigouya", "addressRegion": "Yaadga", "addressCountry": "BF"}, "parentOrganization": {"@id": "https://groupeboaz.com/#groupe"}}, {"@type": "WebSite", "@id": "https://groupeboaz.com/#site", "name": "Groupe BOAZ", "url": "https://groupeboaz.com/", "inLanguage": "fr", "publisher": {"@id": "https://groupeboaz.com/#groupe"}}]}</script>
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+.ph{display:none!important}
+@media (max-width:760px){
+ header>div{padding:16px 20px!important;gap:6px!important}
+ .mnav{flex-wrap:nowrap!important;overflow-x:auto;width:100%;gap:0 22px!important;font-size:12px!important;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent)}
+ .mnav::-webkit-scrollbar{display:none}
+ .mnav a{white-space:nowrap;flex:none}
+ .hero0{padding-top:170px!important;min-height:auto!important;gap:48px}
+}
+</style>
 </head>
 <body>
 <div style="font-family: Inter, system-ui, sans-serif; color: #FFFFFF; background: #000000; width: 100%">
@@ -40,7 +50,7 @@ a{color:#FFFFFF}a:hover{color:#D9D9D9}
           <span style="font-size: 10px; letter-spacing: 0.42em; color: #BFBFBF; margin-top: 4px">GROUPE</span>
         </span>
       </a>
-      <nav aria-label="Menu principal" style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">
+      <nav class="mnav" aria-label="Menu principal" style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 13px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">
         <a href="#energie" style="text-decoration: none; padding: 12px 0">Énergie</a>
         <a href="#mobilite" style="text-decoration: none; padding: 12px 0">Mobilité</a>
         <a href="#imprimerie" style="text-decoration: none; padding: 12px 0">Imprimerie</a>
@@ -53,8 +63,8 @@ a{color:#FFFFFF}a:hover{color:#D9D9D9}
   </header>
 
   <!-- 1. Accueil plein écran -->
-  <section id="accueil" style="position: relative; min-height: 860px; background: #0B0D10; display: flex; flex-direction: column; justify-content: space-between; align-items: center; text-align: center; padding: 160px 24px 72px; box-sizing: border-box">
-    <span style="position: absolute; bottom: 16px; right: 20px; font-size: 11px; letter-spacing: 0.1em; color: #6B7280">[VIDÉO OU PHOTO PLEIN ÉCRAN : SITE INDUSTRIEL AU COUCHER DU SOLEIL]</span>
+  <section id="accueil" class="hero0" style="position: relative; min-height: 860px; background: #0B0D10; display: flex; flex-direction: column; justify-content: space-between; align-items: center; text-align: center; padding: 160px 24px 72px; box-sizing: border-box">
+    <span class="ph" style="position: absolute; bottom: 16px; right: 20px; font-size: 11px; letter-spacing: 0.1em; color: #6B7280">[VIDÉO OU PHOTO PLEIN ÉCRAN : SITE INDUSTRIEL AU COUCHER DU SOLEIL]</span>
     <div style="display: flex; flex-direction: column; align-items: center; gap: 20px">
       <div style="display: flex; align-items: center; gap: 28px; margin-bottom: 8px">
         <img src="assets/logos/logo-ifocus.png" alt="Logo i-Focus SARL" style="width: 96px; height: 96px; object-fit: contain">
@@ -73,7 +83,7 @@ a{color:#FFFFFF}a:hover{color:#D9D9D9}
 
   <!-- 2. Énergie -->
   <section id="energie" style="position: relative; min-height: 820px; background: #14181E; display: flex; flex-direction: column; justify-content: space-between; align-items: center; text-align: center; padding: 120px 24px 72px; box-sizing: border-box">
-    <span style="position: absolute; bottom: 16px; right: 20px; font-size: 11px; letter-spacing: 0.1em; color: #6B7280">[PHOTO PLEIN ÉCRAN : CENTRALE ÉLECTRIQUE]</span>
+    <span class="ph" style="position: absolute; bottom: 16px; right: 20px; font-size: 11px; letter-spacing: 0.1em; color: #6B7280">[PHOTO PLEIN ÉCRAN : CENTRALE ÉLECTRIQUE]</span>
     <div style="display: flex; flex-direction: column; align-items: center; gap: 16px">
       <img src="assets/logos/logo-ifocus.png" alt="Logo i-Focus SARL" style="width: 64px; height: 64px; object-fit: contain">
       <p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.32em; text-transform: uppercase; color: #E0B23A">i-Focus SARL · Ouagadougou</p>
@@ -99,7 +109,7 @@ a{color:#FFFFFF}a:hover{color:#D9D9D9}
 
   <!-- 3. Mobilité -->
   <section id="mobilite" style="position: relative; min-height: 820px; background: #1B1F26; display: flex; flex-direction: column; justify-content: space-between; align-items: center; text-align: center; padding: 120px 24px 72px; box-sizing: border-box">
-    <span style="position: absolute; bottom: 16px; right: 20px; font-size: 11px; letter-spacing: 0.1em; color: #6B7280">[PHOTO PLEIN ÉCRAN : VÉHICULE / BUS SUR UNE ROUTE DU FASO]</span>
+    <span class="ph" style="position: absolute; bottom: 16px; right: 20px; font-size: 11px; letter-spacing: 0.1em; color: #6B7280">[PHOTO PLEIN ÉCRAN : VÉHICULE / BUS SUR UNE ROUTE DU FASO]</span>
     <div style="display: flex; flex-direction: column; align-items: center; gap: 16px">
       <img src="assets/logos/logo-ifocus.png" alt="Logo i-Focus SARL" style="width: 64px; height: 64px; object-fit: contain">
       <p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.32em; text-transform: uppercase; color: #E0B23A">i-Focus SARL · Ouagadougou</p>
@@ -125,7 +135,7 @@ a{color:#FFFFFF}a:hover{color:#D9D9D9}
 
   <!-- 4. Imprimerie -->
   <section id="imprimerie" style="position: relative; min-height: 820px; background: #121212; display: flex; flex-direction: column; justify-content: space-between; align-items: center; text-align: center; padding: 120px 24px 72px; box-sizing: border-box">
-    <span style="position: absolute; bottom: 16px; right: 20px; font-size: 11px; letter-spacing: 0.1em; color: #6B7280">[PHOTO PLEIN ÉCRAN : GROS PLAN SUR UN CACHET TRODAT]</span>
+    <span class="ph" style="position: absolute; bottom: 16px; right: 20px; font-size: 11px; letter-spacing: 0.1em; color: #6B7280">[PHOTO PLEIN ÉCRAN : GROS PLAN SUR UN CACHET TRODAT]</span>
     <div style="display: flex; flex-direction: column; align-items: center; gap: 16px">
       <img src="assets/logos/logo-boaz-international.png" alt="Logo Groupe BOAZ International" style="width: 60px; height: 60px; object-fit: contain">
       <p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.32em; text-transform: uppercase; color: #E0B23A">Groupe BOAZ International · Ouahigouya</p>
@@ -141,7 +151,7 @@ a{color:#FFFFFF}a:hover{color:#D9D9D9}
   <!-- 5. Informatique + Fournitures diverses (deux demi-écrans) -->
   <section id="services" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr))">
     <div style="position: relative; min-height: 640px; background: #181B20; display: flex; flex-direction: column; justify-content: space-between; align-items: center; text-align: center; padding: 96px 24px 64px; box-sizing: border-box">
-      <span style="position: absolute; bottom: 16px; right: 20px; font-size: 11px; letter-spacing: 0.1em; color: #6B7280">[PHOTO : POSTE INFORMATIQUE]</span>
+      <span class="ph" style="position: absolute; bottom: 16px; right: 20px; font-size: 11px; letter-spacing: 0.1em; color: #6B7280">[PHOTO : POSTE INFORMATIQUE]</span>
       <div style="display: flex; flex-direction: column; align-items: center; gap: 16px">
         <img src="assets/logos/logo-boaz-international.png" alt="Logo Groupe BOAZ International" style="width: 60px; height: 60px; object-fit: contain">
       <p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.32em; text-transform: uppercase; color: #E0B23A">Groupe BOAZ International · Ouahigouya</p>
@@ -151,7 +161,7 @@ a{color:#FFFFFF}a:hover{color:#D9D9D9}
       <a href="https://beshop.pro" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; min-width: 220px; min-height: 48px; border-radius: 4px; background: #FFFFFF; color: #000000; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none">Demander un devis</a>
     </div>
     <div style="position: relative; min-height: 640px; background: #0F1114; display: flex; flex-direction: column; justify-content: space-between; align-items: center; text-align: center; padding: 96px 24px 64px; box-sizing: border-box">
-      <span style="position: absolute; bottom: 16px; right: 20px; font-size: 11px; letter-spacing: 0.1em; color: #6B7280">[PHOTO : FOURNITURES]</span>
+      <span class="ph" style="position: absolute; bottom: 16px; right: 20px; font-size: 11px; letter-spacing: 0.1em; color: #6B7280">[PHOTO : FOURNITURES]</span>
       <div style="display: flex; flex-direction: column; align-items: center; gap: 16px">
         <img src="assets/logos/logo-boaz-international.png" alt="Logo Groupe BOAZ International" style="width: 60px; height: 60px; object-fit: contain">
       <p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.32em; text-transform: uppercase; color: #E0B23A">Groupe BOAZ International · Ouahigouya</p>
