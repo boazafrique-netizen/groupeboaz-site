@@ -19,7 +19,7 @@ var SERIES = [
       {n:"N° 03", t:"Le condensateur électrolytique", d:"Le réservoir d'énergie du poste radio.", yt:"5KO8QjAwrTY"},
       {n:"N° 04", t:"Le condensateur variable", d:"La pièce qui permet de choisir sa station.", yt:"6cyjnTvSkgQ"},
       {n:"N° 05", t:"La bobine, le cuivre qui chante", d:"Comment une bobine stocke l'énergie, et le voyage du cuivre de la mine au fil émaillé.", yt:"twk0JnNhOaE"},
-      {n:"N° 06", t:"", d:"", yt:""}, {n:"N° 07", t:"", d:"", yt:""}, {n:"N° 08", t:"", d:"", yt:""},
+      {n:"N° 06", t:"La ferrite, la pierre qui attrape les ondes", d:"Une céramique cuite à plus de 1 000 °C qui capte les stations AM : ses matières, ses 7 étapes de fabrication, et ce que le Burkina peut faire.", yt:"HcC1SbQkx4Q"}, {n:"N° 07", t:"", d:"", yt:""}, {n:"N° 08", t:"", d:"", yt:""},
       {n:"N° 09", t:"", d:"", yt:""}, {n:"N° 10", t:"", d:"", yt:""}, {n:"N° 11", t:"", d:"", yt:""},
       {n:"N° 12", t:"", d:"", yt:""}, {n:"N° 13", t:"", d:"", yt:""}, {n:"N° 14", t:"", d:"", yt:""},
       {n:"N° 15", t:"", d:"", yt:""}
