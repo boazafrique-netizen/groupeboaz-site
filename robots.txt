@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /test-paiement/
+Disallow: /articles/faso-industrie/merci/
+
+Sitemap: https://groupeboaz.com/sitemap.xml
