@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demande de cotation et facture pro forma – Groupe BOAZ</title>
+<meta name="description" content="Demandez une cotation ou une facture pro forma au Groupe BOAZ International : cachets, impression, matériel informatique, fournitures de bureau et scolaires. Réponse par e-mail.">
+<link rel="canonical" href="https://groupeboaz.com/cotation/">
+<link rel="icon" type="image/png" href="/assets/logos/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap">
+<style>
+:root{--gold:#E0B23A;--line:#2a2e35;--muted:#A9A69F}
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:#F2F0EB;font-family:Inter,system-ui,sans-serif}
+a{color:var(--gold)}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;border-bottom:1px solid #15171b}
+header .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font:700 18px 'Space Grotesk',sans-serif;letter-spacing:.3em}
+header img{width:34px;height:34px;object-fit:contain}
+header nav a{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:#fff}
+main{max-width:760px;margin:0 auto;padding:56px 20px 80px}
+.kick{margin:0 0 12px;font-size:12.5px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+h1{margin:0 0 16px;font:600 clamp(30px,5vw,46px)/1.08 'Space Grotesk',sans-serif;text-transform:uppercase;letter-spacing:.02em}
+h1 em{font-style:normal;color:var(--gold)}
+.lead{color:#D6D3CC;font-size:17px;line-height:1.7;margin:0 0 28px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 32px;padding:0;list-style:none}
+.steps li{border:1px solid var(--line);border-radius:6px;padding:14px;font-size:13.5px;color:#BDBAB3;line-height:1.5;background:#0d0f12}
+.steps b{display:block;color:var(--gold);font:600 13px 'Space Grotesk',sans-serif;letter-spacing:.12em;margin-bottom:4px}
+@media(max-width:640px){.steps{grid-template-columns:1fr}}
+form{display:grid;gap:18px;padding:28px;border:1px solid var(--gold);border-radius:8px;background:linear-gradient(160deg,rgba(224,178,58,.07),transparent 50%)}
+@media(max-width:640px){form{padding:20px 16px}}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:640px){.row{grid-template-columns:1fr}}
+label{display:grid;gap:7px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#E6E3DC}
+label small{font-weight:400;text-transform:none;letter-spacing:0;color:var(--muted)}
+input,select,textarea{width:100%;min-height:50px;border-radius:6px;border:1px solid #3a3e45;background:#050607;color:#fff;padding:12px 14px;font:16px Inter,sans-serif}
+textarea{min-height:150px;resize:vertical;line-height:1.55}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+input[type=file]{padding:12px;min-height:auto;color:#BDBAB3}
+input[type=file]::file-selector-button{margin-right:12px;border:0;border-radius:4px;padding:10px 14px;background:#fff;color:#000;font:600 13px Inter,sans-serif;cursor:pointer}
+.chk{display:flex;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-weight:400;color:#BDBAB3;font-size:14px;line-height:1.5}
+.chk input{width:20px;min-height:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--gold)}
+button{min-height:54px;border:0;border-radius:6px;background:var(--gold);color:#000;font:700 15px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+button:hover{background:#fff}
+.err{display:none;color:#ff8a7a;font-size:14px}
+.alt{margin-top:28px;text-align:center;color:var(--muted);font-size:14.5px;line-height:1.7}
+footer{border-top:1px solid #15171b;padding:24px 20px;text-align:center;color:#6f6c66;font-size:12.5px}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="/"><img src="/assets/logos/logo-boaz-international.png" alt="Logo Groupe BOAZ International"><img src="/assets/logos/logo-ifocus.png" alt="Logo i-Focus SARL">BOAZ</a>
+  <nav><a href="/">← Accueil</a></nav>
+</header>
+<main>
+  <p class="kick">Groupe BOAZ International · Ouahigouya</p>
+  <h1>Demande de cotation <em>&amp; facture pro forma</em></h1>
+  <p class="lead">Cachets, impression, matériel informatique, fournitures de bureau ou scolaires&nbsp;: décrivez ce que vous voulez commander, joignez votre liste ou votre cahier des charges si vous en avez un, et recevez notre réponse par e-mail.</p>
+  <ol class="steps">
+    <li><b>1 · Décrivez</b>Les articles, les quantités, vos délais.</li>
+    <li><b>2 · Joignez</b>Votre liste, un modèle ou un dossier (facultatif).</li>
+    <li><b>3 · Recevez</b>Votre cotation ou pro forma par e-mail.</li>
+  </ol>
+  <form name="demande-cotation" method="POST" action="/cotation/merci/" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="site-web" id="f">
+    <input type="hidden" name="form-name" value="demande-cotation">
+    <p hidden><label>Ne pas remplir <input name="site-web"></label></p>
+    <div class="row">
+      <label>Nom et prénom <input name="nom" required autocomplete="name"></label>
+      <label>Structure <small>(entreprise, mairie, ONG, école… facultatif)</small><input name="structure" autocomplete="organization"></label>
+    </div>
+    <div class="row">
+      <label>E-mail pour la réponse <input type="email" name="email" required autocomplete="email" placeholder="vous@exemple.com"></label>
+      <label>Téléphone / WhatsApp <small>(facultatif)</small><input type="tel" name="telephone" inputmode="tel" autocomplete="tel" placeholder="+226 …"></label>
+    </div>
+    <div class="row">
+      <label>Domaine
+        <select name="domaine" required>
+          <option value="">Choisir…</option>
+          <option>Cachets et tampons</option>
+          <option>Impression (affiches, banderoles, imprimés…)</option>
+          <option>Matériel informatique</option>
+          <option>Fournitures de bureau</option>
+          <option>Fournitures scolaires</option>
+          <option>Consommables (papier, cartouches, toners)</option>
+          <option>Plusieurs domaines / autre</option>
+        </select>
+      </label>
+      <label>Document souhaité
+        <select name="document">
+          <option>Facture pro forma</option>
+          <option>Cotation / devis</option>
+          <option>Réponse à un appel d'offres ou demande de cotation (RFQ)</option>
+        </select>
+      </label>
+    </div>
+    <label>Ce que vous voulez commander <textarea name="demande" required placeholder="Ex. : 2 cachets automatiques ronds 40 mm avec logo, 10 ramettes A4 80 g, 1 onduleur 1000 VA… Précisez les quantités et la date souhaitée."></textarea></label>
+    <label>Fichier joint <small>(facultatif : liste, modèle de cachet, logo, dossier d'appel d'offres — PDF, image, Word ou Excel, 8 Mo maximum)</small>
+      <input type="file" name="fichier" id="fichier" accept=".pdf,.png,.jpg,.jpeg,.webp,.doc,.docx,.xls,.xlsx,.odt,.ods">
+    </label>
+    <p class="err" id="err">Ce fichier dépasse 8 Mo. Envoyez un fichier plus léger, ou envoyez-le ensuite par WhatsApp.</p>
+    <label class="chk"><input type="checkbox" name="accord" value="oui" required>J'accepte que mes coordonnées servent uniquement à répondre à cette demande.</label>
+    <button type="submit">Envoyer ma demande</button>
+  </form>
+  <p class="alt">Vous préférez WhatsApp ou le téléphone&nbsp;? <a href="https://wa.me/22605181844">+226 05 18 18 44</a> · <a href="tel:+22670734317">+226 70 73 43 17</a><br>Vous pouvez aussi commander directement sur <a href="https://beshop.pro" target="_blank" rel="noopener">BeShop</a>.</p>
+</main>
+<footer>Groupe BOAZ International · Secteur 1, Ouahigouya · © 2026</footer>
+<script>
+(function(){
+  var f=document.getElementById('f'),fi=document.getElementById('fichier'),err=document.getElementById('err');
+  fi.addEventListener('change',function(){var big=fi.files[0]&&fi.files[0].size>8*1024*1024;err.style.display=big?'block':'none';if(big)fi.value='';});
+  f.addEventListener('submit',function(){
+    try{
+      var d=new FormData(f);
+      sessionStorage.setItem('boazCotation',JSON.stringify({nom:d.get('nom'),structure:d.get('structure'),domaine:d.get('domaine'),document:d.get('document'),demande:String(d.get('demande')||'').slice(0,600),fichier:fi.files[0]?fi.files[0].name:''}));
+    }catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
