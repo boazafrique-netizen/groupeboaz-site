@@ -20,6 +20,7 @@ var SERIES = [
       {n:"N° 04", t:"Le condensateur variable", d:"La pièce qui permet de choisir sa station.", yt:"6cyjnTvSkgQ"},
       {n:"N° 05", t:"La bobine, le cuivre qui chante", d:"Comment une bobine stocke l'énergie, et le voyage du cuivre de la mine au fil émaillé.", yt:"twk0JnNhOaE"},
       {n:"N° 06", t:"La ferrite, la pierre qui attrape les ondes", d:"Une céramique cuite à plus de 1 000 °C qui capte les stations AM : ses matières, ses 7 étapes de fabrication, et ce que le Burkina peut faire.", yt:"HcC1SbQkx4Q"}, {n:"N° 07", t:"FASO INDUSTRIE · Numéro 7", d:"Septième numéro de la série « De la matière première au poste radio ».", yt:"uqTEKXXNKUc"}, {n:"N° 08", t:"FASO INDUSTRIE · Numéro 8", d:"Huitième numéro de la série « De la matière première au poste radio ».", yt:"G6XEPwv50f4"},
+      {n:"Spécial", t:"Les matières premières de l'Afrique produisent des richesses ailleurs", d:"Numéro spécial de sensibilisation sur l'industrialisation de l'Afrique, entre le N° 08 et le N° 09.", yt:"rgVUdCIKUzI"},
       {n:"N° 09", t:"", d:"", yt:""}, {n:"N° 10", t:"", d:"", yt:""}, {n:"N° 11", t:"", d:"", yt:""},
       {n:"N° 12", t:"", d:"", yt:""}, {n:"N° 13", t:"", d:"", yt:""}, {n:"N° 14", t:"", d:"", yt:""},
       {n:"N° 15", t:"", d:"", yt:""}
