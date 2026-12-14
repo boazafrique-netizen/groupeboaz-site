@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Notre engagement – Camarade BOAZ · Groupe BOAZ</title>
-<meta name="description" content="Depuis 2015 environ, Camarade BOAZ agit dans sa communauté à Ouahigouya et dans son village : chantiers bénévoles, sensibilisation, journée d'excellence, tournois, hygiène à l'école et formation de jeunes entrepreneurs.">
+<meta name="description" content="Depuis 2010, Camarade BOAZ agit dans sa communauté à Ouahigouya et dans son village : chantiers bénévoles, sensibilisation, journée d'excellence, tournois, hygiène à l'école et formation de jeunes entrepreneurs.">
 <link rel="canonical" href="https://groupeboaz.com/engagement/">
 <link rel="icon" type="image/png" href="/assets/logos/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,6 +39,11 @@ h2.s{font-size:clamp(24px,3.4vw,34px);text-transform:uppercase;margin:56px 0 8px
 .btn{display:inline-block;padding:14px 22px;border-radius:4px;text-decoration:none;font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:13px}
 .btn.w{background:var(--gold);color:#000}.btn.o{border:1px solid var(--gold);color:var(--gold)}
 footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;color:var(--muted);font-size:13px}
+.tem{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:20px 0 8px}
+.tem .t{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.tem .t b{font-family:"Space Grotesk",sans-serif;font-size:18px}.tem .t span{color:var(--muted);font-size:14px}
+.tem .t a{margin-top:8px;align-self:flex-start;padding:10px 14px;font-size:12px}
+.vide{background:var(--panel);border:1px dashed var(--line);border-radius:8px;padding:22px;color:var(--muted);text-align:center}
 </style>
 </head>
 <body>
@@ -46,13 +51,13 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
 <main>
 <section class="hero"><div class="wrap">
   <p class="kicker">Notre engagement</p>
-  <h1>Agir <em>chez nous</em>, depuis 2015</h1>
+  <h1>Agir <em>chez nous</em>, depuis 2010</h1>
   <p class="dek">Avant d'être une entreprise, le Groupe BOAZ est un engagement personnel : celui de Camarade BOAZ pour son village, sa ville de Ouahigouya et les jeunes de la région de Yaadga.</p>
 </div></section>
 
 <div class="wrap">
   <ul class="tl">
-    <li><span class="when">Depuis 2015 environ</span><h3>Des actions de terrain</h3><p>Chantiers bénévoles, sensibilisation, éducation, sport et formation : des actions menées avec la conviction que le développement commence chez soi.</p></li>
+    <li><span class="when">Depuis 2010</span><h3>Des actions de terrain</h3><p>Chantiers bénévoles, sensibilisation, éducation, sport et formation : des actions menées avec la conviction que le développement commence chez soi.</p></li>
     <li><span class="when">2016</span><h3>Chantier bénévole au village</h3><p>Construction d'une cuisine au CSPS du village et réfection du logement du major (l'infirmier responsable du centre de santé).</p></li>
     <li><span class="when">2016 – 2017</span><h3>Sensibilisation avec les notables</h3><p>Des séances avec les notables du village sur le foncier et sur des initiatives de projets industriels entre villages.</p></li>
     <li><span class="when">2017 – 2020</span><h3>La Journée d'excellence, à Roba</h3><p>Plusieurs éditions de la Journée d'excellence ont été organisées au village de Roba entre 2017 et 2020.</p></li>
@@ -65,12 +70,30 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
   <h2 class="s">Former pour que les jeunes deviennent autonomes</h2>
   <p>Former un jeune, c'est lui donner un métier, puis la confiance de créer sa propre activité. C'est cette conviction qui guide aujourd'hui la <a href="/#vision">vision du Groupe BOAZ</a> pour la région de Yaadga, et notre projet de <b>salle de formation industrielle</b> et de laboratoire d'électronique et d'informatique à Ouahigouya.</p>
 
+  <h2 class="s" id="temoignages">Témoignages</h2>
+  <p>Des jeunes formés, des habitants et des partenaires racontent ce que ces actions ont changé pour eux.</p>
+  <div id="tem" class="tem"></div>
+  <div id="tem-vide" class="vide" hidden>Les témoignages en vidéo arrivent bientôt.</div>
+
   <h2 class="s">Vous voulez soutenir ou en savoir plus ?</h2>
   <p>Écrivez-nous pour soutenir la salle de formation, proposer un partenariat ou devenir bénévole.</p>
   <div class="cta"><a class="btn w" href="/#contact">Nous contacter</a><a class="btn o" href="/articles/">Lire les actualités</a></div>
 </div>
 </main>
 <footer>Groupe BOAZ · groupeboaz.com · © 2026</footer>
+<script>
+/* TÉMOIGNAGES — pour en ajouter un, copier une ligne et la remplir :
+   {nom:"Prénom Nom", role:"Jeune formé, Ouahigouya", lien:"https://youtu.be/XXXX"},
+   (le lien peut être YouTube, Facebook ou TikTok). Laisser la liste vide affiche « arrivent bientôt ». */
+var TEMOIGNAGES=[
+];
+(function(){var b=document.getElementById('tem');
+ if(!TEMOIGNAGES.length){document.getElementById('tem-vide').hidden=false;return;}
+ TEMOIGNAGES.forEach(function(t){var d=document.createElement('div');d.className='t';
+  d.innerHTML='<b></b><span></span><a class="btn o" target="_blank" rel="noopener">Voir le témoignage</a>';
+  d.querySelector('b').textContent=t.nom;d.querySelector('span').textContent=t.role||'';d.querySelector('a').href=t.lien;b.appendChild(d);});
+})();
+</script>
 <script data-goatcounter="https://groupeboaz.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
