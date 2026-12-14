@@ -48,6 +48,20 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
 .tags li{border:1px solid var(--gold);color:var(--gold);border-radius:20px;padding:5px 13px;font-size:13px;font-weight:600}
 .steps{margin:20px 0 0;padding-left:20px;color:#D8D5CE}
+.gate{background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:28px 22px;margin:40px 0 80px}
+.gate h2{font-size:clamp(22px,3.2vw,30px);text-transform:uppercase;margin:0 0 8px}
+.gate p{margin:6px 0 18px;color:#D8D5CE}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f .full{grid-column:1/-1}
+.f label{display:block;font-size:13px;font-weight:600;letter-spacing:.04em;margin-bottom:5px}
+.f input,.f select{width:100%;padding:13px 12px;border-radius:4px;border:1px solid #3a3e45;background:#000;color:var(--text);font:inherit;font-size:16px}
+.f .chk{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#D8D5CE}
+.f .chk input{width:20px;height:20px;margin-top:3px;flex:none}
+.f button{width:100%;cursor:pointer;border:0;font:inherit;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:14px;padding:16px;border-radius:4px;background:var(--gold);color:#000}
+.f button[disabled]{opacity:.6}
+.msg{margin-top:12px;font-size:15px;color:#ff8a80;min-height:1px}
+.small{font-size:13px;color:var(--muted)}
+@media(max-width:560px){.f{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -59,7 +73,29 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
   <p class="dek">Apprendre l'industrie par la pratique. Pour chaque numéro de l'émission FASO INDUSTRIE, une fiche à télécharger : on comprend à quoi sert la pièce, comment elle est fabriquée, puis on calcule, on teste et on s'exerce.</p>
   <ul class="tags"><li>Schémas simples</li><li>Fabrication illustrée</li><li>Exercices</li><li>Réponses expliquées</li><li>Tests pratiques</li><li>Prototypage</li><li>Implantation industrielle</li></ul>
 </div></section>
-<div class="wrap">
+<div class="wrap" id="gate">
+  <div class="gate">
+    <h2>Inscris-toi gratuitement pour entrer</h2>
+    <p>L'accès à la BOAZ Académie est gratuit. Remplis ce formulaire une seule fois : tu pourras télécharger les fiches pédagogiques et être prévenu(e) à chaque nouveau numéro.</p>
+    <form class="f" id="insc" name="inscription-academie" method="POST" data-netlify="true" netlify-honeypot="site-web">
+      <input type="hidden" name="form-name" value="inscription-academie">
+      <p class="full" style="display:none"><label>Ne pas remplir : <input name="site-web"></label></p>
+      <div><label for="nom">Nom *</label><input id="nom" name="nom" required autocomplete="family-name"></div>
+      <div><label for="prenoms">Prénom(s) *</label><input id="prenoms" name="prenoms" required autocomplete="given-name"></div>
+      <div><label for="email">Adresse e-mail *</label><input id="email" name="email" type="email" required autocomplete="email" placeholder="exemple@gmail.com"></div>
+      <div><label for="wa">Numéro WhatsApp *</label><input id="wa" name="whatsapp" type="tel" required autocomplete="tel" placeholder="+226 70 00 00 00"></div>
+      <div><label for="ville">Ville *</label><input id="ville" name="ville" required autocomplete="address-level2" placeholder="Ex. Ouahigouya"></div>
+      <div><label for="pays">Pays *</label><input id="pays" name="pays" required autocomplete="country-name" value="Burkina Faso"></div>
+      <div class="full"><label for="statut">Tu es *</label>
+        <select id="statut" name="statut" required><option value="">Choisir…</option><option>Élève</option><option>Étudiant(e)</option><option>Enseignant(e) / formateur(trice)</option><option>Technicien(ne) / artisan(e)</option><option>Entrepreneur(e)</option><option>Autre</option></select></div>
+      <div class="full"><label for="but">Ce que tu veux apprendre (facultatif)</label><input id="but" name="objectif" placeholder="Ex. réparer des radios, fabriquer des cartes électroniques…"></div>
+      <label class="chk full"><input type="checkbox" name="consentement" value="oui" required><span>J'accepte que le Groupe BOAZ (i-Focus SARL) enregistre ces informations pour me donner accès à la BOAZ Académie et me prévenir des nouvelles fiches par e-mail ou WhatsApp. Je peux demander à être retiré(e) de la liste à tout moment.</span></label>
+      <div class="full"><button type="submit" id="go">Je m'inscris et j'entre</button><div class="msg" id="msg" role="alert"></div></div>
+      <p class="small full" style="margin:0">Les informations demandées servent uniquement au Groupe BOAZ pour la BOAZ Académie.</p>
+    </form>
+  </div>
+</div>
+<div class="wrap" id="contenu" hidden>
   <h2 class="s">Les fiches pédagogiques</h2>
   <p>Regarde la vidéo, télécharge la fiche, puis pratique. Les fiches des autres numéros arrivent au fur et à mesure.</p>
   <div class="cards" id="cards"></div>
@@ -83,6 +119,21 @@ SERIES[0].episodes.forEach(function(e){
  else{var s=document.createElement('span');s.style.cssText='font-size:13px;color:#B5B2AA';s.textContent='Fiche bientôt disponible';a.appendChild(s);}
  if(e.yt){var v=document.createElement('a');v.className='btn o';v.href='https://youtu.be/'+e.yt;v.target='_blank';v.rel='noopener';v.textContent='Voir la vidéo';a.appendChild(v);}
  d.appendChild(a);box.appendChild(d);});
+})();
+</script>
+<script>
+(function(){
+ var K='boaz_academie_ok',g=document.getElementById('gate'),c=document.getElementById('contenu');
+ function open(){g.hidden=true;c.hidden=false;window.scrollTo(0,0);}
+ try{if(localStorage.getItem(K)==='1')open();}catch(e){}
+ var f=document.getElementById('insc'),m=document.getElementById('msg'),b=document.getElementById('go');
+ f.addEventListener('submit',function(ev){
+  ev.preventDefault();m.textContent='';b.disabled=true;b.textContent='Envoi en cours…';
+  var d=new URLSearchParams(new FormData(f)).toString();
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d})
+  .then(function(r){if(!r.ok)throw new Error(r.status);try{localStorage.setItem(K,'1');}catch(e){}open();})
+  .catch(function(){m.textContent="L'inscription n'a pas pu être envoyée. Vérifie ta connexion et réessaie.";b.disabled=false;b.textContent="Je m'inscris et j'entre";});
+ });
 })();
 </script>
 <script data-goatcounter="https://groupeboaz.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
