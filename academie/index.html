@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOAZ Académie – Apprendre l'industrie par la pratique · Groupe BOAZ</title>
+<meta name="description" content="BOAZ Académie : fiches pratiques pour comprendre, calculer, tester et fabriquer les composants de la radio, avec l'émission FASO INDUSTRIE. Exercices et réponses expliquées à télécharger.">
+<link rel="canonical" href="https://groupeboaz.com/academie/">
+<link rel="icon" type="image/png" href="/assets/logos/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap">
+<style>
+:root{--ink:#000;--panel:#0E1013;--line:#24272C;--text:#F2F0EB;--muted:#B5B2AA;--gold:#E0B23A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.7}
+a{color:var(--gold)}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+.wide{max-width:1160px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wide{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{font-family:"Space Grotesk",sans-serif;font-weight:700;letter-spacing:.32em;font-size:18px;text-decoration:none;color:var(--text)}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.1;margin:0}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:0}
+.hero{padding:96px 0 56px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(34px,6vw,64px);text-transform:uppercase;letter-spacing:.02em;margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.dek{font-size:clamp(17px,2vw,21px);font-weight:300;color:#DAD6CD;margin:0}
+.tl{list-style:none;margin:40px 0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 34px 26px}
+.tl li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
+.tl .when{font-family:"Space Grotesk",sans-serif;font-weight:700;color:var(--gold);letter-spacing:.14em;font-size:13px;text-transform:uppercase}
+.tl h3{font-size:22px;text-transform:uppercase;letter-spacing:.03em;margin:6px 0 8px}
+.tl p{margin:0;font-size:16.5px;color:#D8D5CE}
+.big{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:34px 28px;margin:40px 0;text-align:center}
+.big b{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(44px,8vw,72px);color:var(--gold);line-height:1}
+.big span{display:block;margin-top:10px;color:#DAD6CD;font-size:17px}
+h2.s{font-size:clamp(24px,3.4vw,34px);text-transform:uppercase;margin:56px 0 8px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 80px}
+.btn{display:inline-block;padding:14px 22px;border-radius:4px;text-decoration:none;font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:13px}
+.btn.w{background:var(--gold);color:#000}.btn.o{border:1px solid var(--gold);color:var(--gold)}
+footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;color:var(--muted);font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:28px 0 56px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.card .no{font-family:"Space Grotesk",sans-serif;font-weight:700;color:var(--gold);letter-spacing:.14em;font-size:13px;text-transform:uppercase}
+.card h3{font-size:20px}.card.soon{opacity:.6}
+.card .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.card .btn{padding:10px 14px;font-size:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.tags li{border:1px solid var(--gold);color:var(--gold);border-radius:20px;padding:5px 13px;font-size:13px;font-weight:600}
+.steps{margin:20px 0 0;padding-left:20px;color:#D8D5CE}
+</style>
+</head>
+<body>
+  <a class="logo" href="/" style="display:flex;align-items:center;gap:10px"><img src="/assets/logos/logo-ifocus.png" alt="Logo i-Focus SARL" style="width:36px;height:36px;object-fit:contain"><img src="/assets/logos/logo-boaz-international.png" alt="Logo Groupe BOAZ International" style="width:34px;height:34px;object-fit:contain">BOAZ</a>
+<main>
+<section class="hero"><div class="wrap">
+  <p class="kicker">Groupe BOAZ · i-Focus SARL</p>
+  <h1>BOAZ <em>Académie</em></h1>
+  <p class="dek">Apprendre l'industrie par la pratique. Pour chaque numéro de l'émission FASO INDUSTRIE, une fiche à télécharger : on comprend à quoi sert la pièce, comment elle est fabriquée, puis on calcule, on teste et on s'exerce.</p>
+  <ul class="tags"><li>Schémas simples</li><li>Fabrication illustrée</li><li>Exercices</li><li>Réponses expliquées</li><li>Tests pratiques</li><li>Prototypage</li><li>Implantation industrielle</li></ul>
+</div></section>
+<div class="wrap">
+  <h2 class="s">Les fiches pédagogiques</h2>
+  <p>Regarde la vidéo, télécharge la fiche, puis pratique. Les fiches des autres numéros arrivent au fur et à mesure.</p>
+  <div class="cards" id="cards"></div>
+  <h2 class="s">Comment utiliser une fiche</h2>
+  <ol class="steps"><li>Regarde la vidéo du numéro (le QR code de la fiche y mène).</li><li>Lis le résumé : utilité, fabrication, schémas.</li><li>Fais les exercices sans regarder les réponses.</li><li>Vérifie avec les réponses expliquées, étape par étape.</li></ol>
+  <div class="cta"><a class="btn w" href="/articles/faso-industrie/">Voir l'émission FASO INDUSTRIE</a><a class="btn o" href="/#contact">Nous contacter</a></div>
+</div>
+</main>
+<footer>BOAZ Académie · Groupe BOAZ · groupeboaz.com · © 2026</footer>
+<script src="/articles/faso-industrie/episodes.js"></script>
+<script>
+var FICHES={"N° 01":"/academie/fiches/FASO_INDUSTRIE_Fiche_N01_La_resistance.pdf"};
+(function(){var box=document.getElementById('cards');
+SERIES[0].episodes.forEach(function(e){
+ if(!/^N°/.test(e.n)||!e.t)return;
+ var d=document.createElement('div');var f=FICHES[e.n];d.className='card'+(f?'':' soon');
+ var h='<span class="no"></span><h3></h3>';d.innerHTML=h;
+ d.querySelector('.no').textContent='FASO INDUSTRIE '+e.n;d.querySelector('h3').textContent=e.t;
+ var a=document.createElement('div');a.className='acts';
+ if(f){a.innerHTML='<a class="btn w" download></a>';var b=a.firstChild;b.href=f;b.textContent='Télécharger la fiche (PDF)';}
+ else{var s=document.createElement('span');s.style.cssText='font-size:13px;color:#B5B2AA';s.textContent='Fiche bientôt disponible';a.appendChild(s);}
+ if(e.yt){var v=document.createElement('a');v.className='btn o';v.href='https://youtu.be/'+e.yt;v.target='_blank';v.rel='noopener';v.textContent='Voir la vidéo';a.appendChild(v);}
+ d.appendChild(a);box.appendChild(d);});
+})();
+</script>
+<script data-goatcounter="https://groupeboaz.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
