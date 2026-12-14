@@ -70,14 +70,15 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
   <h2 class="s">Former pour que les jeunes deviennent autonomes</h2>
   <p>Former un jeune, c'est lui donner un métier, puis la confiance de créer sa propre activité. C'est cette conviction qui guide aujourd'hui la <a href="/#vision">vision du Groupe BOAZ</a> pour la région de Yaadga, et notre projet de <b>salle de formation industrielle</b> et de laboratoire d'électronique et d'informatique à Ouahigouya.</p>
 
-  <h2 class="s" id="temoignages">Témoignages</h2>
-  <p>Des jeunes formés, des habitants et des partenaires racontent ce que ces actions ont changé pour eux.</p>
-  <div id="tem" class="tem"></div>
-  <div id="tem-vide" class="vide" hidden>Les témoignages en vidéo arrivent bientôt.</div>
-
   <h2 class="s">Vous voulez soutenir ou en savoir plus ?</h2>
   <p>Écrivez-nous pour soutenir la salle de formation, proposer un partenariat ou devenir bénévole.</p>
-  <div class="cta"><a class="btn w" href="/#contact">Nous contacter</a><a class="btn o" href="/articles/">Lire les actualités</a></div>
+  <div class="cta"><a class="btn w" href="/#contact">Nous contacter</a><a class="btn o" href="/articles/">Lire les actualités</a><button type="button" class="btn o" id="btn-tem" aria-expanded="false" aria-controls="tem-box" style="background:none;cursor:pointer;font-family:inherit">Témoignages</button></div>
+  <div id="tem-box" hidden style="margin:-30px 0 80px">
+    <h2 class="s" id="temoignages" style="margin-top:0">Témoignages</h2>
+    <p>Des jeunes formés, des habitants et des partenaires racontent ce que ces actions ont changé pour eux.</p>
+    <div id="tem" class="tem"></div>
+    <div id="tem-vide" class="vide" hidden>Les témoignages en vidéo arrivent bientôt.</div>
+  </div>
 </div>
 </main>
 <footer>Groupe BOAZ · groupeboaz.com · © 2026</footer>
@@ -87,7 +88,8 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
    (le lien peut être YouTube, Facebook ou TikTok). Laisser la liste vide affiche « arrivent bientôt ». */
 var TEMOIGNAGES=[
 ];
-(function(){var b=document.getElementById('tem');
+(function(){var b=document.getElementById('tem'),bt=document.getElementById('btn-tem'),bx=document.getElementById('tem-box');
+ bt.addEventListener('click',function(){var o=bx.hidden;bx.hidden=!o;bt.setAttribute('aria-expanded',o);if(o)bx.scrollIntoView({behavior:'smooth',block:'start'});});
  if(!TEMOIGNAGES.length){document.getElementById('tem-vide').hidden=false;return;}
  TEMOIGNAGES.forEach(function(t){var d=document.createElement('div');d.className='t';
   d.innerHTML='<b></b><span></span><a class="btn o" target="_blank" rel="noopener">Voir le témoignage</a>';
