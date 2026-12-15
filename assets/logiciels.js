@@ -1,7 +1,12 @@
 /* LOGICIELS DE BOAZ ACADÉMIE — une seule liste pour tout le site.
    Pour ajouter un logiciel : copier le bloc de KiCad, changer id (sans espace ni accent) et remplir.
    Pour ajouter un ordinateur compatible : ajouter un bloc dans « ordinateurs » du logiciel.
-     {nom:"…", config:"…", prix:"… FCFA", delai:"…", lien:"adresse de la boutique (dropshipping)"}
+   Vente à 3 niveaux : local (livré par BOAZ), national (partenaire qui expédie ou livre),
+   international (expédié directement depuis le magasin du fournisseur). Laisser vide un niveau non disponible.
+     {nom:"…", config:"…",
+      local:{prix:"… FCFA", delai:"…"},
+      national:{prix:"… FCFA", delai:"…"},
+      international:{prix:"… €", delai:"…", lien:"page du produit chez le fournisseur"}}
    Tant que la liste « ordinateurs » est vide, la page affiche « bientôt » avec un bouton WhatsApp. */
 window.BOAZ_LOGICIELS=[
  {id:"kicad", nom:"KiCad", categorie:"Électronique", numero:"FASO INDUSTRIE N° 11",
