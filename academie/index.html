@@ -140,11 +140,15 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
 <footer>BOAZ Académie · Groupe BOAZ · groupeboaz.com · © 2026</footer>
 <script src="/articles/faso-industrie/episodes.js"></script>
 <script>
-var FICHES={"N° 01":"/academie/fiches/FASO_INDUSTRIE_Fiche_N01_La_resistance.pdf"};
+var FICHES={"N° 01":"01_Resistor","N° 02":"02_Ceramic_capacitor","N° 03":"03_Electrolytic_capacitor","N° 04":"04_Variable_capacitor","N° 05":"05_Coil","N° 06":"06_Ferrite_rod","N° 07":"07_Ceramic_filter","N° 08":"08_Sand_to_silicon","N° 09":"09_Transistor","N° 10":"10_Chip","N° 11":"11_Circuit_board"};
+var LG=(window.BOAZ_LANG||'fr');
+function ficheUrl(n){var k=FICHES[n];if(!k)return null;var i=k.split('_')[0];
+ if(i==='01'&&LG==='fr')return '/academie/fiches/FASO_INDUSTRIE_Fiche_N01_La_resistance.pdf';
+ return '/academie/fiches/'+LG+'/FASO_INDUSTRIE_Fiche_N'+i+'_'+k.slice(3)+'_'+LG.toUpperCase()+'.pdf';}
 (function(){var box=document.getElementById('cards');
 SERIES[0].episodes.forEach(function(e){
  if(!/^N°/.test(e.n)||!e.t)return;
- var d=document.createElement('div');var f=FICHES[e.n];d.className='card'+(f?'':' soon');
+ var d=document.createElement('div');var f=ficheUrl(e.n);d.className='card'+(f?'':' soon');
  var h='<span class="no"></span><h3></h3>';d.innerHTML=h;
  d.querySelector('.no').textContent='FASO INDUSTRIE '+e.n;d.querySelector('h3').textContent=e.t;
  var a=document.createElement('div');a.className='acts';
