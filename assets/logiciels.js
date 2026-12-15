@@ -6,7 +6,7 @@
      {nom:"…", config:"…",
       local:{prix:"… FCFA", delai:"…"},
       national:{prix:"… FCFA", delai:"…"},
-      international:{prix:"… €", delai:"…", lien:"page du produit chez le fournisseur"}}
+      international:{prix:"…", delai:"…", lien:"page du produit sur BeShop (le client paie sur BeShop, le fournisseur expédie)"}}
    Tant que la liste « ordinateurs » est vide, la page affiche « bientôt » avec un bouton WhatsApp. */
 window.BOAZ_LOGICIELS=[
  {id:"kicad", nom:"KiCad", categorie:"Électronique", numero:"FASO INDUSTRIE N° 11",

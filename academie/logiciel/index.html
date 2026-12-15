@@ -88,7 +88,7 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
  var bx=el('div','box'),cu=el('ul','u');L.config.forEach(function(x){cu.appendChild(el('li',null,x))});bx.appendChild(cu);w.appendChild(bx);
  var Z=[['local','Local','Ouahigouya et région du Yaadga',"Livré et installé par l'équipe BOAZ. Paiement en espèces ou Mobile Money à la livraison."],
   ['national','National','Partout au Burkina Faso',"Expédié ou livré par notre partenaire de transport. Paiement par Mobile Money."],
-  ['international','International','Hors du Burkina Faso',"Expédié directement depuis le magasin de notre fournisseur vers votre pays."]];
+  ['international','International','Hors du Burkina Faso',"Commande et paiement sur BeShop, puis expédition directe depuis le magasin de notre fournisseur vers votre pays."]];
  var zs=el('div','zones'),cur='local',out=el('div');
  Z.forEach(function(z){var bt=el('button','zb');bt.type='button';bt.appendChild(el('b',null,z[1]));bt.appendChild(el('span',null,z[2]));bt.onclick=function(){cur=z[0];draw()};bt.dataset.z=z[0];zs.appendChild(bt)});
  w.appendChild(el('p',null,'Où veux-tu être livré ?'));w.appendChild(zs);w.appendChild(out);
@@ -100,7 +100,7 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
    list.forEach(function(o){var q=o[cur],c=el('div','card');c.appendChild(el('span','tag','Ordinateur compatible'));c.appendChild(el('h3',null,o.nom));
     if(o.config)c.appendChild(el('p',null,o.config));if(q.prix)c.appendChild(el('span','price',q.prix));if(q.delai)c.appendChild(el('span','note','Livraison : '+q.delai));
     var dd=el('div','dl');
-    if(cur==='international'&&q.lien)dd.appendChild(a('w','Commander chez le fournisseur',q.lien));
+    if(cur==='international')dd.appendChild(a('w','Commander sur BeShop',q.lien||'https://beshop.pro'));
     else dd.appendChild(a('w','Commander sur WhatsApp',WA+encodeURIComponent('Bonjour, je veux commander : '+o.nom+' (livraison '+z[1].toLowerCase()+').')));
     c.appendChild(dd);cs.appendChild(c)});out.appendChild(cs);
   }else{var v=el('div','vide',"Notre sélection d'ordinateurs compatibles arrive bientôt. Écris-nous sur WhatsApp pour être prévenu ou pour une demande précise.");
