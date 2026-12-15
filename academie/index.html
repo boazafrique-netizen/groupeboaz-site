@@ -61,6 +61,14 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
 .f button[disabled]{opacity:.6}
 .msg{margin-top:12px;font-size:15px;color:#ff8a80;min-height:1px}
 .small{font-size:13px;color:var(--muted)}
+.tabs{display:flex;gap:8px;margin:0 0 18px}
+.tabs button{flex:1;cursor:pointer;font:inherit;font-weight:600;font-size:14px;padding:12px;border-radius:4px;border:1px solid var(--gold);background:transparent;color:var(--gold)}
+.tabs button.on{background:var(--gold);color:#000}
+.lnk{background:none;border:0;color:var(--gold);text-decoration:underline;font:inherit;font-size:14px;cursor:pointer;padding:0}
+.ok{color:#9be29b}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:28px 0 0;padding:12px 16px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+.bar span{font-size:15px}
+[hidden]{display:none!important}
 @media(max-width:560px){.f{grid-template-columns:1fr}}
 </style>
 </head>
@@ -75,8 +83,11 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
 </div></section>
 <div class="wrap" id="gate">
   <div class="gate">
+    <div class="tabs" id="tabs" hidden><button type="button" id="t1" class="on">Je m'inscris</button><button type="button" id="t2">J'ai déjà un compte</button></div>
+
+    <div id="pIns">
     <h2>Inscris-toi gratuitement pour entrer</h2>
-    <p>L'accès à la BOAZ Académie est gratuit. Remplis ce formulaire une seule fois : tu pourras télécharger les fiches pédagogiques et être prévenu(e) à chaque nouveau numéro.</p>
+    <p>L'accès à la BOAZ Académie est gratuit. Remplis ce formulaire une seule fois. La prochaine fois, tu te connectes simplement avec ton e-mail et ton mot de passe.</p>
     <form class="f" id="insc" name="inscription-academie" method="POST" data-netlify="true" netlify-honeypot="site-web">
       <input type="hidden" name="form-name" value="inscription-academie">
       <p class="full" style="display:none"><label>Ne pas remplir : <input name="site-web"></label></p>
@@ -89,13 +100,35 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
       <div class="full"><label for="statut">Tu es *</label>
         <select id="statut" name="statut" required><option value="">Choisir…</option><option>Élève</option><option>Étudiant(e)</option><option>Enseignant(e) / formateur(trice)</option><option>Technicien(ne) / artisan(e)</option><option>Entrepreneur(e)</option><option>Autre</option></select></div>
       <div class="full"><label for="but">Ce que tu veux apprendre (facultatif)</label><input id="but" name="objectif" placeholder="Ex. réparer des radios, fabriquer des cartes électroniques…"></div>
+      <div class="full" id="pwBox" hidden><label for="mdp">Choisis un mot de passe (8 caractères minimum) *</label><input id="mdp" type="password" minlength="8" autocomplete="new-password" placeholder="Pour te reconnecter la prochaine fois"></div>
       <label class="chk full"><input type="checkbox" name="consentement" value="oui" required><span>J'accepte que le Groupe BOAZ (i-Focus SARL) enregistre ces informations pour me donner accès à la BOAZ Académie et me prévenir des nouvelles fiches par e-mail ou WhatsApp. Je peux demander à être retiré(e) de la liste à tout moment.</span></label>
       <div class="full"><button type="submit" id="go">Je m'inscris et j'entre</button><div class="msg" id="msg" role="alert"></div></div>
-      <p class="small full" style="margin:0">Les informations demandées servent uniquement au Groupe BOAZ pour la BOAZ Académie.</p>
+      <p class="small full" style="margin:0">Les informations demandées servent uniquement au Groupe BOAZ pour la BOAZ Académie. Ton mot de passe n'est jamais envoyé à Groupe BOAZ en clair.</p>
     </form>
+    </div>
+
+    <div id="pLog" hidden>
+    <h2>Connexion</h2>
+    <p>Tu es déjà inscrit(e) ? Entre ton e-mail et ton mot de passe.</p>
+    <form class="f" id="log">
+      <div class="full"><label for="le">Adresse e-mail</label><input id="le" type="email" required autocomplete="email"></div>
+      <div class="full"><label for="lp">Mot de passe</label><input id="lp" type="password" required autocomplete="current-password"></div>
+      <div class="full"><button type="submit" id="lgo">Me connecter</button><div class="msg" id="lmsg" role="alert"></div></div>
+      <p class="full" style="margin:0"><button type="button" class="lnk" id="forgot">Mot de passe oublié ?</button></p>
+    </form>
+    </div>
+
+    <div id="pNew" hidden>
+    <h2>Nouveau mot de passe</h2>
+    <form class="f" id="nw">
+      <div class="full"><label for="np">Nouveau mot de passe (8 caractères minimum)</label><input id="np" type="password" minlength="8" required autocomplete="new-password"></div>
+      <div class="full"><button type="submit" id="ngo">Enregistrer</button><div class="msg" id="nmsg" role="alert"></div></div>
+    </form>
+    </div>
   </div>
 </div>
 <div class="wrap" id="contenu" hidden>
+  <div class="bar" id="bar" hidden><span id="hello"></span><button type="button" class="lnk" id="out">Se déconnecter</button></div>
   <h2 class="s">Les fiches pédagogiques</h2>
   <p>Regarde la vidéo, télécharge la fiche, puis pratique. Les fiches des autres numéros arrivent au fur et à mesure.</p>
   <div class="cards" id="cards"></div>
@@ -121,19 +154,83 @@ SERIES[0].episodes.forEach(function(e){
  d.appendChild(a);box.appendChild(d);});
 })();
 </script>
+<script src="/academie/config.js"></script>
 <script>
 (function(){
- var K='boaz_academie_ok',g=document.getElementById('gate'),c=document.getElementById('contenu');
- function open(){g.hidden=true;c.hidden=false;window.scrollTo(0,0);}
- try{if(localStorage.getItem(K)==='1')open();}catch(e){}
- var f=document.getElementById('insc'),m=document.getElementById('msg'),b=document.getElementById('go');
+ var C=window.ACADEMIE_CFG||{},ON=!!(C.url&&C.key),K='boaz_academie_ok',SK='boaz_academie_session';
+ var $=function(i){return document.getElementById(i)};
+ var g=$('gate'),c=$('contenu'),f=$('insc'),m=$('msg'),b=$('go');
+ function show(id){['pIns','pLog','pNew'].forEach(function(x){$(x).hidden=(x!==id)});
+  $('t1').className=id==='pIns'?'on':'';$('t2').className=id==='pLog'?'on':'';$('tabs').hidden=(id==='pNew'||!ON);}
+ function openC(nom){g.hidden=true;c.hidden=false;
+  if(nom){$('hello').textContent='Bienvenue, '+nom+' 👋';$('bar').hidden=false;}else{$('bar').hidden=true;}
+  window.scrollTo(0,0);}
+ function sv(o){try{localStorage.setItem(SK,JSON.stringify(o))}catch(e){}}
+ function ld(){try{return JSON.parse(localStorage.getItem(SK)||'null')}catch(e){return null}}
+ function clr(){try{localStorage.removeItem(SK);localStorage.removeItem(K)}catch(e){}}
+ function api(path,method,body,tok){
+  return fetch(C.url+path,{method:method,headers:{'Content-Type':'application/json',apikey:C.key,Authorization:'Bearer '+(tok||C.key)},body:body?JSON.stringify(body):undefined})
+   .then(function(r){return r.json().catch(function(){return{}}).then(function(j){if(!r.ok){var e=new Error(j.msg||j.error_description||j.message||r.status);e.code=j.error_code||j.code||'';e.status=r.status;throw e;}return j;});});}
+ function keep(j,nom){sv({at:j.access_token,rt:j.refresh_token,exp:Date.now()+(j.expires_in||3600)*1000-60000,nom:nom||''});}
+ function nomDe(u){var d=(u&&u.user_metadata)||{};return d.prenoms||d.nom||'';}
+ function erreur(e){var t=(e.message||'')+' '+(e.code||'');
+  if(/already|exists/i.test(t))return "Cet e-mail est déjà inscrit. Clique sur « J'ai déjà un compte » pour te connecter.";
+  if(/invalid.*(login|credentials)/i.test(t))return "E-mail ou mot de passe incorrect.";
+  if(/weak|least|short|caractères/i.test(t))return "Mot de passe trop court : 8 caractères minimum.";
+  if(/rate|too many|security purposes|429/i.test(t))return "Trop d'essais. Attends une minute puis réessaie.";
+  if(/confirm/i.test(t))return "Confirme d'abord ton e-mail (message reçu dans ta boîte), puis connecte-toi.";
+  return "Une erreur est survenue. Vérifie ta connexion et réessaie.";}
+
+ /* Réinitialisation depuis le lien reçu par e-mail */
+ var H=location.hash.replace(/^#/,''),hp=new URLSearchParams(H);
+ if(ON&&hp.get('type')==='recovery'&&hp.get('access_token')){
+  var rt=hp.get('access_token');history.replaceState(null,'',location.pathname);show('pNew');
+  $('nw').addEventListener('submit',function(ev){ev.preventDefault();var x=$('nmsg');x.className='msg';x.textContent='';$('ngo').disabled=true;
+   api('/auth/v1/user','PUT',{password:$('np').value},rt).then(function(u){x.className='msg ok';x.textContent='Mot de passe changé. Tu peux te connecter.';setTimeout(function(){show('pLog')},1500);})
+   .catch(function(e){x.textContent=erreur(e);}).then(function(){$('ngo').disabled=false;});});
+ }else{
+  if(ON){$('pwBox').hidden=false;$('mdp').required=true;$('tabs').hidden=false;
+   var s0=ld();
+   if(s0){
+    if(s0.exp>Date.now()){openC(s0.nom);}
+    else if(s0.rt){api('/auth/v1/token?grant_type=refresh_token','POST',{refresh_token:s0.rt}).then(function(j){keep(j,s0.nom||nomDe(j.user));openC(s0.nom||nomDe(j.user));}).catch(function(){clr();});}
+   }
+  }
+  try{if(localStorage.getItem(K)==='1')openC('');}catch(e){}
+ }
+ $('t1').onclick=function(){show('pIns')};$('t2').onclick=function(){show('pLog')};
+ $('out').onclick=function(){clr();location.reload();};
+
+ /* Notification Netlify (sans mot de passe) */
+ function netlify(){var d=new URLSearchParams(new FormData(f)).toString();
+  return fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d});}
+
  f.addEventListener('submit',function(ev){
   ev.preventDefault();m.textContent='';b.disabled=true;b.textContent='Envoi en cours…';
-  var d=new URLSearchParams(new FormData(f)).toString();
-  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d})
-  .then(function(r){if(!r.ok)throw new Error(r.status);try{localStorage.setItem(K,'1');}catch(e){}open();})
-  .catch(function(){m.textContent="L'inscription n'a pas pu être envoyée. Vérifie ta connexion et réessaie.";b.disabled=false;b.textContent="Je m'inscris et j'entre";});
+  var fin=function(){b.disabled=false;b.textContent="Je m'inscris et j'entre";};
+  if(!ON){ /* sans compte : ancien fonctionnement */
+   netlify().then(function(r){if(!r.ok)throw new Error(r.status);try{localStorage.setItem(K,'1');}catch(e){}openC('');})
+   .catch(function(){m.textContent="L'inscription n'a pas pu être envoyée. Vérifie ta connexion et réessaie.";fin();});return;}
+  var v=function(n){return (f.elements[n].value||'').trim()};
+  var data={source:'academie',nom:v('nom'),prenoms:v('prenoms'),whatsapp:v('whatsapp'),ville:v('ville'),pays:v('pays'),statut:v('statut'),objectif:v('objectif')};
+  api('/auth/v1/signup','POST',{email:v('email'),password:$('mdp').value,data:data})
+  .then(function(j){
+    netlify().catch(function(){});
+    if(j&&j.access_token){keep(j,data.prenoms);openC(data.prenoms);}
+    else{m.className='msg ok';m.textContent="Inscription enregistrée. Ouvre le message reçu par e-mail pour confirmer, puis connecte-toi.";}
+  }).catch(function(e){m.className='msg';m.textContent=erreur(e);}).then(fin);
  });
+
+ $('log').addEventListener('submit',function(ev){
+  ev.preventDefault();var x=$('lmsg');x.className='msg';x.textContent='';$('lgo').disabled=true;
+  api('/auth/v1/token?grant_type=password','POST',{email:$('le').value.trim(),password:$('lp').value})
+  .then(function(j){var n=nomDe(j.user);keep(j,n);openC(n);})
+  .catch(function(e){x.textContent=erreur(e);}).then(function(){$('lgo').disabled=false;});
+ });
+ $('forgot').onclick=function(){var x=$('lmsg'),em=$('le').value.trim();x.className='msg';
+  if(!em){x.textContent="Écris d'abord ton e-mail ci-dessus.";return;}
+  api('/auth/v1/recover','POST',{email:em}).then(function(){x.className='msg ok';x.textContent="Si cet e-mail est inscrit, un lien pour choisir un nouveau mot de passe vient d'être envoyé.";})
+  .catch(function(e){x.textContent=erreur(e);});};
 })();
 </script>
 <script data-goatcounter="https://groupeboaz.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
