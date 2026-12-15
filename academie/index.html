@@ -82,6 +82,8 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
   <ul class="tags"><li>Schémas simples</li><li>Fabrication illustrée</li><li>Exercices</li><li>Réponses expliquées</li><li>Tests pratiques</li><li>Prototypage</li><li>Implantation industrielle</li></ul>
 </div></section>
 <div class="wrap" id="gate">
+  <div id="suite-msg" hidden style="background:#0E1013;border:1px solid #E0B23A;border-radius:8px;padding:14px 18px;margin:28px 0 0">Le téléchargement des logiciels est réservé aux membres de BOAZ Académie. Inscris-toi gratuitement (ou connecte-toi) : tu arriveras directement sur la page du logiciel, avec sa fiche d'utilisation.</div>
+  <script>if(/[?&]suite=/.test(location.search))document.getElementById('suite-msg').hidden=false;</script>
   <div class="gate">
     <div class="tabs" id="tabs" hidden><button type="button" id="t1" class="on">Je m'inscris</button><button type="button" id="t2">J'ai déjà un compte</button></div>
 
@@ -132,6 +134,9 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
   <h2 class="s">Les fiches pédagogiques</h2>
   <p>Regarde la vidéo, télécharge la fiche, puis pratique. Les fiches des autres numéros arrivent au fur et à mesure.</p>
   <div class="cards" id="cards"></div>
+  <h2 class="s" id="logiciels">Les logiciels</h2>
+  <p>Les logiciels gratuits que nous utilisons dans FASO INDUSTRIE : description, téléchargement, fiche d'utilisation et ordinateur compatible.</p>
+  <div class="cards" id="cards-log"></div>
   <h2 class="s">Comment utiliser une fiche</h2>
   <ol class="steps"><li>Regarde la vidéo du numéro (le QR code de la fiche y mène).</li><li>Lis le résumé : utilité, fabrication, schémas.</li><li>Fais les exercices sans regarder les réponses.</li><li>Vérifie avec les réponses expliquées, étape par étape.</li></ol>
   <div class="cta"><a class="btn w" href="/articles/faso-industrie/">Voir l'émission FASO INDUSTRIE</a><a class="btn o" href="/#contact">Nous contacter</a></div>
@@ -139,6 +144,16 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
 </main>
 <footer>BOAZ Académie · Groupe BOAZ · groupeboaz.com · © 2026</footer>
 <script src="/articles/faso-industrie/episodes.js"></script>
+<script src="/assets/logiciels.js"></script>
+<script>
+(function(){var box=document.getElementById('cards-log');
+ (window.BOAZ_LOGICIELS||[]).forEach(function(s){var d=document.createElement('div');d.className='card';
+  var no=document.createElement('span');no.className='no';no.textContent=s.categorie;d.appendChild(no);
+  var h=document.createElement('h3');h.textContent=s.nom;d.appendChild(h);
+  var p=document.createElement('p');p.style.margin='0';p.textContent=s.resume;d.appendChild(p);
+  var ac=document.createElement('div');ac.className='acts';var a=document.createElement('a');a.className='btn w';a.href='/academie/logiciel/?id='+s.id;a.textContent='Ouvrir';ac.appendChild(a);d.appendChild(ac);box.appendChild(d);});
+})();
+</script>
 <script>
 var FICHES={"N° 01":"/academie/fiches/FASO_INDUSTRIE_Fiche_N01_La_resistance.pdf"};
 (function(){var box=document.getElementById('cards');
@@ -162,7 +177,8 @@ SERIES[0].episodes.forEach(function(e){
  var g=$('gate'),c=$('contenu'),f=$('insc'),m=$('msg'),b=$('go');
  function show(id){['pIns','pLog','pNew'].forEach(function(x){$(x).hidden=(x!==id)});
   $('t1').className=id==='pIns'?'on':'';$('t2').className=id==='pLog'?'on':'';$('tabs').hidden=(id==='pNew'||!ON);}
- function openC(nom){g.hidden=true;c.hidden=false;
+ function openC(nom){var su=new URLSearchParams(location.search).get('suite');if(su&&/^\/academie\/logiciel\//.test(su)){location.replace(su);return}
+  g.hidden=true;c.hidden=false;
   if(nom){$('hello').textContent='Bienvenue, '+nom+' 👋';$('bar').hidden=false;}else{$('bar').hidden=true;}
   window.scrollTo(0,0);}
  function sv(o){try{localStorage.setItem(SK,JSON.stringify(o))}catch(e){}}

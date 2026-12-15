@@ -48,63 +48,31 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
 <section class="hero"><div class="wrap">
   <p class="kicker">FASO INDUSTRIE · Outils</p>
   <h1>Logiciels et <em>ordinateurs</em></h1>
-  <p class="dek">Les logiciels gratuits que nous recommandons pour apprendre l'électronique et l'industrie, et des ordinateurs capables de les faire tourner.</p>
+  <p class="dek">Les logiciels gratuits que nous utilisons dans FASO INDUSTRIE, réservés aux membres de BOAZ Académie, et des ordinateurs capables de les faire tourner.</p>
   <div class="tabs"><a class="btn w" href="#logiciels">Logiciels gratuits</a><a class="btn o" href="#ordinateurs">Ordinateurs compatibles</a></div>
 </div></section>
 
 <div class="wrap">
   <h2 class="s" id="logiciels">Logiciels gratuits</h2>
-  <p class="lead">Chaque lien mène au site officiel de l'éditeur : vous téléchargez toujours la dernière version, sans risque de virus.</p>
+  <p class="lead">Ces logiciels sont proposés aux membres de BOAZ Académie. L'inscription est gratuite. Elle donne accès au téléchargement, à la fiche d'utilisation de chaque logiciel, aux fiches pédagogiques de FASO INDUSTRIE et aux ordinateurs compatibles.</p>
   <div id="liste-logiciels" class="cards"></div>
 
   <h2 class="s" id="ordinateurs">Ordinateurs compatibles</h2>
-  <p class="lead">Pas encore d'ordinateur adapté ? Le Groupe BOAZ vous propose des machines choisies pour faire tourner ces logiciels, livrées chez vous.</p>
-  <div class="spec">
-    <b>La configuration que nous conseillons pour KiCad</b>
-    <ul>
-      <li>Processeur 64 bits récent (Intel Core i5 / AMD Ryzen 5 ou mieux)</li>
-      <li>8 Go de mémoire vive au minimum, 16 Go conseillés</li>
-      <li>Disque SSD de 256 Go ou plus</li>
-      <li>Écran Full HD, et une souris</li>
-      <li>Windows 10/11, macOS ou Linux</li>
-    </ul>
-  </div>
-  <div id="liste-ordinateurs" class="cards"></div>
-  <div id="ordi-vide" class="vide" hidden>Notre sélection d'ordinateurs arrive bientôt. Écrivez-nous sur WhatsApp pour être prévenu ou pour une demande précise.<div class="dl" style="justify-content:center;margin-top:14px"><a class="btn w" href="https://wa.me/22678448822?text=Bonjour%2C%20je%20cherche%20un%20ordinateur%20compatible%20KiCad." target="_blank" rel="noopener">Nous écrire sur WhatsApp</a></div></div>
+  <p class="lead">Pas encore d'ordinateur adapté ? Pour chaque logiciel, BOAZ Académie indique la configuration conseillée et des ordinateurs compatibles, livrés chez vous.</p>
+  <div class="dl"><a class="btn w" href="/academie/">Rejoindre BOAZ Académie</a></div>
 </div>
 </main>
 <footer>Groupe BOAZ · groupeboaz.com · © 2026</footer>
+<script src="/assets/logiciels.js"></script>
 <script>
-/* ===== LOGICIELS — pour en ajouter un, copier un bloc { ... } et le remplir. =====
-   liens : un bouton par système (texte du bouton, adresse officielle). */
-var LOGICIELS=[
- {nom:"KiCad", categorie:"Électronique", numero:"FASO INDUSTRIE N° 11",
-  description:"Le logiciel libre et gratuit pour dessiner le schéma puis la carte électronique, et produire les fichiers Gerber à envoyer à l'usine.",
-  licence:"Logiciel libre (licence GPL) · Windows, macOS, Linux",
-  liens:[["Windows","https://www.kicad.org/download/windows/"],["macOS","https://www.kicad.org/download/macos/"],["Linux","https://www.kicad.org/download/linux/"]],
-  site:"https://www.kicad.org/"}
-];
-/* ===== ORDINATEURS (dropshipping) — pour en ajouter un, copier un bloc et le remplir.
-   lien : la page du produit sur BeShop. Laisser la liste vide affiche « arrive bientôt ». */
-var ORDINATEURS=[
-];
 (function(){
  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
  var L=document.getElementById('liste-logiciels');
- LOGICIELS.forEach(function(s){
-  var c=el('div','card');c.appendChild(el('span','tag',s.categorie));c.appendChild(el('h3',null,s.nom));
-  c.appendChild(el('p',null,s.description));if(s.numero){var m=el('span','meta');m.appendChild(el('span',null,'Présenté dans'));m.appendChild(document.createTextNode(' '));m.appendChild(el('span',null,s.numero));c.appendChild(m)}
-  var d=el('div','dl');s.liens.forEach(function(l){var a=el('a','btn w','Télécharger · '+l[0]);a.href=l[1];a.target='_blank';a.rel='noopener';d.appendChild(a)});
-  c.appendChild(d);var n=el('p','note',s.licence+' · ');var a=el('a',null,'site officiel');a.href=s.site;a.target='_blank';a.rel='noopener';n.appendChild(a);c.appendChild(n);L.appendChild(c);
- });
- var O=document.getElementById('liste-ordinateurs');
- if(!ORDINATEURS.length){document.getElementById('ordi-vide').hidden=false;return}
- ORDINATEURS.forEach(function(o){
-  var c=el('div','card');c.appendChild(el('span','tag','Compatible KiCad'));c.appendChild(el('h3',null,o.nom));
-  c.appendChild(el('p',null,o.config));if(o.prix)c.appendChild(el('span','price',o.prix));if(o.delai)c.appendChild(el('span','meta','Livraison : '+o.delai));
-  var d=el('div','dl');var a=el('a','btn w','Commander sur BeShop');a.href=o.lien||'https://beshop.pro';a.target='_blank';a.rel='noopener';d.appendChild(a);
-  var w=el('a','btn o','WhatsApp');w.href='https://wa.me/22678448822?text='+encodeURIComponent('Bonjour, je suis intéressé par : '+o.nom);w.target='_blank';w.rel='noopener';d.appendChild(w);
-  c.appendChild(d);O.appendChild(c);
+ (window.BOAZ_LOGICIELS||[]).forEach(function(s){
+  var c=el('div','card');c.appendChild(el('span','tag',s.categorie));c.appendChild(el('h3',null,s.nom));c.appendChild(el('p',null,s.resume));
+  if(s.numero){var m=el('span','meta');m.appendChild(el('span',null,'Présenté dans'));m.appendChild(document.createTextNode(' '));m.appendChild(el('span',null,s.numero));c.appendChild(m)}
+  c.appendChild(el('p','note',s.licence));
+  var d=el('div','dl'),a=el('a','btn w','Inscription gratuite pour télécharger');a.href='/academie/?suite='+encodeURIComponent('/academie/logiciel/?id='+s.id);d.appendChild(a);c.appendChild(d);L.appendChild(c);
  });
 })();
 </script>
