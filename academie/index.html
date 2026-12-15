@@ -169,7 +169,7 @@ SERIES[0].episodes.forEach(function(e){
  function ld(){try{return JSON.parse(localStorage.getItem(SK)||'null')}catch(e){return null}}
  function clr(){try{localStorage.removeItem(SK);localStorage.removeItem(K)}catch(e){}}
  function api(path,method,body,tok){
-  return fetch(C.url+path,{method:method,headers:{'Content-Type':'application/json',apikey:C.key,Authorization:'Bearer '+(tok||C.key)},body:body?JSON.stringify(body):undefined})
+  return fetch(C.url+path,{method:method,headers:(function(){var h={'Content-Type':'application/json',apikey:C.key};if(tok)h.Authorization='Bearer '+tok;return h;})(),body:body?JSON.stringify(body):undefined})
    .then(function(r){return r.json().catch(function(){return{}}).then(function(j){if(!r.ok){var e=new Error(j.msg||j.error_description||j.message||r.status);e.code=j.error_code||j.code||'';e.status=r.status;throw e;}return j;});});}
  function keep(j,nom){sv({at:j.access_token,rt:j.refresh_token,exp:Date.now()+(j.expires_in||3600)*1000-60000,nom:nom||''});}
  function nomDe(u){var d=(u&&u.user_metadata)||{};return d.prenoms||d.nom||'';}
