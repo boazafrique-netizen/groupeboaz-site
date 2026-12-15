@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><script src="/assets/i18n.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logiciels et ordinateurs – FASO INDUSTRIE · Groupe BOAZ</title>
+<meta name="description" content="Les logiciels gratuits recommandés par FASO INDUSTRIE pour apprendre l'électronique et l'industrie, dont KiCad, et des ordinateurs compatibles proposés par le Groupe BOAZ.">
+<link rel="canonical" href="https://groupeboaz.com/logiciels/">
+<link rel="icon" type="image/png" href="/assets/logos/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap">
+<style>
+:root{--ink:#000;--panel:#0E1013;--line:#24272C;--text:#F2F0EB;--muted:#B5B2AA;--gold:#E0B23A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.7}
+a{color:var(--gold)}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px}
+.logo{font-family:"Space Grotesk",sans-serif;font-weight:700;letter-spacing:.32em;font-size:18px;text-decoration:none;color:var(--text);padding:16px 24px}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.1;margin:0}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:0}
+.hero{padding:80px 0 48px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(32px,6vw,60px);text-transform:uppercase;letter-spacing:.02em;margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.dek{font-size:clamp(17px,2vw,20px);font-weight:300;color:#DAD6CD;margin:0}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0 0}
+h2.s{font-size:clamp(24px,3.4vw,34px);text-transform:uppercase;margin:56px 0 8px}
+.lead{color:#D8D5CE;margin:0 0 20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;margin:20px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card .tag{align-self:flex-start;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#000;background:var(--gold);border-radius:3px;padding:3px 8px}
+.card h3{font-size:24px;text-transform:uppercase;letter-spacing:.03em}
+.card p{margin:0;color:#D8D5CE;font-size:15.5px}
+.card .meta{color:var(--muted);font-size:13.5px}
+.card .price{font-family:"Space Grotesk",sans-serif;font-size:22px;color:var(--gold)}
+.dl{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:4px;text-decoration:none;font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:12.5px}
+.btn.w{background:var(--gold);color:#000}.btn.o{border:1px solid var(--gold);color:var(--gold)}
+.note{font-size:13px;color:var(--muted);margin:6px 0 0}
+.spec{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:8px;padding:20px 24px;margin:20px 0}
+.spec ul{margin:8px 0 0;padding-left:20px}.spec li{margin:4px 0;color:#D8D5CE}
+.vide{background:var(--panel);border:1px dashed var(--line);border-radius:8px;padding:22px;color:var(--muted);text-align:center}
+footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;color:var(--muted);font-size:13px;margin-top:80px}
+</style>
+</head>
+<body>
+<a class="logo" href="/" style="display:flex;align-items:center;gap:10px"><img src="/assets/logos/logo-ifocus.png" alt="Logo i-Focus SARL" style="width:36px;height:36px;object-fit:contain"><img src="/assets/logos/logo-boaz-international.png" alt="Logo Groupe BOAZ International" style="width:34px;height:34px;object-fit:contain">BOAZ</a>
+<main>
+<section class="hero"><div class="wrap">
+  <p class="kicker">FASO INDUSTRIE · Outils</p>
+  <h1>Logiciels et <em>ordinateurs</em></h1>
+  <p class="dek">Les logiciels gratuits que nous utilisons dans FASO INDUSTRIE, réservés aux membres de BOAZ Académie, et des ordinateurs capables de les faire tourner.</p>
+  <div class="tabs"><a class="btn w" href="#logiciels">Logiciels gratuits</a><a class="btn o" href="#ordinateurs">Ordinateurs compatibles</a></div>
+</div></section>
+
+<div class="wrap">
+  <h2 class="s" id="logiciels">Logiciels gratuits</h2>
+  <p class="lead">Ces logiciels sont proposés aux membres de BOAZ Académie. L'inscription est gratuite. Elle donne accès au téléchargement, à la fiche d'utilisation de chaque logiciel, aux fiches pédagogiques de FASO INDUSTRIE et aux ordinateurs compatibles.</p>
+  <div id="liste-logiciels" class="cards"></div>
+
+  <h2 class="s" id="ordinateurs">Ordinateurs compatibles</h2>
+  <p class="lead">Pas encore d'ordinateur adapté ? Pour chaque logiciel, BOAZ Académie indique la configuration conseillée et des ordinateurs compatibles, livrés chez vous.</p>
+  <div class="dl"><a class="btn w" href="/academie/">Rejoindre BOAZ Académie</a></div>
+</div>
+</main>
+<footer>Groupe BOAZ · groupeboaz.com · © 2026</footer>
+<script src="/assets/logiciels.js"></script>
+<script>
+(function(){
+ function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+ var L=document.getElementById('liste-logiciels');
+ (window.BOAZ_LOGICIELS||[]).forEach(function(s){
+  var c=el('div','card');c.appendChild(el('span','tag',s.categorie));c.appendChild(el('h3',null,s.nom));c.appendChild(el('p',null,s.resume));
+  if(s.numero){var m=el('span','meta');m.appendChild(el('span',null,'Présenté dans'));m.appendChild(document.createTextNode(' '));m.appendChild(el('span',null,s.numero));c.appendChild(m)}
+  c.appendChild(el('p','note',s.licence));
+  var d=el('div','dl'),a=el('a','btn w','Inscription gratuite pour télécharger');a.href='/academie/?suite='+encodeURIComponent('/academie/logiciel/?id='+s.id);d.appendChild(a);c.appendChild(d);L.appendChild(c);
+ });
+})();
+</script>
+<script data-goatcounter="https://groupeboaz.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

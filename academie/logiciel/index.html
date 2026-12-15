@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><script src="/assets/i18n.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logiciel – BOAZ Académie · Groupe BOAZ</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="/assets/logos/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap">
+<script>
+/* Réservé aux inscrits : sans session BOAZ Académie, retour à l'inscription puis retour ici. */
+(function(){var ok=false;try{ok=!!localStorage.getItem('boaz_academie_session')||localStorage.getItem('boaz_academie_ok')==='1'}catch(e){}
+ if(!ok)location.replace('/academie/?suite='+encodeURIComponent(location.pathname+location.search));})();
+</script>
+<style>
+:root{--ink:#000;--panel:#0E1013;--line:#24272C;--text:#F2F0EB;--muted:#B5B2AA;--gold:#E0B23A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.7}
+a{color:var(--gold)}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+.logo{font-family:"Space Grotesk",sans-serif;font-weight:700;letter-spacing:.32em;font-size:18px;text-decoration:none;color:var(--text);padding:16px 24px}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.1;margin:0}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:0}
+.hero{padding:64px 0 40px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(36px,7vw,64px);text-transform:uppercase;margin:14px 0 14px}
+.dek{font-size:clamp(17px,2vw,20px);font-weight:300;color:#DAD6CD;margin:0}
+.tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#000;background:var(--gold);border-radius:3px;padding:3px 8px}
+h2.s{font-size:clamp(22px,3.2vw,30px);text-transform:uppercase;margin:48px 0 10px}
+p{color:#D8D5CE}
+ul.u{margin:8px 0;padding-left:20px}ul.u li{margin:4px 0;color:#D8D5CE}
+.btn{display:inline-block;padding:12px 18px;border-radius:4px;text-decoration:none;font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:12.5px}
+.btn.w{background:var(--gold);color:#000}.btn.o{border:1px solid var(--gold);color:var(--gold)}
+.dl{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.note{font-size:13px;color:var(--muted)}
+.box{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:8px;padding:18px 22px;margin:16px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:16px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:20px}.card p{margin:0;font-size:15px}
+.card .price{font-family:"Space Grotesk",sans-serif;font-size:22px;color:var(--gold)}
+.vide{background:var(--panel);border:1px dashed var(--line);border-radius:8px;padding:22px;color:var(--muted);text-align:center}
+.zones{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0 6px}
+.zb{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 10px;color:var(--text);font-family:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.zb b{font-family:"Space Grotesk",sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:14px}.zb span{font-size:12px;color:var(--muted);line-height:1.3}
+.zb.on{border-color:var(--gold);background:#1a1607}.zb.on b{color:var(--gold)}
+footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;color:var(--muted);font-size:13px;margin-top:80px}
+</style>
+</head>
+<body>
+<a class="logo" href="/" style="display:flex;align-items:center;gap:10px"><img src="/assets/logos/logo-ifocus.png" alt="Logo i-Focus SARL" style="width:36px;height:36px;object-fit:contain"><img src="/assets/logos/logo-boaz-international.png" alt="Logo Groupe BOAZ International" style="width:34px;height:34px;object-fit:contain">BOAZ</a>
+<main id="page"></main>
+<footer>BOAZ Académie · Groupe BOAZ · groupeboaz.com · © 2026</footer>
+<script src="/assets/logiciels.js"></script>
+<script>
+(function(){
+ var WA='https://wa.me/22678448822?text=';
+ var id=new URLSearchParams(location.search).get('id');
+ var L=(window.BOAZ_LOGICIELS||[]).filter(function(s){return s.id===id})[0];
+ var P=document.getElementById('page');
+ function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+ function a(cls,txt,href){var e=el('a','btn '+cls,txt);e.href=href;if(/^http/.test(href)){e.target='_blank';e.rel='noopener'}return e}
+ function h2(x){return el('h2','s',x)}
+ if(!L){location.replace('/academie/#logiciels');return}
+ document.title=L.nom+' – BOAZ Académie · Groupe BOAZ';
+ var hero=el('section','hero'),hw=el('div','wrap');hero.appendChild(hw);
+ hw.appendChild(el('p','kicker','BOAZ Académie · Logiciels'));
+ hw.appendChild(el('h1',null,L.nom));hw.appendChild(el('p','dek',L.resume));
+ var t=el('p');t.appendChild(el('span','tag',L.categorie));if(L.numero){t.appendChild(document.createTextNode(' '));var s=el('span','note');s.appendChild(el('span',null,'Présenté dans'));s.appendChild(document.createTextNode(' '));s.appendChild(el('span',null,L.numero));t.appendChild(s)}hw.appendChild(t);
+ P.appendChild(hero);
+ var w=el('div','wrap');P.appendChild(w);
+ w.appendChild(h2('Le logiciel'));L.details.forEach(function(x){w.appendChild(el('p',null,x))});
+ w.appendChild(el('b',null,'Ce que tu pourras faire'));var u=el('ul','u');L.usages.forEach(function(x){u.appendChild(el('li',null,x))});w.appendChild(u);
+
+ w.appendChild(h2('1. Télécharger'));
+ w.appendChild(el('p',null,"Choisis ton système. Le lien mène au site officiel : tu obtiens toujours la dernière version, sans virus."));
+ var d=el('div','dl');L.liens.forEach(function(l){d.appendChild(a('w','Télécharger · '+l[0],l[1]))});w.appendChild(d);
+ var n=el('p','note',L.licence+' · ');var sl=el('a',null,'site officiel');sl.href=L.site;sl.target='_blank';sl.rel='noopener';n.appendChild(sl);w.appendChild(n);
+
+ w.appendChild(h2('2. Apprendre'));
+ w.appendChild(el('p',null,"Télécharge la fiche d'utilisation : installation, premier schéma, première carte et fichiers pour l'usine, étape par étape."));
+ var lg=window.BOAZ_LANG||'fr',d2=el('div','dl');
+ if(L.fiches){d2.appendChild(a('w',"Fiche d'utilisation (PDF)",L.fiches[lg]||L.fiches.fr))}
+ d2.appendChild(a('o','Poser une question sur WhatsApp',WA+encodeURIComponent('Bonjour, je suis inscrit à BOAZ Académie et j\'ai une question sur '+L.nom+'.')));
+ w.appendChild(d2);
+
+ w.appendChild(h2('3. Un ordinateur compatible'));
+ w.appendChild(el('p',null,"Voici la configuration que nous conseillons pour que ce logiciel fonctionne bien."));
+ var bx=el('div','box'),cu=el('ul','u');L.config.forEach(function(x){cu.appendChild(el('li',null,x))});bx.appendChild(cu);w.appendChild(bx);
+ var Z=[['local','Local','Ouahigouya et région du Yaadga',"Livré et installé par l'équipe BOAZ. Paiement en espèces ou Mobile Money à la livraison."],
+  ['national','National','Partout au Burkina Faso',"Expédié ou livré par notre partenaire de transport. Paiement par Mobile Money."],
+  ['international','International','Hors du Burkina Faso',"Commande et paiement sur BeShop, puis expédition directe depuis le magasin de notre fournisseur vers votre pays."]];
+ var zs=el('div','zones'),cur='local',out=el('div');
+ Z.forEach(function(z){var bt=el('button','zb');bt.type='button';bt.appendChild(el('b',null,z[1]));bt.appendChild(el('span',null,z[2]));bt.onclick=function(){cur=z[0];draw()};bt.dataset.z=z[0];zs.appendChild(bt)});
+ w.appendChild(el('p',null,'Où veux-tu être livré ?'));w.appendChild(zs);w.appendChild(out);
+ function draw(){
+  [].forEach.call(zs.children,function(b){b.className='zb'+(b.dataset.z===cur?' on':'')});
+  out.innerHTML='';var z=Z.filter(function(x){return x[0]===cur})[0];out.appendChild(el('p','note',z[3]));
+  var list=(L.ordinateurs||[]).filter(function(o){return o[cur]});
+  if(list.length){var cs=el('div','cards');
+   list.forEach(function(o){var q=o[cur],c=el('div','card');c.appendChild(el('span','tag','Ordinateur compatible'));c.appendChild(el('h3',null,o.nom));
+    if(o.config)c.appendChild(el('p',null,o.config));if(q.prix)c.appendChild(el('span','price',q.prix));if(q.delai)c.appendChild(el('span','note','Livraison : '+q.delai));
+    var dd=el('div','dl');
+    if(cur==='international')dd.appendChild(a('w','Commander sur BeShop',q.lien||'https://beshop.pro'));
+    else dd.appendChild(a('w','Commander sur WhatsApp',WA+encodeURIComponent('Bonjour, je veux commander : '+o.nom+' (livraison '+z[1].toLowerCase()+').')));
+    c.appendChild(dd);cs.appendChild(c)});out.appendChild(cs);
+  }else{var v=el('div','vide',"Notre sélection d'ordinateurs compatibles arrive bientôt. Écris-nous sur WhatsApp pour être prévenu ou pour une demande précise.");
+   var vd=el('div','dl');vd.style.justifyContent='center';vd.appendChild(a('w','Nous écrire sur WhatsApp',WA+encodeURIComponent('Bonjour, je cherche un ordinateur compatible '+L.nom+' (livraison '+z[1].toLowerCase()+').')));v.appendChild(vd);out.appendChild(v);}
+ }
+ draw();
+ var bk=el('div','dl');bk.style.marginTop='40px';bk.appendChild(a('o','Retour à BOAZ Académie','/academie/#logiciels'));w.appendChild(bk);
+})();
+</script>
+<script data-goatcounter="https://groupeboaz.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
