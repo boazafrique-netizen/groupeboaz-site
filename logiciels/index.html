@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><script src="/assets/i18n.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logiciels et ordinateurs – FASO INDUSTRIE · Groupe BOAZ</title>
+<meta name="description" content="Les logiciels gratuits recommandés par FASO INDUSTRIE pour apprendre l'électronique et l'industrie, dont KiCad, et des ordinateurs compatibles proposés par le Groupe BOAZ.">
+<link rel="canonical" href="https://groupeboaz.com/logiciels/">
+<link rel="icon" type="image/png" href="/assets/logos/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap">
+<style>
+:root{--ink:#000;--panel:#0E1013;--line:#24272C;--text:#F2F0EB;--muted:#B5B2AA;--gold:#E0B23A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.7}
+a{color:var(--gold)}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px}
+.logo{font-family:"Space Grotesk",sans-serif;font-weight:700;letter-spacing:.32em;font-size:18px;text-decoration:none;color:var(--text);padding:16px 24px}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.1;margin:0}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:0}
+.hero{padding:80px 0 48px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(32px,6vw,60px);text-transform:uppercase;letter-spacing:.02em;margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.dek{font-size:clamp(17px,2vw,20px);font-weight:300;color:#DAD6CD;margin:0}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0 0}
+h2.s{font-size:clamp(24px,3.4vw,34px);text-transform:uppercase;margin:56px 0 8px}
+.lead{color:#D8D5CE;margin:0 0 20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;margin:20px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card .tag{align-self:flex-start;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#000;background:var(--gold);border-radius:3px;padding:3px 8px}
+.card h3{font-size:24px;text-transform:uppercase;letter-spacing:.03em}
+.card p{margin:0;color:#D8D5CE;font-size:15.5px}
+.card .meta{color:var(--muted);font-size:13.5px}
+.card .price{font-family:"Space Grotesk",sans-serif;font-size:22px;color:var(--gold)}
+.dl{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.btn{display:inline-block;padding:12px 18px;border-radius:4px;text-decoration:none;font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:12.5px}
+.btn.w{background:var(--gold);color:#000}.btn.o{border:1px solid var(--gold);color:var(--gold)}
+.note{font-size:13px;color:var(--muted);margin:6px 0 0}
+.spec{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:8px;padding:20px 24px;margin:20px 0}
+.spec ul{margin:8px 0 0;padding-left:20px}.spec li{margin:4px 0;color:#D8D5CE}
+.vide{background:var(--panel);border:1px dashed var(--line);border-radius:8px;padding:22px;color:var(--muted);text-align:center}
+footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;color:var(--muted);font-size:13px;margin-top:80px}
+</style>
+</head>
+<body>
+<a class="logo" href="/" style="display:flex;align-items:center;gap:10px"><img src="/assets/logos/logo-ifocus.png" alt="Logo i-Focus SARL" style="width:36px;height:36px;object-fit:contain"><img src="/assets/logos/logo-boaz-international.png" alt="Logo Groupe BOAZ International" style="width:34px;height:34px;object-fit:contain">BOAZ</a>
+<main>
+<section class="hero"><div class="wrap">
+  <p class="kicker">FASO INDUSTRIE · Outils</p>
+  <h1>Logiciels et <em>ordinateurs</em></h1>
+  <p class="dek">Les logiciels gratuits que nous recommandons pour apprendre l'électronique et l'industrie, et des ordinateurs capables de les faire tourner.</p>
+  <div class="tabs"><a class="btn w" href="#logiciels">Logiciels gratuits</a><a class="btn o" href="#ordinateurs">Ordinateurs compatibles</a></div>
+</div></section>
+
+<div class="wrap">
+  <h2 class="s" id="logiciels">Logiciels gratuits</h2>
+  <p class="lead">Chaque lien mène au site officiel de l'éditeur : vous téléchargez toujours la dernière version, sans risque de virus.</p>
+  <div id="liste-logiciels" class="cards"></div>
+
+  <h2 class="s" id="ordinateurs">Ordinateurs compatibles</h2>
+  <p class="lead">Pas encore d'ordinateur adapté ? Le Groupe BOAZ vous propose des machines choisies pour faire tourner ces logiciels, livrées chez vous.</p>
+  <div class="spec">
+    <b>La configuration que nous conseillons pour KiCad</b>
+    <ul>
+      <li>Processeur 64 bits récent (Intel Core i5 / AMD Ryzen 5 ou mieux)</li>
+      <li>8 Go de mémoire vive au minimum, 16 Go conseillés</li>
+      <li>Disque SSD de 256 Go ou plus</li>
+      <li>Écran Full HD, et une souris</li>
+      <li>Windows 10/11, macOS ou Linux</li>
+    </ul>
+  </div>
+  <div id="liste-ordinateurs" class="cards"></div>
+  <div id="ordi-vide" class="vide" hidden>Notre sélection d'ordinateurs arrive bientôt. Écrivez-nous sur WhatsApp pour être prévenu ou pour une demande précise.<div class="dl" style="justify-content:center;margin-top:14px"><a class="btn w" href="https://wa.me/22678448822?text=Bonjour%2C%20je%20cherche%20un%20ordinateur%20compatible%20KiCad." target="_blank" rel="noopener">Nous écrire sur WhatsApp</a></div></div>
+</div>
+</main>
+<footer>Groupe BOAZ · groupeboaz.com · © 2026</footer>
+<script>
+/* ===== LOGICIELS — pour en ajouter un, copier un bloc { ... } et le remplir. =====
+   liens : un bouton par système (texte du bouton, adresse officielle). */
+var LOGICIELS=[
+ {nom:"KiCad", categorie:"Électronique", numero:"FASO INDUSTRIE N° 11",
+  description:"Le logiciel libre et gratuit pour dessiner le schéma puis la carte électronique, et produire les fichiers Gerber à envoyer à l'usine.",
+  licence:"Logiciel libre (licence GPL) · Windows, macOS, Linux",
+  liens:[["Windows","https://www.kicad.org/download/windows/"],["macOS","https://www.kicad.org/download/macos/"],["Linux","https://www.kicad.org/download/linux/"]],
+  site:"https://www.kicad.org/"}
+];
+/* ===== ORDINATEURS (dropshipping) — pour en ajouter un, copier un bloc et le remplir.
+   lien : la page du produit sur BeShop. Laisser la liste vide affiche « arrive bientôt ». */
+var ORDINATEURS=[
+];
+(function(){
+ function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+ var L=document.getElementById('liste-logiciels');
+ LOGICIELS.forEach(function(s){
+  var c=el('div','card');c.appendChild(el('span','tag',s.categorie));c.appendChild(el('h3',null,s.nom));
+  c.appendChild(el('p',null,s.description));if(s.numero){var m=el('span','meta');m.appendChild(el('span',null,'Présenté dans'));m.appendChild(document.createTextNode(' '));m.appendChild(el('span',null,s.numero));c.appendChild(m)}
+  var d=el('div','dl');s.liens.forEach(function(l){var a=el('a','btn w','Télécharger · '+l[0]);a.href=l[1];a.target='_blank';a.rel='noopener';d.appendChild(a)});
+  c.appendChild(d);var n=el('p','note',s.licence+' · ');var a=el('a',null,'site officiel');a.href=s.site;a.target='_blank';a.rel='noopener';n.appendChild(a);c.appendChild(n);L.appendChild(c);
+ });
+ var O=document.getElementById('liste-ordinateurs');
+ if(!ORDINATEURS.length){document.getElementById('ordi-vide').hidden=false;return}
+ ORDINATEURS.forEach(function(o){
+  var c=el('div','card');c.appendChild(el('span','tag','Compatible KiCad'));c.appendChild(el('h3',null,o.nom));
+  c.appendChild(el('p',null,o.config));if(o.prix)c.appendChild(el('span','price',o.prix));if(o.delai)c.appendChild(el('span','meta','Livraison : '+o.delai));
+  var d=el('div','dl');var a=el('a','btn w','Commander sur BeShop');a.href=o.lien||'https://beshop.pro';a.target='_blank';a.rel='noopener';d.appendChild(a);
+  var w=el('a','btn o','WhatsApp');w.href='https://wa.me/22678448822?text='+encodeURIComponent('Bonjour, je suis intéressé par : '+o.nom);w.target='_blank';w.rel='noopener';d.appendChild(w);
+  c.appendChild(d);O.appendChild(c);
+ });
+})();
+</script>
+<script data-goatcounter="https://groupeboaz.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
