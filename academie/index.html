@@ -68,6 +68,20 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
 .ok{color:#9be29b}
 .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:28px 0 0;padding:12px 16px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
 .bar span{font-size:15px}
+button.btn{font:inherit;font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:12px;cursor:pointer;background:transparent}
+button.btn.w{background:var(--gold);color:#000;border:0}
+#forum-zone select,#forum-zone textarea{width:100%;padding:12px;border-radius:4px;border:1px solid #3a3e45;background:#000;color:var(--text);font:inherit;font-size:16px}
+#forum-zone textarea{min-height:96px;resize:vertical;margin:10px 0}
+#forum-zone select{margin:6px 0 4px}
+.fq{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:14px 0}
+.fq .hd{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.fq .hd b{color:var(--text)}
+.fq .bd{margin:6px 0 4px;white-space:pre-wrap;overflow-wrap:anywhere}
+.fq .rp{margin:12px 0 0 10px;padding-left:12px;border-left:2px solid var(--gold)}
+.fq .ac{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:4px}
+.fq .badge{background:var(--gold);color:#000;border-radius:10px;padding:1px 8px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.fq .hid{opacity:.55}
+.fq .rf{margin-top:10px}
 [hidden]{display:none!important}
 @media(max-width:560px){.f{grid-template-columns:1fr}}
 </style>
@@ -134,6 +148,22 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
   <h2 class="s">Les fiches pédagogiques</h2>
   <p>Regarde la vidéo, télécharge la fiche, puis pratique. Les fiches des autres numéros arrivent au fur et à mesure.</p>
   <div class="cards" id="cards"></div>
+  <div id="forum-zone">
+  <h2 class="s" id="forum">Questions &amp; entraide</h2>
+  <p>Pose ta question sur une fiche : les autres élèves et l'équipe BOAZ peuvent te répondre. Cet espace est réservé aux inscrits.</p>
+  <p id="fq-wa" hidden><span id="fq-wat"></span> <a class="btn o" id="fq-wal" target="_blank" rel="noopener"></a></p>
+  <p class="small" id="fq-nolog" hidden>Connecte-toi avec ton compte pour poser une question.</p>
+  <p class="small" id="fq-off" hidden>Cet espace ouvre bientôt. Reviens dans quelques jours.</p>
+  <div id="fq-box" hidden>
+    <label class="small" for="fq-sel">Choisis la fiche</label>
+    <select id="fq-sel"></select>
+    <textarea id="fq-txt" maxlength="800" placeholder="Écris ta question…"></textarea>
+    <button class="btn w" type="button" id="fq-go">Publier</button>
+    <div class="msg" id="fq-msg" role="alert"></div>
+    <p class="small">Règles : sois respectueux, pas de publicité, ne donne ni numéro de téléphone ni adresse dans tes messages. Les messages inappropriés sont supprimés.</p>
+    <div id="fq-list"></div>
+  </div>
+  </div>
   <h2 class="s" id="logiciels">Les logiciels</h2>
   <p>Les logiciels gratuits que nous utilisons dans FASO INDUSTRIE : description, téléchargement, fiche d'utilisation et ordinateur compatible.</p>
   <div class="cards" id="cards-log"></div>
@@ -170,10 +200,13 @@ SERIES[0].episodes.forEach(function(e){
  if(f){a.innerHTML='<a class="btn w" download></a>';var b=a.firstChild;b.href=f;b.textContent='Télécharger la fiche (PDF)';}
  else{var s=document.createElement('span');s.style.cssText='font-size:13px;color:#B5B2AA';s.textContent='Fiche bientôt disponible';a.appendChild(s);}
  if(e.yt){var v=document.createElement('a');v.className='btn o';v.href='https://youtu.be/'+e.yt;v.target='_blank';v.rel='noopener';v.textContent='Voir la vidéo';a.appendChild(v);}
+ if(f){var q=document.createElement('button');q.type='button';q.className='btn o';q.textContent='Poser une question';
+  (function(k){q.onclick=function(){if(window.BOAZ_FORUM)BOAZ_FORUM.ask(k);};})(FICHES[e.n].split('_')[0]);a.appendChild(q);}
  d.appendChild(a);box.appendChild(d);});
 })();
 </script>
 <script src="/academie/config.js"></script>
+<script src="/academie/forum.js"></script>
 <script>
 (function(){
  var C=window.ACADEMIE_CFG||{},ON=!!(C.url&&C.key),K='boaz_academie_ok',SK='boaz_academie_session';
