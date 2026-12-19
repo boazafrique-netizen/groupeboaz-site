@@ -91,6 +91,7 @@ footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;colo
   ['international','International','Hors du Burkina Faso',"Commande et paiement sur BeShop, puis expédition directe depuis le magasin de notre fournisseur vers votre pays."]];
  var zs=el('div','zones'),cur='local',out=el('div');
  Z.forEach(function(z){var bt=el('button','zb');bt.type='button';bt.appendChild(el('b',null,z[1]));bt.appendChild(el('span',null,z[2]));bt.onclick=function(){cur=z[0];draw()};bt.dataset.z=z[0];zs.appendChild(bt)});
+ var cmd=el('div','dl');cmd.style.margin='18px 0';cmd.appendChild(a('w',"Commander l'ordinateur",WA+encodeURIComponent('Bonjour, je veux commander un ordinateur compatible '+L.nom+'.')));w.appendChild(cmd);
  w.appendChild(el('p',null,'Où veux-tu être livré ?'));w.appendChild(zs);w.appendChild(out);
  function draw(){
   [].forEach.call(zs.children,function(b){b.className='zb'+(b.dataset.z===cur?' on':'')});
