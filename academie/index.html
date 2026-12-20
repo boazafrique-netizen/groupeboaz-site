@@ -190,7 +190,7 @@ button.btn.w{background:var(--gold);color:#000;border:0}
 var FICHES={"N° 01":"01_Resistor","N° 02":"02_Ceramic_capacitor","N° 03":"03_Electrolytic_capacitor","N° 04":"04_Variable_capacitor","N° 05":"05_Coil","N° 06":"06_Ferrite_rod","N° 07":"07_Ceramic_filter","N° 08":"08_Sand_to_silicon","N° 09":"09_Transistor","N° 10":"10_Chip","N° 11":"11_Circuit_board","N° 12":"12_Solder"};
 var LG=(window.BOAZ_LANG||'fr');
 /* Couvertures horizontales (format 2,5:1), une par langue : /academie/couvertures/FASO_INDUSTRIE_N01_fr.jpg */
-var COUV={"01":1};
+var COUV={"01":1,"02":1,"03":1,"04":1,"05":1,"06":1,"07":1,"08":1,"09":1,"10":1,"11":1,"12":1};
 function couvUrl(n){var k=FICHES[n];if(!k)return null;var i=k.split('_')[0];return COUV[i]?'/academie/couvertures/FASO_INDUSTRIE_N'+i+'_'+LG+'.jpg':null;}
 function ficheUrl(n){var k=FICHES[n];if(!k)return null;var i=k.split('_')[0];
  if(i==='01'&&LG==='fr')return '/academie/fiches/FASO_INDUSTRIE_Fiche_N01_La_resistance.pdf';
