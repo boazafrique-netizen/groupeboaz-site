@@ -40,6 +40,8 @@ h2.s{font-size:clamp(24px,3.4vw,34px);text-transform:uppercase;margin:56px 0 8px
 .btn.w{background:var(--gold);color:#000}.btn.o{border:1px solid var(--gold);color:var(--gold)}
 footer{border-top:1px solid var(--line);padding:28px 24px;text-align:center;color:var(--muted);font-size:13px}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:28px 0 56px}
+#cards{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.card .cov{display:block;width:calc(100% + 40px);margin:-20px -20px 6px;height:auto;aspect-ratio:2.5/1;object-fit:cover;flex:none;border-radius:8px 8px 0 0;border-bottom:1px solid var(--line);background:#000}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:8px}
 .card .no{font-family:"Space Grotesk",sans-serif;font-weight:700;color:var(--gold);letter-spacing:.14em;font-size:13px;text-transform:uppercase}
 .card h3{font-size:20px}.card.soon{opacity:.6}
@@ -187,6 +189,9 @@ button.btn.w{background:var(--gold);color:#000;border:0}
 <script>
 var FICHES={"N° 01":"01_Resistor","N° 02":"02_Ceramic_capacitor","N° 03":"03_Electrolytic_capacitor","N° 04":"04_Variable_capacitor","N° 05":"05_Coil","N° 06":"06_Ferrite_rod","N° 07":"07_Ceramic_filter","N° 08":"08_Sand_to_silicon","N° 09":"09_Transistor","N° 10":"10_Chip","N° 11":"11_Circuit_board","N° 12":"12_Solder"};
 var LG=(window.BOAZ_LANG||'fr');
+/* Couvertures horizontales (format 2,5:1), une par langue : /academie/couvertures/FASO_INDUSTRIE_N01_fr.jpg */
+var COUV={"01":1};
+function couvUrl(n){var k=FICHES[n];if(!k)return null;var i=k.split('_')[0];return COUV[i]?'/academie/couvertures/FASO_INDUSTRIE_N'+i+'_'+LG+'.jpg':null;}
 function ficheUrl(n){var k=FICHES[n];if(!k)return null;var i=k.split('_')[0];
  if(i==='01'&&LG==='fr')return '/academie/fiches/FASO_INDUSTRIE_Fiche_N01_La_resistance.pdf';
  return '/academie/fiches/'+LG+'/FASO_INDUSTRIE_Fiche_N'+i+'_'+k.slice(3)+'_'+LG.toUpperCase()+'.pdf';}
@@ -195,6 +200,7 @@ SERIES[0].episodes.forEach(function(e){
  if(!/^N°/.test(e.n)||!e.t)return;
  var d=document.createElement('div');var f=ficheUrl(e.n);d.className='card'+(f?'':' soon');
  var h='<span class="no"></span><h3></h3>';d.innerHTML=h;
+ var cu=couvUrl(e.n);if(cu){var im=document.createElement('img');im.className='cov';im.src=cu;im.alt='FASO INDUSTRIE '+e.n+' · '+e.t;im.loading='lazy';im.width=1500;im.height=600;d.insertBefore(im,d.firstChild);}
  d.querySelector('.no').textContent='FASO INDUSTRIE '+e.n;d.querySelector('h3').textContent=e.t;
  var a=document.createElement('div');a.className='acts';
  if(f){a.innerHTML='<a class="btn w" download></a>';var b=a.firstChild;b.href=f;b.textContent='Télécharger la fiche (PDF)';}
