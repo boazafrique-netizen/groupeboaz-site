@@ -303,6 +303,10 @@ html[data-lang=fr] [data-l=fr],html[data-lang=en] [data-l=en],html[data-lang=zh]
   });
   var last=-1,any=-1;all.forEach(function(e,i){if(e.yt){any=i;if(!e.hs)last=i}});if(last<0)last=any;
   if(last>=0)play(last,false); else wait();
+  /* La liste défile dans son cadre : l'ouvrir sur le dernier épisode, sinon il reste caché tout en bas. */
+  function montrer(){if(last<0)return;var r=btns[last].parentNode.getBoundingClientRect();L.scrollTop+=r.top-L.getBoundingClientRect().top-(L.clientHeight-r.height)/2;}
+  montrer();
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(montrer);
 })();
 </script>
 <script data-goatcounter="https://groupeboaz.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
